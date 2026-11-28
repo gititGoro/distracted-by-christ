@@ -31,9 +31,14 @@ the day files on their own. Opened from disk it uses the inlined copies.
 ## Daily update
 
 Every date is a UTC calendar date. A scheduled Claude task runs daily at **00:10 UTC** and rolls
-the buffer forward: `today.md` becomes `yesterday.md`, `tomorrow.md` becomes `today.md`, and a new
-`tomorrow.md` is written for the UTC date 24 hours ahead. Before and after the shuffle it checks the
-dates, so a missed or doubled run heals itself instead of corrupting the buffer. The same run
+the buffer forward: `today.md` is copied over `yesterday.md`, `tomorrow.md` over `today.md`, and a
+new `tomorrow.md` is written for the UTC date 24 hours ahead. Files are copied, never moved, so all
+three always exist and every interim build succeeds. Before and after the shuffle it checks the
+dates, so a missed or doubled run heals itself instead of corrupting the buffer. Each day file is
+drafted section by section outside the served files and moved into its slot only when finished,
+then committed and pushed on its own, so a run that is cut off loses only the file it was writing
+and never publishes a half-written one. All Scripture is quoted from the public-domain
+Douay-Rheims (Challoner), with the Douay or Coverdale psalter for the psalms. The same run
 draws five saints at random from `saint-roster.txt` and adds one genuine quotation from each to
 `saints.md`, once per UTC day. `CLAUDE.md` holds the procedure.
 
@@ -49,12 +54,14 @@ Scheduled task (cloud `/schedule`):
 
   ```
   In the distracted-by-christ repo, update it for the day: follow the daily rotation in CLAUDE.md
-  ("Update it for the day"). Use UTC dates only (date -u +%F). Check the three day files' dates
-  before and after the shuffle and self-heal rather than shuffling blindly; if every slot already
-  holds the right date, leave them alone. Add today's 5 saint quotes to saints.md as CLAUDE.md
-  describes (skip if today's batch is already there). Rebuild with python3 build.py, commit the
-  files the CLAUDE.md procedure lists, by name, as "Update for <tomorrow.md's date>", and push to
-  main. If nothing changed, commit nothing.
+  ("Update it for the day") exactly. Use UTC dates only (date -u +%F). Check the three day files'
+  dates before and after the shuffle and self-heal rather than shuffling blindly; if every slot
+  already holds the right date, leave them alone. Write each day file section by section in a
+  draft and quote only the public-domain translations CLAUDE.md names. Add today's 5 saint quotes
+  to saints.md as CLAUDE.md describes (skip if today's batch is already there). Rebuild with
+  python3 build.py, then commit and push to main as CLAUDE.md describes: one commit per finished day file,
+  staged by name, every message starting "Update for <tomorrow.md's date>". If nothing changed,
+  commit nothing.
   ```
 
 You can also ask Claude to "update it for the day" by hand. A shorter prompt for writing a single

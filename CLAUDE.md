@@ -36,27 +36,84 @@ tomorrow.md    date: T+1              # the UTC date of t + 24h
 
 ## "Update it for the day" (the daily rotation)
 
+Commit as you go: every finished day file is committed and pushed on its own (see *Committing*
+below), so a run that is cut off part-way loses only the file it was writing. A day file is never
+committed half-written.
+
+**Slots are never emptied.** `build.py` reads all three slot files every time, so all three must
+exist at every `python3 build.py` and every commit. Between slots, files are **copied** (`cp`),
+never moved (`git mv`, `mv`): a slot keeps its old file until its replacement is copied over it,
+or a finished draft is `mv`ed over it. No slot file is ever deleted; a file that is not wanted is
+simply overwritten. `git add` by name records a copy just as it records a move.
+
+**Interim commits may publish a stale or duplicate slot.** Between the commits of one run, a slot
+can still hold its old date, or two slots can hold the same date (e.g. `28, 29, 28`). That is
+acceptable: the page picks the file dated for the reader's day and otherwise the nearest one with a
+"texts are for" banner, so a stale or duplicate slot never shows a reader wrong-day texts as
+current. It is never a partial file, and the run's last commit leaves exactly T−1, T, T+1.
+
 0. Get `T` with `date -u +%F`, and the three target dates T−1, T, T+1. Read the `date:` of each
    existing day file.
 1. **Normal run** (the previous run landed on T−1, so the files hold T−2, T−1, T):
    - Pre-shuffle check: `tomorrow.md`'s `date` must equal T. If it does not, do not shuffle; go to
      *Self-heal* below.
-   - `today.md` → `yesterday.md`, then `tomorrow.md` → `today.md` (`git mv`, or copy and overwrite).
-   - Write a new `tomorrow.md` for T+1 (see *Writing one day file*).
+   - `cp today.md yesterday.md`, then `cp tomorrow.md today.md` (copies, in that order; never
+     `git mv`). `tomorrow.md` still holds T until it is overwritten. Do not commit yet: the shuffle
+     is committed together with the new `tomorrow.md`, never on its own. A shuffle-only commit
+     would leave the buffer at T−1, T, T with no T+1.
+   - Write a new `tomorrow.md` for T+1 (see *Writing one day file*: it is drafted in
+     `.draft-<T+1>.md` and `mv`ed over `tomorrow.md` only when finished).
    - Post-shuffle check: the three `date:` values are exactly T−1, T, T+1.
+   - Commit and push: `yesterday.md`, `today.md`, `tomorrow.md` and `index.html`, as
+     `Update for <T+1>: tomorrow (<T+1>)`.
 2. **Self-heal** (a missed run, a double run, a late merge, or a bootstrap): for each slot
    (yesterday = T−1, today = T, tomorrow = T+1), if any existing file already holds that slot's
-   date, move it into that slot; otherwise write that slot fresh. A file whose date is not one of
-   the three is discarded. Fresh slots are written as in *Writing one day file*. **Never shuffle blindly**: a second blind shuffle on the same day would
-   put T+1's texts in `today.md` and lose yesterday. A second run on the same UTC day finds every
-   slot correct and is a **no-op**: it writes and commits nothing.
-3. **Bootstrap** (no day files yet, or all stale) is just self-heal with nothing to reuse: write
-   all three for T−1, T, T+1.
+   date, reuse it in that slot; otherwise write that slot fresh. A file whose date is not one of
+   the three is overwritten. Fresh slots are written as in *Writing one day file*. **Never shuffle
+   blindly**: a second blind shuffle on the same day would put T+1's texts in `today.md` and lose
+   yesterday. A second run on the same UTC day finds every slot correct and is a **no-op**: it
+   writes and commits nothing. Steps, in this order:
+   1. **Keep**: for every slot to be reused, copy its source file first to `.draft-keep-<date>.md`
+      (`cp`; gitignored). Every source is saved before any slot is overwritten, so no reuse can be
+      lost to an earlier copy, whatever order the old files are in.
+   2. **Reuse**: `cp .draft-keep-<date>.md <slot>.md` for each reused slot. Do not commit yet.
+   3. **Write the fresh slots** one at a time, in the order today (T), tomorrow (T+1), yesterday
+      (T−1): draft `.draft-<date>.md`, `mv` it over the slot, then commit and push as
+      `Update for <T+1>: <slot> (<that file's date>)`. The first of these commits also carries the
+      reused slots. Each commit stages all three slot files and `index.html`. Slots not yet
+      written still hold their old (stale) files, so the build always finds all three.
+   4. If there are reused slots but no fresh slot, commit the three slot files and `index.html`
+      once, as `Update for <T+1>: <slots> (moved)`.
+   5. Delete the `.draft-keep-*.md` files (never staged in any case).
+
+   Example, the run at T = 2026-11-29 with the files at 26, 27, 28 (the previous run failed): keep
+   `tomorrow.md` (28) as `.draft-keep-2026-11-28.md`; reuse it with `cp` over `yesterday.md`
+   (files now 28, 27, 28); write today (29) and commit (28, 29, 28); write tomorrow (30) and commit
+   (28, 29, 30). `build.py` finds all three files at both commits.
+3. **Bootstrap** (no day files yet, or all stale) is self-heal with nothing to reuse: write all
+   three for T−1, T, T+1 in the order above, committing after each. If a slot file **does not
+   exist at all** (a fresh checkout without day files), first `cp` the first finished file into
+   every missing slot as a stand-in before its commit, so `build.py` can read all three; each
+   stand-in is overwritten later by its own fresh file. Stand-ins are duplicate slots, as
+   described above.
 4. **Add 5 saint quotes** to `saints.md` (see the next section). This runs even when the day
    files needed no change.
-5. `python3 build.py`, then stage by name the day files you changed, `saints.md` if you added to
-   it, and `index.html`, and commit as `Update for YYYY-MM-DD`, where the date is `tomorrow.md`'s
-   date (T+1). Push. A run that changed nothing commits nothing.
+5. If `saints.md` changed, `python3 build.py`, then commit `saints.md` and `index.html` as
+   `Update for <T+1>` and push. A run that changed nothing commits nothing.
+
+### Committing
+
+Each commit in the steps above is made the same way:
+
+1. `python3 build.py`.
+2. Stage by name only the files that commit lists, plus `index.html`. Never `git add -A`, and
+   never stage a draft (`.draft-*.md` is gitignored).
+3. `git commit -m "<message>"`, then `git push`. If the push is rejected because `main` moved,
+   `git pull --rebase`. If `index.html` conflicts, never hand-merge it: `python3 build.py`,
+   `git add index.html`, `git rebase --continue`. Then push.
+
+`<T+1>` in every message is `tomorrow.md`'s target date, so `git log --grep "Update for <T+1>"`
+finds all of one run's commits.
 
 ## Add 5 saint quotes (once per UTC day)
 
@@ -109,7 +166,56 @@ tomorrow.md    date: T+1              # the UTC date of t + 24h
      `saints.md` loads.
    - `# Hours`: `## Lauds`, `## Terce`, `## Sext`, `## None`, `## Vespers`, `## Compline`, each
      split into `### Step | note` parts following the psalter week. Antiphons and instructions
-     go on `! ` lines. Use a public-domain or freely usable translation (RSV/Douay style).
+     go on `! ` lines.
+3. Follow *Translations* and *Drafting section by section* below.
+
+### Translations (public domain only)
+
+Day files are published, so every text in them is either public domain or written fresh.
+
+- **All Scripture** (Homilies passages, Scripture aspirations, readings, responsories, the
+  Benedictus, Magnificat and Nunc Dimittis) is quoted from the **Douay-Rheims Bible, Challoner
+  revision**. Psalms and Old Testament canticles come from the Douay-Rheims (Challoner) or, if
+  you prefer it for a psalm, the **Coverdale psalter of the Book of Common Prayer (1662)**. Both
+  are public domain. Keep the translation's own wording ("thee", "thou", "hath").
+- **Never use** the RSV, NRSV, RSV-CE, NABRE, NAB, ESV, NIV, Jerusalem or New Jerusalem Bible,
+  the Grail psalms, or any ICEL text (the Liturgy of the Hours and Missal translations: antiphons,
+  intercessions, collects, responsories, the modern Confiteor). They are all under copyright.
+- **Antiphons** are a verse or half-verse from the same public-domain translation, or an old
+  public-domain antiphon translation. Never ICEL wording.
+- **Prayers** (collects, intercessions, the closing prayer of a litany): an old public-domain
+  translation, or your own plain translation from the Latin marked `(from the Latin)` in the step
+  note, or, for intercessions, your own words. **Hymns**: a public-domain translation (J. M. Neale,
+  Edward Caswall, John Chandler and the like).
+- **Psalm numbering**: the Douay follows the Vulgate (Greek) numbering, one behind the Hebrew for
+  most of the psalter. Headings give the Vulgate number first and the Hebrew in parentheses,
+  whichever psalter the text comes from: `### Psalm 50 (51)`, `### Psalm 91 (92) | vv. 2-5`. Verse
+  numbers follow the Douay. Where the two numbers agree (Psalms 1-8 and 148-150), give one:
+  `### Psalm 8`.
+- **Fathers and Doctors** in Homilies keep their rule: quote real text with an exact source, or
+  mark it `(adapted)`.
+
+### Drafting section by section
+
+Never write a whole day file in one output. Build it in a draft and move it into its slot only
+when it is finished, so no slot (and no commit) ever holds a partial file.
+
+1. Draft path: `.draft-X.md` in the repo root (gitignored, never staged, never served).
+2. Write it in this order, each as a separate write (create, then append with `cat >> … <<'EOF'`
+   or an edit). **Keep every write well under 100 lines**; split anything longer.
+   1. Front matter, the header comment and `# Aspirations`.
+   2. `# Homilies`: two or three homilies per write.
+   3. `# Litany | Name`, with its `! ` reason line and closing prayer.
+   4. `# Hours`, then each hour as its own write (`## Lauds`, `## Sext`, `## Compline` …). Split
+      a long hour in two: opening to the last psalm, then reading to the dismissal.
+3. **If a write is blocked** (for example `Output blocked by content filtering policy`), retry
+   that section once with a different passage or a shorter quotation. If it is blocked again, keep
+   the section's heading and write under it a `! ` line saying the section is omitted today
+   (`! The second homily is omitted today.`), and carry on with the next section. Do not abandon the file.
+4. Check the draft before moving it: front matter `date: X`, and the headings `# Aspirations`,
+   `# Homilies`, `# Litany |`, `# Hours` and every hour the current day files carry, are all
+   present, e.g. `grep -c '^# \(Aspirations\|Homilies\|Litany\|Hours\)' .draft-X.md` gives 4.
+5. Only then `mv .draft-X.md <slot>.md` and commit it as *Committing* describes.
 
 ## Rules
 
@@ -117,7 +223,14 @@ tomorrow.md    date: T+1              # the UTC date of t + 24h
   `(adapted)`. If unsure of a passage, choose one you are sure of.
 - Edit `src/template.html`, never `index.html` directly; always rebuild.
 - If the layout or format has changed, follow the current day files and `src/template.html`
-  rather than this file, and update this file to match.
+  rather than this file, and update this file to match. **Exception: translations.** *Translations*
+  above always wins over the wording of the current day files. Older files may still quote the RSV
+  or ICEL texts; never copy from them. They are not rewritten: they roll off the buffer within
+  three days.
+- Write each day file section by section in a draft, and commit each finished file on its own
+  (see *Drafting section by section* and *Committing*).
+- Never empty a slot: copy between slots (`cp`), never `git mv`/`mv`, and never delete a slot
+  file, so `python3 build.py` finds all three at every commit.
 - `library.md` changes only when asked (new chaplet, new series, playlist URLs).
 - `saints.md` only grows: the daily step appends to it; existing quotations are never edited or
   removed unless asked. `saint-roster.txt` changes only when asked.
