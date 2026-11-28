@@ -209,9 +209,9 @@ when it is finished, so no slot (and no commit) ever holds a partial file.
    4. `# Hours`, then each hour as its own write (`## Lauds`, `## Sext`, `## Compline` …). Split
       a long hour in two: opening to the last psalm, then reading to the dismissal.
 3. **If a write is blocked** (for example `Output blocked by content filtering policy`), retry
-   that section once with a different passage or a shorter quotation. If it is blocked again, write
-   in its place a `! ` line saying the section is omitted today (`! The second homily is omitted
-   today.`), and carry on with the next section. Do not abandon the file.
+   that section once with a different passage or a shorter quotation. If it is blocked again, keep
+   the section's heading and write under it a `! ` line saying the section is omitted today
+   (`! The second homily is omitted today.`), and carry on with the next section. Do not abandon the file.
 4. Check the draft before moving it: front matter `date: X`, and the headings `# Aspirations`,
    `# Homilies`, `# Litany |`, `# Hours` and every hour the current day files carry, are all
    present, e.g. `grep -c '^# \(Aspirations\|Homilies\|Litany\|Hours\)' .draft-X.md` gives 4.
