@@ -2,6 +2,16 @@
 
 Static devotional page. No dependencies, no framework. See README.md for the file layout.
 
+Besides the three day files and `library.md`, two files feed the "From the saints" card:
+
+- `saints.md`: the cumulative collection of saint quotations, one `# Saints` heading, items in
+  `## Saint | Work, section` form, each daily batch appended at the end under
+  `<!-- added YYYY-MM-DD -->`. It only grows; never remove or rewrite an existing quotation.
+  The page shows it newest first.
+- `saint-roster.txt`: the saints the daily step draws from, one per line, `#` lines are group
+  headers. Every entry is a saint who left recorded words. The name in a `saints.md` heading is
+  spelled exactly as in the roster. Extend the roster by hand, or in a run only when asked.
+
 ## The three-day buffer
 
 The site keeps three day files, `yesterday.md`, `today.md` and `tomorrow.md`. Each holds the texts
@@ -42,9 +52,37 @@ tomorrow.md    date: T+1              # the UTC date of t + 24h
    slot correct and is a **no-op**: it writes and commits nothing.
 3. **Bootstrap** (no day files yet, or all stale) is just self-heal with nothing to reuse: write
    all three for T−1, T, T+1.
-4. `python3 build.py`, then stage the day files you changed and `index.html` by name and commit as
-   `Update for YYYY-MM-DD`, where the date is the new `tomorrow.md`'s date (T+1). Push. A no-op run
-   commits nothing.
+4. **Add 5 saint quotes** to `saints.md` (see the next section). This runs even when the day
+   files needed no change.
+5. `python3 build.py`, then stage by name the day files you changed, `saints.md` if you added to
+   it, and `index.html`, and commit as `Update for YYYY-MM-DD`, where the date is `tomorrow.md`'s
+   date (T+1). Push. A run that changed nothing commits nothing.
+
+## Add 5 saint quotes (once per UTC day)
+
+1. `T=$(date -u +%F)`. If `grep -qF "<!-- added $T -->" saints.md`, skip this step: today's batch
+   is already in. A second run on the same day adds nothing.
+2. Draw 5 saints:
+   `grep -v '^#' saint-roster.txt | grep -v '^[[:space:]]*$' | shuf -n 5`
+   (if `shuf` is unavailable: `… | sort -R | head -n 5`).
+3. For each drawn saint, first list what `saints.md` already has from them:
+   `grep -F "## <Saint> |" saints.md`. Then choose one quotation you are certain is genuine and
+   that is not already there, with an exact source (work plus book, chapter, section, letter or
+   number). **Never invent a quotation.** A paraphrase is marked `(adapted)` in the source.
+4. If you cannot give a quotation for a drawn saint with confidence, or every one you are sure of
+   is already in `saints.md`, draw a replacement for that slot (`… | shuf -n 1`, skipping saints
+   already in this batch) and repeat. Never fill a slot with an invented or doubtful quotation,
+   and never add one that is already present.
+5. Append the 5 at the end of `saints.md`, after a blank line, as:
+
+   ```
+   <!-- added T -->
+   ## St Name As In Roster | Work, section
+   The quotation.
+   ```
+
+   with a blank line between items. Use the roster spelling of the name exactly.
+6. Missed days are not backfilled: one batch per run, dated the run's own UTC day.
 
 ## Writing one day file (for date X)
 
@@ -66,7 +104,9 @@ tomorrow.md    date: T+1              # the UTC date of t + 24h
      Sunday Holy Name, Monday Holy Spirit, Tuesday Holy Angels or Precious Blood, Wednesday
      St Joseph, Thursday Blessed Sacrament, Friday Sacred Heart, Saturday Loreto. Give the
      reason on a `! ` line.
-   - `# Saints`: 6 to 8 quotations, `## Saint | Work, section`, around the day's saint, feast or Gospel.
+   - No saints section: day files no longer carry saint quotations. Those go in `saints.md`
+     (see *Add 5 saint quotes*). Older day files may still have one; the page ignores it while
+     `saints.md` loads.
    - `# Hours`: `## Lauds`, `## Terce`, `## Sext`, `## None`, `## Vespers`, `## Compline`, each
      split into `### Step | note` parts following the psalter week. Antiphons and instructions
      go on `! ` lines. Use a public-domain or freely usable translation (RSV/Douay style).
@@ -79,4 +119,6 @@ tomorrow.md    date: T+1              # the UTC date of t + 24h
 - If the layout or format has changed, follow the current day files and `src/template.html`
   rather than this file, and update this file to match.
 - `library.md` changes only when asked (new chaplet, new series, playlist URLs).
+- `saints.md` only grows: the daily step appends to it; existing quotations are never edited or
+  removed unless asked. `saint-roster.txt` changes only when asked.
 - Stage files by name; never `git add -A`.

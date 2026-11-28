@@ -216,7 +216,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 
 <footer class="band">
   <div class="in">
-    <p class="mute">The texts here come from three day files, <code>yesterday.md</code>, <code>today.md</code> and <code>tomorrow.md</code>, which roll forward each day at 00:10 UTC (the page shows the one dated for your own local date), and <code>library.md</code>, which holds the fixed prayers. Commentaries marked “adapted” are paraphrases; check them against a breviary.</p>
+    <p class="mute">The texts here come from three day files, <code>yesterday.md</code>, <code>today.md</code> and <code>tomorrow.md</code>, which roll forward each day at 00:10 UTC (the page shows the one dated for your own local date), <code>library.md</code>, which holds the fixed prayers, and <code>saints.md</code>, a collection of saint quotations that grows by five every day. Commentaries marked “adapted” are paraphrases; check them against a breviary.</p>
     <details>
       <summary>Prompt for the daily refresh</summary>
       <div class="row" style="margin:12px 0"><button id="copyp">Copy prompt</button><span class="mute" id="copied" aria-live="polite"></span></div>
@@ -417,6 +417,72 @@ url: https://www.youtube.com/results?search_query=Rosary+in+a+Year+Ascension+Day
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Diary+of+St+Faustina+in+a+Year+Day+{day}
+</textarea>
+<textarea hidden id="md-saints"># Saints
+&lt;!-- seeded 2026-11-28 from day files (yesterday.md 2026-11-26, today.md 2026-11-27, tomorrow.md 2026-11-28) --&gt;
+## St Thomas Aquinas | O Sacrum Convivium, antiphon for Corpus Christi
+O sacred banquet, in which Christ is received, the memory of his Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us.
+
+## St Ignatius of Antioch | Letter to the Ephesians, 20
+Breaking one bread, which is the medicine of immortality, the antidote that we should not die, but live for ever in Jesus Christ.
+
+## St Augustine | Sermon 272 (adapted)
+If you are the body of Christ and his members, it is your own mystery that is placed on the Lord&#x27;s table. Be what you see, and receive what you are.
+
+## St Francis of Assisi | Letter to the Entire Order (adapted)
+Let the whole of mankind tremble, the whole world shake and the heavens exult, when Christ, the Son of the living God, is present on the altar in the hands of a priest.
+
+## St Teresa of Ávila | Bookmark (Nada te turbe)
+Let nothing disturb you, let nothing frighten you. All things are passing; God never changes. Patience obtains all things. Whoever has God lacks nothing. God alone suffices.
+
+## St Augustine | Confessions, I.1
+You have made us for yourself, O Lord, and our heart is restless until it rests in you.
+
+## St John Vianney | Catechism on Prayer
+My little children, your hearts are small, but prayer stretches them and makes them capable of loving God.
+
+## St Augustine | Confessions, X.27
+Late have I loved you, O Beauty ever ancient, ever new, late have I loved you! You were within me, but I was outside, and it was there that I searched for you. You were with me, but I was not with you. You called, you shouted, and you broke through my deafness.
+
+## St Francis de Sales | Introduction to the Devout Life, II.12 (adapted)
+Remember to retire at various times into the solitude of your heart, even while you are outwardly busy with work or conversation. This mental solitude cannot be disturbed by the many people around you, for they are not standing about your heart but about your body.
+
+## St Thérèse of Lisieux | Story of a Soul, Manuscript C
+For me, prayer is a surge of the heart; it is a simple look turned toward heaven, it is a cry of recognition and of love, embracing both trial and joy.
+
+## St Catherine of Siena | The Dialogue, 167
+You, eternal Trinity, are a deep sea: the more I enter you, the more I find, and the more I find, the more I seek you.
+
+## St Faustina Kowalska | Diary, 300
+Mankind will not have peace until it turns with trust to My mercy.
+
+## St Thomas Aquinas | Summa Theologiae, I q.1 a.8 ad 2
+Grace does not destroy nature, but perfects it.
+
+## St Cyril of Jerusalem | Catechetical Lectures, 15.1
+We preach not one advent only of Christ, but a second also, far more glorious than the former.
+
+## St Bernard of Clairvaux | Sermon 5 on Advent, 1 (adapted)
+We know that there are three comings of the Lord. The third lies between the other two. In the first he came in the flesh and in weakness; in the middle coming he comes in spirit and in power; in the last he will come in glory and majesty.
+
+## St Bernard of Clairvaux | Homilies on Missus est, 2.17 (adapted)
+In dangers, in doubts, in difficulties, think of Mary, call upon Mary. Let her not leave your lips, let her not leave your heart.
+
+&lt;!-- added 2026-11-28 --&gt;
+## St Cyril of Alexandria | Commentary on the Gospel of John, XI.11 (adapted)
+All of us who receive one and the same Spirit, the Holy Spirit, are in a sense blended together with one another and with God.
+
+## St Melito of Sardis | On Pascha, 68
+It is he who delivered us from slavery to freedom, from darkness to light, from death to life, from tyranny to an eternal kingdom.
+
+## St Gregory Nazianzen | Oration 38, On the Theophany, 1
+Christ is born, glorify him! Christ from heaven, go out to meet him! Christ on earth, be exalted!
+
+## St Francis of Assisi | Canticle of the Creatures, 1
+Most High, all-powerful, good Lord, yours are the praises, the glory, the honour, and all blessing.
+
+## St Benedict of Nursia | Rule, Prologue, 1
+Listen, my son, to the precepts of the master, and incline the ear of your heart.
 </textarea>
 <textarea hidden id="md-yesterday">---
 date: 2026-11-26
@@ -1445,7 +1511,7 @@ const season=d=>{
 };
 const fetchText=f=>fetch(f,{cache:'no-store'}).then(r=>r.ok?r.text():'').catch(()=>'');
 
-function boot(L,D){
+function boot(L,D,Q){
   const m=D.meta,fresh=!m.date||m.date===iso,[sn,sc]=season(today);
   const colour=((fresh&&m.colour)||sc).toLowerCase();
   document.documentElement.style.setProperty('--lit',COL[colour]||COL.green);
@@ -1482,11 +1548,15 @@ function boot(L,D){
   requestAnimationFrame(()=>goH(hi,false));
 
   /* saints */
-  const qs=D.secs.saints?.items||[];
-  const showQ=i=>{if(!qs.length)return;S.q=(i+qs.length)%qs.length;save();const q=qs[S.q];$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${S.q+1} of ${qs.length}`};
-  $('#qprev').onclick=()=>showQ(S.q-1);
-  $('#qnext').onclick=()=>showQ(S.q+1);
-  showQ(S.q||0);
+  /* the growing collection in saints.md, newest first; the day file's own quotes only if saints.md is missing or empty */
+  const sq=(Q?.secs?.saints?.items||[]).slice().reverse();
+  const qs=sq.length?sq:(D.secs.saints?.items||[]);
+  /* position is kept per day, like the homilies; a new day (or an old numeric value) starts at the newest quote */
+  let qi=S.q&&typeof S.q==='object'&&S.q.d===dkey&&Number.isInteger(S.q.i)?S.q.i:0;
+  const showQ=i=>{if(!qs.length)return;qi=(i%qs.length+qs.length)%qs.length;S.q={d:dkey,i:qi};save();const q=qs[qi];$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${qi+1} of ${qs.length}`};
+  $('#qprev').onclick=()=>showQ(qi-1);
+  $('#qnext').onclick=()=>showQ(qi+1);
+  showQ(qi);
 
   /* chaplets */
   const prayers={};(L.secs.prayers?.items||[]).forEach(p=>prayers[p.name.toLowerCase()]=p.body);
@@ -1610,7 +1680,7 @@ const PROMPT=`Write the day file for "Distracted by Christ" for {DATE}. The site
 - # Aspirations: 2 to 4 short aspirations that suit the day or feast.
 - # Homilies: 5 or 6 entries. First the day's Gospel, then the coming Sunday's, then passages that fit the season. Each entry: "## Reference | label", the passage as "> " lines, then "### Father | Work, section" and two short paragraphs of commentary from a Father or Doctor (the Office of Readings is a good source). Quote real text. Mark any paraphrase "(adapted)".
 - # Litany | Name: the full litany as "- invocation | response" lines (a line without "|" repeats the last response), then the closing prayer. Choose by feast; otherwise by weekday: Sunday Holy Name, Monday Holy Spirit, Tuesday the Holy Angels or the Precious Blood, Wednesday St Joseph, Thursday the Blessed Sacrament, Friday the Sacred Heart, Saturday Loreto. Put the reason on a "! " line.
-- # Saints: 6 to 8 quotations with exact sources ("## Saint | Work, section"), chosen around today's saint, feast or Gospel. Never invent a quotation.
+- No saints section: saint quotations no longer go in the day files. They live in saints.md, where the daily run adds 5 new ones, each from a saint drawn at random from saint-roster.txt, with an exact source and never invented (see "Add 5 saint quotes" in CLAUDE.md).
 - # Hours: "## Lauds", "## Terce", "## Sext", "## None", "## Vespers", "## Compline", each split into "### Step | note" parts (opening, hymn, each psalm with its antiphon as a "! " line, reading, responsory, Gospel canticle, intercessions, Our Father, prayer, dismissal), following the psalter week. Use a public-domain or freely usable translation.
 Return only the file.`;
 $('#prompt').textContent=PROMPT.replace('{DATE}',iso);
@@ -1632,18 +1702,19 @@ function pickDay(days,iso){
   return{day:days[1]||ok[0]||null,stale:true};
 }
 
-/* Served over http(s): the live day files and library.md win, so a host can update them alone.
+/* Served over http(s): the live day files, library.md and saints.md win, so a host can update them alone.
    Opened from disk (file://): use the copies build.py inlined below. */
 const inlined=id=>document.getElementById(id)?.value||'';
 const load=f=>/^https?:$/.test(location.protocol)?fetchText(f):Promise.resolve('');
 const SLOTS=['yesterday','today','tomorrow'];
-Promise.all([load('library.md'),...SLOTS.map(n=>load(n+'.md'))]).then(([l,...ds])=>{
-  l=l||inlined('md-library');ds=ds.map((d,i)=>d||inlined('md-'+SLOTS[i]));
+Promise.all([load('library.md'),load('saints.md'),...SLOTS.map(n=>load(n+'.md'))]).then(([l,q,...ds])=>{
+  l=l||inlined('md-library');q=q||inlined('md-saints');ds=ds.map((d,i)=>d||inlined('md-'+SLOTS[i]));
   if(!l&&!ds.some(Boolean)){$('#day').textContent='No texts found. Run python3 build.py to inline the day files and library.md.';return}
   const days=ds.map(d=>{if(!d)return null;try{return parse(d)}catch(e){return null}});
   const pick=pickDay(days,iso);
   if(!pick.day&&ds.some(Boolean)){$('#day').textContent='None of yesterday.md, today.md or tomorrow.md could be read.';return}
-  try{boot(parse(l),pick.day||parse(''))}catch(err){$('#day').textContent='Something in the day files could not be read: '+err.message}
+  let Q=null;try{Q=parse(q)}catch(e){Q=null}
+  try{boot(parse(l),pick.day||parse(''),Q)}catch(err){$('#day').textContent='Something in the day files could not be read: '+err.message}
 });
 }
 </script>
