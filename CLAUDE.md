@@ -40,32 +40,62 @@ Commit as you go: every finished day file is committed and pushed on its own (se
 below), so a run that is cut off part-way loses only the file it was writing. A day file is never
 committed half-written.
 
+**Slots are never emptied.** `build.py` reads all three slot files every time, so all three must
+exist at every `python3 build.py` and every commit. Between slots, files are **copied** (`cp`),
+never moved (`git mv`, `mv`): a slot keeps its old file until its replacement is copied over it,
+or a finished draft is `mv`ed over it. No slot file is ever deleted; a file that is not wanted is
+simply overwritten. `git add` by name records a copy just as it records a move.
+
+**Interim commits may publish a stale or duplicate slot.** Between the commits of one run, a slot
+can still hold its old date, or two slots can hold the same date (e.g. `28, 29, 28`). That is
+acceptable: the page picks the file dated for the reader's day and otherwise the nearest one with a
+"texts are for" banner, so a stale or duplicate slot never shows a reader wrong-day texts as
+current. It is never a partial file, and the run's last commit leaves exactly T−1, T, T+1.
+
 0. Get `T` with `date -u +%F`, and the three target dates T−1, T, T+1. Read the `date:` of each
    existing day file.
 1. **Normal run** (the previous run landed on T−1, so the files hold T−2, T−1, T):
    - Pre-shuffle check: `tomorrow.md`'s `date` must equal T. If it does not, do not shuffle; go to
      *Self-heal* below.
-   - `today.md` → `yesterday.md`, then `tomorrow.md` → `today.md` (`git mv -f`, or copy and
-     overwrite). Do not commit yet: the shuffle is committed together with the new `tomorrow.md`,
-     never on its own. A shuffle-only commit would leave the buffer at T−1, T with no T+1.
-   - Write a new `tomorrow.md` for T+1 (see *Writing one day file*: it is drafted outside the slot
-     and moved in only when finished).
+   - `cp today.md yesterday.md`, then `cp tomorrow.md today.md` (copies, in that order; never
+     `git mv`). `tomorrow.md` still holds T until it is overwritten. Do not commit yet: the shuffle
+     is committed together with the new `tomorrow.md`, never on its own. A shuffle-only commit
+     would leave the buffer at T−1, T, T with no T+1.
+   - Write a new `tomorrow.md` for T+1 (see *Writing one day file*: it is drafted in
+     `.draft-<T+1>.md` and `mv`ed over `tomorrow.md` only when finished).
    - Post-shuffle check: the three `date:` values are exactly T−1, T, T+1.
    - Commit and push: `yesterday.md`, `today.md`, `tomorrow.md` and `index.html`, as
      `Update for <T+1>: tomorrow (<T+1>)`.
 2. **Self-heal** (a missed run, a double run, a late merge, or a bootstrap): for each slot
    (yesterday = T−1, today = T, tomorrow = T+1), if any existing file already holds that slot's
-   date, move it into that slot; otherwise write that slot fresh. A file whose date is not one of
-   the three is discarded. Fresh slots are written as in *Writing one day file*. **Never shuffle blindly**: a second blind shuffle on the same day would
-   put T+1's texts in `today.md` and lose yesterday. A second run on the same UTC day finds every
-   slot correct and is a **no-op**: it writes and commits nothing.
-   - Do all the moves first. Then write the fresh slots one at a time, in the order today (T),
-     tomorrow (T+1), yesterday (T−1), and commit and push after each one as
-     `Update for <T+1>: <slot> (<that file's date>)`. The first of these commits also carries the
-     moves. If there are moves but no fresh slot, commit the moved files and `index.html` once, as
-     `Update for <T+1>: <slots> (moved)`.
-3. **Bootstrap** (no day files yet, or all stale) is just self-heal with nothing to reuse: write
-   all three for T−1, T, T+1, committing after each.
+   date, reuse it in that slot; otherwise write that slot fresh. A file whose date is not one of
+   the three is overwritten. Fresh slots are written as in *Writing one day file*. **Never shuffle
+   blindly**: a second blind shuffle on the same day would put T+1's texts in `today.md` and lose
+   yesterday. A second run on the same UTC day finds every slot correct and is a **no-op**: it
+   writes and commits nothing. Steps, in this order:
+   1. **Keep**: for every slot to be reused, copy its source file first to `.draft-keep-<date>.md`
+      (`cp`; gitignored). Every source is saved before any slot is overwritten, so no reuse can be
+      lost to an earlier copy, whatever order the old files are in.
+   2. **Reuse**: `cp .draft-keep-<date>.md <slot>.md` for each reused slot. Do not commit yet.
+   3. **Write the fresh slots** one at a time, in the order today (T), tomorrow (T+1), yesterday
+      (T−1): draft `.draft-<date>.md`, `mv` it over the slot, then commit and push as
+      `Update for <T+1>: <slot> (<that file's date>)`. The first of these commits also carries the
+      reused slots. Each commit stages all three slot files and `index.html`. Slots not yet
+      written still hold their old (stale) files, so the build always finds all three.
+   4. If there are reused slots but no fresh slot, commit the three slot files and `index.html`
+      once, as `Update for <T+1>: <slots> (moved)`.
+   5. Delete the `.draft-keep-*.md` files (never staged in any case).
+
+   Example, the run at T = 2026-11-29 with the files at 26, 27, 28 (the previous run failed): keep
+   `tomorrow.md` (28) as `.draft-keep-2026-11-28.md`; reuse it with `cp` over `yesterday.md`
+   (files now 28, 27, 28); write today (29) and commit (28, 29, 28); write tomorrow (30) and commit
+   (28, 29, 30). `build.py` finds all three files at both commits.
+3. **Bootstrap** (no day files yet, or all stale) is self-heal with nothing to reuse: write all
+   three for T−1, T, T+1 in the order above, committing after each. If a slot file **does not
+   exist at all** (a fresh checkout without day files), first `cp` the first finished file into
+   every missing slot as a stand-in before its commit, so `build.py` can read all three; each
+   stand-in is overwritten later by its own fresh file. Stand-ins are duplicate slots, as
+   described above.
 4. **Add 5 saint quotes** to `saints.md` (see the next section). This runs even when the day
    files needed no change.
 5. If `saints.md` changed, `python3 build.py`, then commit `saints.md` and `index.html` as
@@ -199,6 +229,8 @@ when it is finished, so no slot (and no commit) ever holds a partial file.
   three days.
 - Write each day file section by section in a draft, and commit each finished file on its own
   (see *Drafting section by section* and *Committing*).
+- Never empty a slot: copy between slots (`cp`), never `git mv`/`mv`, and never delete a slot
+  file, so `python3 build.py` finds all three at every commit.
 - `library.md` changes only when asked (new chaplet, new series, playlist URLs).
 - `saints.md` only grows: the daily step appends to it; existing quotations are never edited or
   removed unless asked. `saint-roster.txt` changes only when asked.

@@ -31,8 +31,9 @@ the day files on their own. Opened from disk it uses the inlined copies.
 ## Daily update
 
 Every date is a UTC calendar date. A scheduled Claude task runs daily at **00:10 UTC** and rolls
-the buffer forward: `today.md` becomes `yesterday.md`, `tomorrow.md` becomes `today.md`, and a new
-`tomorrow.md` is written for the UTC date 24 hours ahead. Before and after the shuffle it checks the
+the buffer forward: `today.md` is copied over `yesterday.md`, `tomorrow.md` over `today.md`, and a
+new `tomorrow.md` is written for the UTC date 24 hours ahead. Files are copied, never moved, so all
+three always exist and every interim build succeeds. Before and after the shuffle it checks the
 dates, so a missed or doubled run heals itself instead of corrupting the buffer. Each day file is
 drafted section by section outside the served files and moved into its slot only when finished,
 then committed and pushed on its own, so a run that is cut off loses only the file it was writing
