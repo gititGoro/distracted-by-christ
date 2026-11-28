@@ -1,0 +1,208 @@
+# Saint roster for the daily "From the saints" draw.
+# One saint per line. Lines starting with # are group headers or comments; blank lines are ignored.
+# Every entry is a canonized saint (or a Father venerated as a saint) who left recorded words:
+# writings, letters, sermons, or well-documented sayings with a citable source.
+# Each saint appears once. The spelling here is the spelling used in saints.md headings.
+# Draw: grep -v '^#' saint-roster.txt | grep -v '^[[:space:]]*$' | shuf -n 5
+
+# Doctors of the Church (38, with St John Henry Newman, declared 2025)
+St Gregory the Great
+St Ambrose
+St Augustine
+St Jerome
+St John Chrysostom
+St Basil the Great
+St Gregory Nazianzen
+St Athanasius
+St Thomas Aquinas
+St Bonaventure
+St Anselm
+St Isidore of Seville
+St Peter Chrysologus
+St Leo the Great
+St Peter Damian
+St Bernard of Clairvaux
+St Hilary of Poitiers
+St Alphonsus Liguori
+St Francis de Sales
+St Cyril of Alexandria
+St Cyril of Jerusalem
+St John Damascene
+St Bede the Venerable
+St Ephrem the Syrian
+St Peter Canisius
+St John of the Cross
+St Robert Bellarmine
+St Albert the Great
+St Anthony of Padua
+St Lawrence of Brindisi
+St Teresa of Ávila
+St Catherine of Siena
+St Thérèse of Lisieux
+St John of Ávila
+St Hildegard of Bingen
+St Gregory of Narek
+St Irenaeus of Lyons
+St John Henry Newman
+
+# Apostolic Fathers
+St Clement of Rome
+St Ignatius of Antioch
+St Polycarp of Smyrna
+
+# Greek Fathers
+St Justin Martyr
+St Melito of Sardis
+St Hippolytus of Rome
+St Gregory Thaumaturgus
+St Methodius of Olympus
+St Anthony the Great
+St Gregory of Nyssa
+St Amphilochius of Iconium
+St Epiphanius of Salamis
+St Proclus of Constantinople
+St Diadochus of Photice
+St Romanos the Melodist
+St John Climacus
+St Sophronius of Jerusalem
+St Maximus the Confessor
+St Andrew of Crete
+St Germanus of Constantinople
+St Theodore the Studite
+
+# Latin Fathers
+St Cyprian of Carthage
+St Pacian of Barcelona
+St Zeno of Verona
+St Chromatius of Aquileia
+St Paulinus of Nola
+St Maximus of Turin
+St John Cassian
+St Vincent of Lérins
+St Prosper of Aquitaine
+St Fulgentius of Ruspe
+St Caesarius of Arles
+St Ildephonsus of Toledo
+
+# Syriac and other Eastern Fathers
+St Aphrahat the Persian Sage
+St Jacob of Serugh
+St Isaac of Nineveh
+St Nerses Shnorhali
+
+# Medieval
+St Patrick
+St Benedict of Nursia
+St Columba
+St Columbanus
+St Boniface
+St Gregory VII
+St Bruno
+St Stephen Harding
+St Aelred of Rievaulx
+St Thomas Becket
+St Francis of Assisi
+St Clare of Assisi
+St Dominic
+St Elizabeth of Hungary
+St Louis IX of France
+St Richard of Chichester
+St Edmund of Abingdon
+St Gertrude the Great
+St Mechtilde of Hackeborn
+St Angela of Foligno
+St Bridget of Sweden
+St Vincent Ferrer
+St Bernardine of Siena
+St John of Capistrano
+St Lawrence Justinian
+St Antoninus of Florence
+St Joan of Arc
+St Catherine of Bologna
+St Nicholas of Flüe
+St Catherine of Genoa
+St Francis of Paola
+
+# Early modern (16th to 18th century)
+St Thomas More
+St John Fisher
+St Angela Merici
+St Jerome Emiliani
+St Thomas of Villanova
+St Ignatius of Loyola
+St Francis Xavier
+St Peter Faber
+St John of God
+St Peter of Alcantara
+St Philip Neri
+St Charles Borromeo
+St Edmund Campion
+St Robert Southwell
+St Aloysius Gonzaga
+St Camillus de Lellis
+St Mary Magdalene de' Pazzi
+St Catherine de' Ricci
+St Rose of Lima
+St Jane Frances de Chantal
+St Vincent de Paul
+St Louise de Marillac
+St Joseph Calasanz
+St Jean de Brébeuf
+St Isaac Jogues
+St Marie of the Incarnation
+St John Eudes
+St Margaret Mary Alacoque
+St Claude de la Colombière
+St John Baptist de la Salle
+St Louis de Montfort
+St Veronica Giuliani
+St Leonard of Port Maurice
+St Paul of the Cross
+St Junípero Serra
+
+# Modern (19th century to the present)
+St Clement Mary Hofbauer
+St Elizabeth Ann Seton
+St Madeleine Sophie Barat
+St John Vianney
+St Eugene de Mazenod
+St Marcellin Champagnat
+St Vincent Pallotti
+St Joseph Cafasso
+St Jeanne Jugan
+St Anthony Mary Claret
+St Peter Julian Eymard
+St Andrew Kim Taegon
+St John Bosco
+St Dominic Savio
+St Thérèse Couderc
+St Bernadette Soubirous
+St Damien of Molokai
+St Zélie Martin
+St Mariam Baouardy
+St Daniel Comboni
+St Raphael Kalinowski
+St Frances Xavier Cabrini
+St Gemma Galgani
+St Elizabeth of the Trinity
+St Pius X
+St Teresa of the Andes
+St Katharine Drexel
+St Charles de Foucauld
+St Josephine Bakhita
+St Maximilian Kolbe
+St Titus Brandsma
+St Teresa Benedicta of the Cross
+St Faustina Kowalska
+St Rafael Arnáiz Barón
+St Alberto Hurtado
+St Pio of Pietrelcina
+St John XXIII
+St Josemaría Escrivá
+St Gianna Beretta Molla
+St Pier Giorgio Frassati
+St Paul VI
+St Óscar Romero
+St Teresa of Calcutta
+St John Paul II
+St Carlo Acutis

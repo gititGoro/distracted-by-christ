@@ -216,7 +216,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 
 <footer class="band">
   <div class="in">
-    <p class="mute">The texts here come from three day files, <code>yesterday.md</code>, <code>today.md</code> and <code>tomorrow.md</code>, which roll forward each day at 00:10 UTC (the page shows the one dated for your own local date), and <code>library.md</code>, which holds the fixed prayers. Commentaries marked “adapted” are paraphrases; check them against a breviary.</p>
+    <p class="mute">The texts here come from three day files, <code>yesterday.md</code>, <code>today.md</code> and <code>tomorrow.md</code>, which roll forward each day at 00:10 UTC (the page shows the one dated for your own local date), <code>library.md</code>, which holds the fixed prayers, and <code>saints.md</code>, a collection of saint quotations that grows by five every day. Commentaries marked “adapted” are paraphrases; check them against a breviary.</p>
     <details>
       <summary>Prompt for the daily refresh</summary>
       <div class="row" style="margin:12px 0"><button id="copyp">Copy prompt</button><span class="mute" id="copied" aria-live="polite"></span></div>
@@ -293,7 +293,7 @@ const season=d=>{
 };
 const fetchText=f=>fetch(f,{cache:'no-store'}).then(r=>r.ok?r.text():'').catch(()=>'');
 
-function boot(L,D){
+function boot(L,D,Q){
   const m=D.meta,fresh=!m.date||m.date===iso,[sn,sc]=season(today);
   const colour=((fresh&&m.colour)||sc).toLowerCase();
   document.documentElement.style.setProperty('--lit',COL[colour]||COL.green);
@@ -330,11 +330,15 @@ function boot(L,D){
   requestAnimationFrame(()=>goH(hi,false));
 
   /* saints */
-  const qs=D.secs.saints?.items||[];
-  const showQ=i=>{if(!qs.length)return;S.q=(i+qs.length)%qs.length;save();const q=qs[S.q];$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${S.q+1} of ${qs.length}`};
-  $('#qprev').onclick=()=>showQ(S.q-1);
-  $('#qnext').onclick=()=>showQ(S.q+1);
-  showQ(S.q||0);
+  /* the growing collection in saints.md, newest first; the day file's own quotes only if saints.md is missing or empty */
+  const sq=(Q?.secs?.saints?.items||[]).slice().reverse();
+  const qs=sq.length?sq:(D.secs.saints?.items||[]);
+  /* position is kept per day, like the homilies; a new day (or an old numeric value) starts at the newest quote */
+  let qi=S.q&&typeof S.q==='object'&&S.q.d===dkey&&Number.isInteger(S.q.i)?S.q.i:0;
+  const showQ=i=>{if(!qs.length)return;qi=(i%qs.length+qs.length)%qs.length;S.q={d:dkey,i:qi};save();const q=qs[qi];$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${qi+1} of ${qs.length}`};
+  $('#qprev').onclick=()=>showQ(qi-1);
+  $('#qnext').onclick=()=>showQ(qi+1);
+  showQ(qi);
 
   /* chaplets */
   const prayers={};(L.secs.prayers?.items||[]).forEach(p=>prayers[p.name.toLowerCase()]=p.body);
@@ -458,7 +462,7 @@ const PROMPT=`Write the day file for "Distracted by Christ" for {DATE}. The site
 - # Aspirations: 2 to 4 short aspirations that suit the day or feast.
 - # Homilies: 5 or 6 entries. First the day's Gospel, then the coming Sunday's, then passages that fit the season. Each entry: "## Reference | label", the passage as "> " lines, then "### Father | Work, section" and two short paragraphs of commentary from a Father or Doctor (the Office of Readings is a good source). Quote real text. Mark any paraphrase "(adapted)".
 - # Litany | Name: the full litany as "- invocation | response" lines (a line without "|" repeats the last response), then the closing prayer. Choose by feast; otherwise by weekday: Sunday Holy Name, Monday Holy Spirit, Tuesday the Holy Angels or the Precious Blood, Wednesday St Joseph, Thursday the Blessed Sacrament, Friday the Sacred Heart, Saturday Loreto. Put the reason on a "! " line.
-- # Saints: 6 to 8 quotations with exact sources ("## Saint | Work, section"), chosen around today's saint, feast or Gospel. Never invent a quotation.
+- No saints section: saint quotations no longer go in the day files. They live in saints.md, where the daily run adds 5 new ones, each from a saint drawn at random from saint-roster.txt, with an exact source and never invented (see "Add 5 saint quotes" in CLAUDE.md).
 - # Hours: "## Lauds", "## Terce", "## Sext", "## None", "## Vespers", "## Compline", each split into "### Step | note" parts (opening, hymn, each psalm with its antiphon as a "! " line, reading, responsory, Gospel canticle, intercessions, Our Father, prayer, dismissal), following the psalter week. Use a public-domain or freely usable translation.
 Return only the file.`;
 $('#prompt').textContent=PROMPT.replace('{DATE}',iso);
@@ -480,18 +484,19 @@ function pickDay(days,iso){
   return{day:days[1]||ok[0]||null,stale:true};
 }
 
-/* Served over http(s): the live day files and library.md win, so a host can update them alone.
+/* Served over http(s): the live day files, library.md and saints.md win, so a host can update them alone.
    Opened from disk (file://): use the copies build.py inlined below. */
 const inlined=id=>document.getElementById(id)?.value||'';
 const load=f=>/^https?:$/.test(location.protocol)?fetchText(f):Promise.resolve('');
 const SLOTS=['yesterday','today','tomorrow'];
-Promise.all([load('library.md'),...SLOTS.map(n=>load(n+'.md'))]).then(([l,...ds])=>{
-  l=l||inlined('md-library');ds=ds.map((d,i)=>d||inlined('md-'+SLOTS[i]));
+Promise.all([load('library.md'),load('saints.md'),...SLOTS.map(n=>load(n+'.md'))]).then(([l,q,...ds])=>{
+  l=l||inlined('md-library');q=q||inlined('md-saints');ds=ds.map((d,i)=>d||inlined('md-'+SLOTS[i]));
   if(!l&&!ds.some(Boolean)){$('#day').textContent='No texts found. Run python3 build.py to inline the day files and library.md.';return}
   const days=ds.map(d=>{if(!d)return null;try{return parse(d)}catch(e){return null}});
   const pick=pickDay(days,iso);
   if(!pick.day&&ds.some(Boolean)){$('#day').textContent='None of yesterday.md, today.md or tomorrow.md could be read.';return}
-  try{boot(parse(l),pick.day||parse(''))}catch(err){$('#day').textContent='Something in the day files could not be read: '+err.message}
+  let Q=null;try{Q=parse(q)}catch(e){Q=null}
+  try{boot(parse(l),pick.day||parse(''),Q)}catch(err){$('#day').textContent='Something in the day files could not be read: '+err.message}
 });
 }
 </script>
