@@ -22,6 +22,7 @@ data erases them. A note still open when midnight passes moves to the new day th
 | `src/template.html` | The page itself (HTML, CSS, JS), including the scratchpad card. Edit this, never `index.html`. |
 | `build.py` | Inlines `library.md`, `saints.md` and the three day files into `index.html`. |
 | `index.html` | Built output. Committed so it can be opened or hosted as-is. |
+| `fonts/` | Self-hosted web fonts: Google Fonts' latin and latin-ext woff2 files for Cormorant Garamond (600, 700) and EB Garamond (400, 400 italic, 600), with their SIL Open Font License texts (`OFL-*.txt`). Static; publish it alongside `index.html`. |
 
 ## Use
 
@@ -33,6 +34,13 @@ xdg-open index.html     # or open it in any browser; works from disk
 When served over http(s) (S3, GitHub Pages, `python3 -m http.server`) the page fetches the day
 files, `library.md` and `saints.md` live and uses them instead of its inlined copies, so a host can update
 the day files on their own. Opened from disk it uses the inlined copies.
+
+The fonts are self-hosted from `fonts/`, so loading the page sends nothing to Google or any
+other third party. Videos in the "in a year" section load from YouTube only when you press play.
+Markdown files are fetched with `cache:'no-cache'`: the browser revalidates them on every load, so
+an unchanged file costs a `304` with no body while a rotated day file always arrives fresh.
+Opened from disk, some browsers (Firefox, with its strict `file://` origin policy) may refuse the
+fonts in `fonts/` and fall back to Georgia/serif; the page still works fully.
 
 ## Daily update
 

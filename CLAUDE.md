@@ -17,6 +17,9 @@ saints" card and, below it, the Scratchpad card (`#notes`); then chaplet, hours,
 year" and the endless feed. The scratchpad is reader-side only: per-day notes in the browser's
 `localStorage` under `dbc:notes:v1`. No repo file feeds it, and the daily run never touches it.
 
+`fonts/` holds the self-hosted woff2 fonts and their OFL licences. It is static: the daily run
+never touches it, and `build.py` does not inline it (the page references it by relative URL).
+
 ## The three-day buffer
 
 The site keeps three day files, `yesterday.md`, `today.md` and `tomorrow.md`. Each holds the texts
