@@ -9,7 +9,9 @@ Below the saint quotes is a scratchpad for thoughts while reading. It keeps one 
 calendar day (a new day starts blank, and the arrows step back through earlier days that have a
 note), saved as you type. Notes live only in this browser's `localStorage` (key `dbc:notes:v1`):
 nothing is sent or collected, they are not available on other devices, and clearing the browser's
-data erases them. A note still open when midnight passes moves to the new day the next time you type.
+data erases them. A note still open when midnight passes stays on its own day: the next time you
+click or type in the pad, it clears for the new day and a short message says which day kept your
+note and that ‹ steps back to it.
 
 ## Files
 
