@@ -79,3 +79,19 @@ You will have an immortal body, beyond the reach of corruption, together with th
 
 ## St Jean de Brébeuf | Spiritual Notes, 1637 (adapted)
 My God, it grieves me greatly that you are not known. I vow to you never to fail the grace of martyrdom, if in your mercy you offer it to me. May I die only for you, since you were willing to die for me.
+
+<!-- added 2026-11-30 -->
+## St Irenaeus of Lyons | Against Heresies, IV.20.7
+The glory of God is a living man; and the life of man consists in beholding God.
+
+## St Ignatius of Loyola | Spiritual Exercises, 23 (Principle and Foundation)
+Man is created to praise, reverence, and serve God our Lord, and by this means to save his soul.
+
+## St Elizabeth of Hungary | Sayings of the Four Handmaids (adapted)
+How could I wear a crown of gold, when my Lord wears a crown of thorns?
+
+## St Paul VI | Evangelii Nuntiandi, 41
+Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses.
+
+## St Bede the Venerable | Homilies on the Gospels, I.4 (adapted)
+My soul doth magnify the Lord. With these words Mary first acknowledges the gifts granted to her, then recounts the favours God has given to the whole human race. The soul magnifies the Lord when it gives all its inward affection to the praise and service of God, and by keeping his commandments shows that it ever thinks of his power and majesty.
