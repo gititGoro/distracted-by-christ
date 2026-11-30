@@ -92,6 +92,12 @@ p{margin:0 0 12px;max-width:68ch}
 #pad{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:18px;line-height:1.5;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical;min-height:8em;margin:0 0 10px}
 #pad:focus-visible{outline:2px solid var(--lit-ink);outline-offset:2px}
 #pad[readonly]{background:var(--card);color:var(--mute)}
+#nbub{position:relative;display:flex;align-items:center;gap:4px;margin:0 0 14px;padding:2px 2px 2px 14px;background:var(--wash);border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.4;color:var(--ink)}
+#nbub[hidden]{display:none}
+#nbub::after{content:"";position:absolute;left:16px;bottom:-7px;width:12px;height:12px;background:var(--wash);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}
+#nbubt{flex:1;padding:8px 0}
+#nbubx{flex:none;border:0;background:none;color:var(--mute)}
+#nbubx:hover{color:var(--ink)}
 #ndisc{font-size:14px;line-height:1.4;margin:10px 0 0}
 .cgrid{display:grid;gap:24px}
 @media(min-width:900px){.cgrid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
@@ -135,7 +141,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 .mbox p.big{font:600 clamp(30px,5vw,42px)/1.1 "Cormorant Garamond",serif;margin:8px auto 24px;text-wrap:balance}
 .mbox .row{justify-content:center}
 @media(max-width:600px){.lday{display:none}.ribbon{margin-left:auto}.pcard{min-height:240px}}
-@media(prefers-reduced-motion:no-preference){.beads i{transition:transform .25s,background .25s}.track{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:no-preference){.beads i{transition:transform .25s,background .25s}.track{scroll-behavior:smooth}#nbub{animation:nbub .3s ease-out}@keyframes nbub{from{opacity:0;transform:translateY(4px)}}}
 </style>
 </head>
 <body>
@@ -176,6 +182,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
       <div class="card" id="notes">
         <p class="lab"><label for="pad">Scratchpad</label></p>
         <textarea id="pad" rows="6" placeholder="Thoughts while reading…" spellcheck="true"></textarea>
+        <div role="status" aria-live="polite"><p id="nbub" hidden><span id="nbubt"></span><button class="ico" id="nbubx" aria-label="Dismiss">×</button></p></div>
         <div class="ctl"><button class="ico" id="nprev" aria-label="Earlier day">‹</button><span id="nday" aria-live="polite"></span><button class="ico" id="nnext" aria-label="Later day">›</button></div>
         <p class="mute" id="ndisc">Saved only in this browser on this device. Nothing is sent or collected, and it isn't available on your other devices. Clearing your browser data erases it.</p>
       </div>
@@ -324,19 +331,12 @@ const fetchText=f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch((
 const NK='dbc:notes:v1';
 const localISO=(d=new Date())=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`;
 const notePut=(N,day,t)=>{if(String(t||'').trim())N[day]=t;else delete N[day];return N};
-/* typing on the live day: if midnight has passed since the pad was bound to `live`, the note moves to `cur`
-   and `live` is removed; text already on `cur` (another tab) is kept and the pad's text follows it */
-const noteRoll=(N,live,cur,t)=>{
-  if(cur===live){notePut(N,live,t);return{live,text:t}}
-  const ex=N[cur];delete N[live];
-  const text=ex&&ex.trim()&&ex!==t?(t.trim()?ex+'\n\n'+t:ex):t;
-  notePut(N,cur,text);return{live:cur,text};
-};
 /* the days the arrows step through: every day with a note, up to and including the live day */
 const noteDays=(N,live)=>[...new Set([...Object.keys(N).filter(d=>d<live&&String(N[d]||'').trim()),live])].sort();
 try{
   const pad=$('#pad');let mem={},dirty=false;
-  const loadN=()=>{try{const v=JSON.parse(localStorage.getItem(NK));if(v&&typeof v==='object'&&!Array.isArray(v))mem=v}catch(e){}return mem};
+  /* while a write has failed (`dirty`), `mem` holds text storage lacks, so it is not replaced by the stored copy */
+  const loadN=()=>{try{const v=JSON.parse(localStorage.getItem(NK));if(!dirty&&v&&typeof v==='object'&&!Array.isArray(v))mem=v}catch(e){}return mem};
   const saveN=N=>{mem=N;try{localStorage.setItem(NK,JSON.stringify(N));dirty=false}catch(e){}};
   let live=localISO(),view=live;
   const label=d=>d===live?'Today':new Date(d+'T00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'});
@@ -344,14 +344,30 @@ try{
   const show=d=>{const N=loadN();view=d;if(view!==live&&!noteDays(N,live).includes(view))view=live;pad.value=N[view]||'';pad.readOnly=view!==live;ctl(N)};
   /* stepping back onto the last day (the live one) rebinds it to the date now, so a pad left open past midnight shows the new day */
   const step=k=>{const ds=noteDays(loadN(),live);let d=ds[ds.indexOf(view)+k];if(!d)return;if(d===ds[ds.length-1])d=live=localISO();show(d)};
+  const bub=$('#nbub');let btm=0;
+  const unbub=()=>{clearTimeout(btm);bub.hidden=true};
+  /* the local day has changed since the pad was bound to `live`: the note shown belongs to that earlier day and is
+     already stored under it (or written now, if the last save failed). It is never moved or deleted. The pad moves on
+     to the new day, and a reader who was writing is told where yesterday's note went. Any change of date counts,
+     including a timezone or DST change that goes backwards. Idempotent: a second call on the same day does nothing. */
+  const rollover=()=>{
+    const cur=localISO();if(cur===live)return;
+    const prev=live,wasLive=view===live;
+    if(wasLive&&dirty)saveN(notePut(loadN(),prev,pad.value));
+    const left=String(loadN()[prev]||'').trim();
+    live=cur;show(wasLive?live:view);
+    if(!(wasLive&&left))return;
+    $('#nbubt').textContent=`Your note from ${label(prev)} is saved under that day. Use ‹ to see it.`;
+    unbub();bub.hidden=false;btm=setTimeout(unbub,7000);
+  };
+  for(const ev of['focus','keydown','beforeinput'])pad.addEventListener(ev,rollover);
   pad.addEventListener('input',()=>{
-    if(view!==live)return;dirty=true;
-    const N=loadN(),r=noteRoll(N,live,localISO(),pad.value);
-    if(r.text!==pad.value)pad.value=r.text;
-    saveN(N);
-    if(r.live!==live)live=view=r.live;
-    ctl(N);
+    rollover();
+    if(view!==live)return;
+    const N=notePut(loadN(),live,pad.value);dirty=true;
+    saveN(N);ctl(N);
   });
+  $('#nbubx').onclick=unbub;
   const flush=()=>{if(dirty&&view===live)saveN(notePut(loadN(),live,pad.value))};
   addEventListener('pagehide',flush);
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush()});
