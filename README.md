@@ -5,6 +5,12 @@ when you open the tab, gospel homilies from the Church Fathers, saint quotes, pr
 the Liturgy of the Hours, a litany for the day, "in a year" series and an endless feed.
 Your browser remembers your place in all of it.
 
+Below the saint quotes is a scratchpad for thoughts while reading. It keeps one note per local
+calendar day (a new day starts blank, and the arrows step back through earlier days that have a
+note), saved as you type. Notes live only in this browser's `localStorage` (key `dbc:notes:v1`):
+nothing is sent or collected, they are not available on other devices, and clearing the browser's
+data erases them. A note still open when midnight passes moves to the new day the next time you type.
+
 ## Files
 
 | File | What it is |
@@ -13,7 +19,7 @@ Your browser remembers your place in all of it.
 | `library.md` | Fixed texts: prayers, chaplets, rosary mysteries, aspirations, "in a year" series. |
 | `saints.md` | The "From the saints" collection. Five new quotations are added every day and none are removed; the page shows the newest first. |
 | `saint-roster.txt` | The saints the daily run draws five from at random: the Doctors and Fathers of the Church and many more, one per line. |
-| `src/template.html` | The page itself (HTML, CSS, JS). Edit this, never `index.html`. |
+| `src/template.html` | The page itself (HTML, CSS, JS), including the scratchpad card. Edit this, never `index.html`. |
 | `build.py` | Inlines `library.md`, `saints.md` and the three day files into `index.html`. |
 | `index.html` | Built output. Committed so it can be opened or hosted as-is. |
 

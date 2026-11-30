@@ -78,6 +78,10 @@ p{margin:0 0 12px;max-width:68ch}
 #quote{font-size:20px;margin:0 0 10px}
 .who{font-size:16px;margin:0 0 12px}
 .who span{color:var(--mute);font-style:italic}
+#pad{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:18px;line-height:1.5;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical;min-height:8em;margin:0 0 10px}
+#pad:focus-visible{outline:2px solid var(--lit-ink);outline-offset:2px}
+#pad[readonly]{background:var(--card);color:var(--mute)}
+#ndisc{font-size:14px;line-height:1.4;margin:10px 0 0}
 .cgrid{display:grid;gap:24px}
 @media(min-width:900px){.cgrid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
 .pcard{cursor:pointer;padding:clamp(20px,3vw,36px);min-height:300px;display:flex;flex-direction:column;user-select:none}
@@ -153,6 +157,12 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
         <blockquote id="quote"></blockquote>
         <p class="who"><b id="qwho"></b> <span id="qsrc"></span></p>
         <div class="ctl"><button class="ico" id="qprev" aria-label="Previous quote">‹</button><span id="qn"></span><button class="ico" id="qnext" aria-label="Next quote">›</button></div>
+      </div>
+      <div class="card" id="notes">
+        <p class="lab"><label for="pad">Scratchpad</label></p>
+        <textarea id="pad" rows="6" placeholder="Thoughts while reading…" spellcheck="true"></textarea>
+        <div class="ctl"><button class="ico" id="nprev" aria-label="Earlier day">‹</button><span id="nday" aria-live="polite"></span><button class="ico" id="nnext" aria-label="Later day">›</button></div>
+        <p class="mute" id="ndisc">Saved only in this browser on this device. Nothing is sent or collected, and it isn't available on your other devices. Clearing your browser data erases it.</p>
       </div>
     </aside>
   </div>
@@ -292,6 +302,47 @@ const season=d=>{
   return['Ordinary Time','green'];
 };
 const fetchText=f=>fetch(f,{cache:'no-store'}).then(r=>r.ok?r.text():'').catch(()=>'');
+
+/* scratchpad: one note per local calendar day, kept in its own key so a long note never touches the UI state.
+   It needs only localStorage, so it starts before the day files load and works for the session without it. */
+const NK='dbc:notes:v1';
+const localISO=(d=new Date())=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`;
+const notePut=(N,day,t)=>{if(String(t||'').trim())N[day]=t;else delete N[day];return N};
+/* typing on the live day: if midnight has passed since the pad was bound to `live`, the note moves to `cur`
+   and `live` is removed; text already on `cur` (another tab) is kept and the pad's text follows it */
+const noteRoll=(N,live,cur,t)=>{
+  if(cur===live){notePut(N,live,t);return{live,text:t}}
+  const ex=N[cur];delete N[live];
+  const text=ex&&ex.trim()&&ex!==t?(t.trim()?ex+'\n\n'+t:ex):t;
+  notePut(N,cur,text);return{live:cur,text};
+};
+/* the days the arrows step through: every day with a note, up to and including the live day */
+const noteDays=(N,live)=>[...new Set([...Object.keys(N).filter(d=>d<live&&String(N[d]||'').trim()),live])].sort();
+try{
+  const pad=$('#pad');let mem={},dirty=false;
+  const loadN=()=>{try{const v=JSON.parse(localStorage.getItem(NK));if(v&&typeof v==='object'&&!Array.isArray(v))mem=v}catch(e){}return mem};
+  const saveN=N=>{mem=N;try{localStorage.setItem(NK,JSON.stringify(N));dirty=false}catch(e){}};
+  let live=localISO(),view=live;
+  const label=d=>d===live?'Today':new Date(d+'T00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  const ctl=N=>{const ds=noteDays(N,live),i=ds.indexOf(view);$('#nday').textContent=label(view);$('#nprev').disabled=i<=0;$('#nnext').disabled=view===live};
+  const show=d=>{const N=loadN();view=d;if(view!==live&&!noteDays(N,live).includes(view))view=live;pad.value=N[view]||'';pad.readOnly=view!==live;ctl(N)};
+  /* stepping back onto the last day (the live one) rebinds it to the date now, so a pad left open past midnight shows the new day */
+  const step=k=>{const ds=noteDays(loadN(),live);let d=ds[ds.indexOf(view)+k];if(!d)return;if(d===ds[ds.length-1])d=live=localISO();show(d)};
+  pad.addEventListener('input',()=>{
+    if(view!==live)return;dirty=true;
+    const N=loadN(),r=noteRoll(N,live,localISO(),pad.value);
+    if(r.text!==pad.value)pad.value=r.text;
+    saveN(N);
+    if(r.live!==live)live=view=r.live;
+    ctl(N);
+  });
+  const flush=()=>{if(dirty&&view===live)saveN(notePut(loadN(),live,pad.value))};
+  addEventListener('pagehide',flush);
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush()});
+  $('#nprev').onclick=()=>step(-1);
+  $('#nnext').onclick=()=>step(1);
+  show(live);
+}catch(e){}
 
 function boot(L,D,Q){
   const m=D.meta,fresh=!m.date||m.date===iso,[sn,sc]=season(today);

@@ -12,6 +12,11 @@ Besides the three day files and `library.md`, two files feed the "From the saint
   headers. Every entry is a saint who left recorded words. The name in a `saints.md` heading is
   spelled exactly as in the roster. Extend the roster by hand, or in a run only when asked.
 
+Page layout: the homily leaves on the left; on the right the Aspiration card, the "From the
+saints" card and, below it, the Scratchpad card (`#notes`); then chaplet, hours, litany, "in a
+year" and the endless feed. The scratchpad is reader-side only: per-day notes in the browser's
+`localStorage` under `dbc:notes:v1`. No repo file feeds it, and the daily run never touches it.
+
 ## The three-day buffer
 
 The site keeps three day files, `yesterday.md`, `today.md` and `tomorrow.md`. Each holds the texts
