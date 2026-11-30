@@ -5,6 +5,10 @@ Format: "# Section", "## Item | subtitle", "### Sub-item | subtitle".
 "! text" renders a red rubric. "> text" renders a quotation.
 Chaplet steps: names from # Prayers, separated by ";". "×10" repeats one; "5 × [a; b ×10]" repeats a group.
 "Mystery" inside a group is replaced by the day's rosary mystery for that decade.
+In a Year items: "start: MM-DD", "days: N", "url: https://..." ({day} is replaced; the link-out fallback).
+"list: <playlist id>" plays the day in an in-page player instead. "offset: n" is the playlist position of
+day N minus N; where intros or reordering break that, give "day:offset" pairs ("3 6:4 27:5" = days 1-5
+offset 3, days 6-26 offset 4, day 27 on offset 5). Re-check offsets if the playlist changes.
 -->
 
 # Aspirations
@@ -167,16 +171,22 @@ Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts; tha
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Bible+in+a+Year+Fr+Mike+Schmitz+Day+{day}
+list: PL0QzUlsjD3k3UnRBLz_Y3DYQGv-mQAqy0
+offset: 3 6:4 27:5 52:6 81:7 99:8 106:9 154:10 162:11 184:12 258:13 267:14 282:15 313:16 322:17
 
 ## Catechism in a Year | Fr Mike Schmitz, Ascension
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Catechism+in+a+Year+Fr+Mike+Schmitz+Day+{day}
+list: PLHprCs14Z-sCSlrl1ueVisUKm3lnvqC0S
+offset: 1
 
 ## Rosary in a Year | Ascension
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Rosary+in+a+Year+Ascension+Day+{day}
+list: PLa3qQN5y1Q4QnzJASr6p1y7XCNH3ro1Uy
+offset: 1 8:356 16:-6 69:-5 189:-4 209:-3 336:-2
 
 ## Diary of St Faustina in a Year | Search
 start: 01-01

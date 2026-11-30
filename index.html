@@ -106,6 +106,10 @@ p{margin:0 0 12px;max-width:68ch}
 .meter{height:6px;background:var(--line);border-radius:3px;margin:8px 0 14px}
 .meter i{display:block;height:100%;background:var(--lit-ink);border-radius:3px}
 .watch{display:inline-flex;align-items:center;min-height:44px;font-size:18px}
+.player{aspect-ratio:16/9;width:100%;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;margin:4px 0 6px}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.ytalt{margin:0 0 12px;font-size:15px}
+.ytalt a{color:var(--mute)}
 .feed{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
 .fc{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--card)}
 .fc.a{background:var(--wash);text-align:center}
@@ -250,6 +254,10 @@ Format: &quot;# Section&quot;, &quot;## Item | subtitle&quot;, &quot;### Sub-ite
 &quot;! text&quot; renders a red rubric. &quot;&gt; text&quot; renders a quotation.
 Chaplet steps: names from # Prayers, separated by &quot;;&quot;. &quot;×10&quot; repeats one; &quot;5 × [a; b ×10]&quot; repeats a group.
 &quot;Mystery&quot; inside a group is replaced by the day&#x27;s rosary mystery for that decade.
+In a Year items: &quot;start: MM-DD&quot;, &quot;days: N&quot;, &quot;url: https://...&quot; ({day} is replaced; the link-out fallback).
+&quot;list: &lt;playlist id&gt;&quot; plays the day in an in-page player instead. &quot;offset: n&quot; is the playlist position of
+day N minus N; where intros or reordering break that, give &quot;day:offset&quot; pairs (&quot;3 6:4 27:5&quot; = days 1-5
+offset 3, days 6-26 offset 4, day 27 on offset 5). Re-check offsets if the playlist changes.
 --&gt;
 
 # Aspirations
@@ -412,16 +420,22 @@ Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts; tha
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Bible+in+a+Year+Fr+Mike+Schmitz+Day+{day}
+list: PL0QzUlsjD3k3UnRBLz_Y3DYQGv-mQAqy0
+offset: 3 6:4 27:5 52:6 81:7 99:8 106:9 154:10 162:11 184:12 258:13 267:14 282:15 313:16 322:17
 
 ## Catechism in a Year | Fr Mike Schmitz, Ascension
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Catechism+in+a+Year+Fr+Mike+Schmitz+Day+{day}
+list: PLHprCs14Z-sCSlrl1ueVisUKm3lnvqC0S
+offset: 1
 
 ## Rosary in a Year | Ascension
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Rosary+in+a+Year+Ascension+Day+{day}
+list: PLa3qQN5y1Q4QnzJASr6p1y7XCNH3ro1Uy
+offset: 1 8:356 16:-6 69:-5 189:-4 209:-3 336:-2
 
 ## Diary of St Faustina in a Year | Search
 start: 01-01
@@ -1645,11 +1659,30 @@ function boot(L,D,Q){
     if(s)return Math.max(1,Math.min(n,s.day+Math.round((today-new Date(s.set+'T00:00'))/DAY)));
     const [mo,da]=(y.start||'01-01').split('-').map(Number);let st=new Date(today.getFullYear(),mo-1,da);if(st>today)st=new Date(today.getFullYear()-1,mo-1,da);
     return Math.max(1,Math.min(n,Math.round((today-st)/DAY)+1))};
-  const renderY=()=>{$('#ygrid').innerHTML=ys.map((y,i)=>{const d=yday(y),n=+y.days||365,u=/^https:\/\//.test(y.url||'')?y.url.replace('{day}',d):'';
+  /* in-page player: a series with a valid "list:" plays its day from that playlist, loaded only on click.
+     Embeds fail from file: (no referrer), so there the plain link is kept. */
+  const ylist=y=>/^[A-Za-z0-9_-]+$/.test(y.list||'')&&/^https?:$/.test(location.protocol)?y.list:'';
+  const ypos=(y,d)=>{let at=0,off=0;String(y.offset||'').split(/[\s,]+/).forEach(t=>{const m=t.match(/^(?:(\d+):)?(-?\d+)$/);if(m){const f=m[1]?+m[1]:1;if(f<=d&&f>=at){at=f;off=+m[2]}}});return Math.max(1,d+off)};
+  let ytApi=null;
+  const ytLoad=()=>ytApi||(ytApi=new Promise((ok,no)=>{if(window.YT&&YT.Player)return ok(YT);const prev=window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady=()=>{prev&&prev();ok(YT)};const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>{ytApi=null;sc.remove();no()};document.head.append(sc)}));
+  const yurl=(y,d)=>/^https:\/\//.test(y.url||'')?y.url.replace('{day}',d):'';
+  const ycard=(y,i)=>{const d=yday(y),n=+y.days||365,u=yurl(y,d),l=ylist(y);
     return`<div class="card"><p class="lab">${esc(y.by)}</p><h3>${esc(y.name)}</h3><p class="ynum">Day ${d}</p><div class="meter"><i style="width:${(d/n*100).toFixed(1)}%"></i></div>
-    ${u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">Watch day ${d} on YouTube →</a></p>`:''}
-    <div class="row"><button class="ico" data-y="${i}" data-d="-1" aria-label="Previous day">−</button><button class="ico" data-y="${i}" data-d="1" aria-label="Next day">+</button><span class="mute">of ${n}</span></div></div>`}).join('')};
-  $('#ygrid').onclick=e=>{const b=e.target.closest('button[data-y]');if(!b)return;const y=ys[+b.dataset.y];S.y[y.name]={day:Math.max(1,yday(y)+ +b.dataset.d),set:iso};save();renderY()};
+    ${l?`<div class="player"><button class="pri" data-play="${i}">▶ Play day ${d}</button></div>${u?`<p class="ytalt"><a href="${esc(u)}" target="_blank" rel="noopener">Trouble playing? Open on YouTube</a></p>`:''}`
+      :u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">Watch day ${d} on YouTube →</a></p>`:''}
+    <div class="row"><button class="ico" data-y="${i}" data-d="-1" aria-label="Previous day">−</button><button class="ico" data-y="${i}" data-d="1" aria-label="Next day">+</button><span class="mute">of ${n}</span></div></div>`};
+  const renderY=()=>{$('#ygrid').innerHTML=ys.map(ycard).join('')};
+  const yplay=b=>{const i=+b.dataset.play,y=ys[i],d=yday(y),box=b.parentNode,l=ylist(y);if(!l)return;
+    box.innerHTML='<div></div>';
+    ytLoad().then(YT=>{if(!box.isConnected)return;const p=new YT.Player(box.firstChild,{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',
+      playerVars:{rel:0,playsinline:1,modestbranding:1},
+      events:{onReady:e=>{const f=e.target.getIframe();f.title=`${y.name} — day ${d}`;
+        e.target.loadPlaylist({list:l,listType:'playlist',index:ypos(y,d)-1})}}})})
+    .catch(()=>{if(!box.isConnected)return;const u=yurl(y,d);box.nextElementSibling?.classList.contains('ytalt')&&box.nextElementSibling.remove();box.outerHTML=u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">Watch day ${d} on YouTube →</a></p>`:''})};
+  $('#ygrid').onclick=e=>{const pb=e.target.closest('button[data-play]');if(pb)return yplay(pb);
+    const b=e.target.closest('button[data-y]');if(!b)return;const i=+b.dataset.y,y=ys[i];S.y[y.name]={day:Math.max(1,yday(y)+ +b.dataset.d),set:iso};save();
+    const c=b.closest('.card');c.outerHTML=ycard(y,i);$('#ygrid').children[i]?.querySelector(`button[data-d="${b.dataset.d}"]`)?.focus()};
   renderY();
 
   /* endless feed */

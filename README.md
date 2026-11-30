@@ -16,7 +16,7 @@ data erases them. A note still open when midnight passes moves to the new day th
 | File | What it is |
 |---|---|
 | `yesterday.md`, `today.md`, `tomorrow.md` | The day's texts for three UTC dates (T−1, T, T+1). Rolled forward every day at 00:10 UTC. The page shows the one dated for the reader's local date. |
-| `library.md` | Fixed texts: prayers, chaplets, rosary mysteries, aspirations, "in a year" series. |
+| `library.md` | Fixed texts: prayers, chaplets, rosary mysteries, aspirations, "in a year" series. An "in a year" series with a `list:` playlist id (and `offset:`) plays its day in an in-page player; without one, it links to `url:`. The format is described at the top of the file. |
 | `saints.md` | The "From the saints" collection. Five new quotations are added every day and none are removed; the page shows the newest first. |
 | `saint-roster.txt` | The saints the daily run draws five from at random: the Doctors and Fathers of the Church and many more, one per line. |
 | `src/template.html` | The page itself (HTML, CSS, JS), including the scratchpad card. Edit this, never `index.html`. |

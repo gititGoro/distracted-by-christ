@@ -237,6 +237,9 @@ when it is finished, so no slot (and no commit) ever holds a partial file.
 - Never empty a slot: copy between slots (`cp`), never `git mv`/`mv`, and never delete a slot
   file, so `python3 build.py` finds all three at every commit.
 - `library.md` changes only when asked (new chaplet, new series, playlist URLs).
+  "In a year" series take `start:`, `days:`, `url:` (the link, `{day}` replaced) and optionally
+  `list:` (a YouTube playlist id, played in-page) with `offset:` (playlist position minus day, or
+  `day:offset` pairs where intros break it). The format is described at the top of `library.md`.
 - `saints.md` only grows: the daily step appends to it; existing quotations are never edited or
   removed unless asked. `saint-roster.txt` changes only when asked.
 - Stage files by name; never `git add -A`.
