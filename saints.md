@@ -95,3 +95,19 @@ Modern man listens more willingly to witnesses than to teachers, and if he does 
 
 ## St Bede the Venerable | Homilies on the Gospels, I.4 (adapted)
 My soul doth magnify the Lord. With these words Mary first acknowledges the gifts granted to her, then recounts the favours God has given to the whole human race. The soul magnifies the Lord when it gives all its inward affection to the praise and service of God, and by keeping his commandments shows that it ever thinks of his power and majesty.
+
+<!-- added 2026-12-01 -->
+## St Thomas Aquinas | Collationes on the Two Precepts of Charity, prologue (adapted)
+Three things are necessary for the salvation of man: to know what he ought to believe, to know what he ought to desire, and to know what he ought to do.
+
+## St Charles Borromeo | Sermon at his last synod, Acta Ecclesiae Mediolanensis (adapted)
+If a tiny spark of God's love already burns within you, do not expose it to the wind, for it may get blown out. Keep the stove tightly shut, so that it will not lose its heat and grow cold.
+
+## St Columbanus | Instructions, 1.5 (adapted)
+Seek the supreme wisdom, not by verbal debate, but by the perfection of a good life; not with the tongue, but with the faith that comes from singleness of heart.
+
+## St Nicholas of Flüe | Prayer of Brother Klaus
+My Lord and my God, take from me everything that keeps me from thee. My Lord and my God, give me everything that brings me closer to thee. My Lord and my God, take me from myself and give me wholly to thee.
+
+## St Theodore the Studite | Oration on the Adoration of the Cross (adapted)
+How precious the gift of the cross, how splendid to contemplate! In the cross there is no mingling of good and evil, as in the tree of paradise: it is wholly beautiful to behold and good to taste. The fruit of this tree is not death but life, not darkness but light.
