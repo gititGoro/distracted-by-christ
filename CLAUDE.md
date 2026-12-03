@@ -248,24 +248,46 @@ when it is finished, so no slot (and no commit) ever holds a partial file.
    - to write in parts of about 12 lines, to copy text a current day file already carries
      (`sed -n 'A,Bp'`), and to reply with only the line count it added, never the text.
 
-   Then check the draft with `tail`/`grep` (not by printing whole sections). If the subagent fails
-   or its part is missing, delete any partial lines it left (`head -n <old line count>` into a
-   temporary file, then `mv`) and start a fresh subagent with smaller parts or a different passage.
-   A local, interactive session may write sections itself.
-5. **If a write is blocked**, how often to retry depends on where the run is:
+   Then check the draft with `tail`/`grep` (not by printing whole sections), and note its line
+   count before each subagent starts. A local, interactive session may write sections itself.
+5. **If a subagent fails**, it gets up to **two retries**, so the section has three attempts in
+   all. A blocked subagent ends without reporting back, so the main session sees an error or a
+   missing reply. Before each retry, it works out what went wrong and changes the plan, so the
+   retry is never the same request again:
+   - **Find where it stopped.** Compare the draft with its line count from before the subagent
+     started, and `grep` the headings it added. Each `cat >>` part is written whole, so the
+     finished parts can stay. The retry continues from the first missing part, and its
+     specification says which lines are already there.
+   - **Guess the cause from what is missing.** A part that stopped partway through a long fixed
+     text (a litany, a psalm, a hymn) suggests length, so the retry writes in parts of about 6
+     lines. A part that stopped on one particular passage or quotation suggests that passage, so
+     the retry uses a different passage, Father or psalm, a shorter quotation, or an `(adapted)`
+     paraphrase where the rules allow one. A subagent that added nothing at all may have failed
+     for a reason unrelated to the text. Retry it once unchanged before changing the content.
+   - **Narrow the job.** Split what is left into smaller subagents, for example one homily or
+     one psalm each, so another failure costs less.
+   - **Clean up only what is broken.** If the draft ends with an incomplete line or a heading with
+     nothing under it, cut back to the last whole part (`head -n <count>` into a temporary file,
+     then `mv`).
+
+   After the second retry fails, stop trying that section. Keep its heading, write the `! `
+   omission line (see below), and go on to the next section. Count retries per section, not
+   per run, so one hard section does not use up the retries for the rest.
+6. **If a write is blocked in the main session**, how often to retry depends on where the run is:
    - **Scheduled run** (started by the cloud scheduled task "Distracted by Christ — daily update":
-     its prompt says it was fired by that routine). The section's subagent is the one blocked;
-     try up to three fresh subagents for it, each with smaller parts or a different passage.
+     its prompt says it was fired by that routine). Section text is written by subagents (step 5).
+     A block in the main session itself usually ends the run, so the main session keeps its own
+     output to specifications and checks.
    - **Local, interactive session** (a person asked for it in their own terminal). Retry as often
      as is useful, each time in smaller parts or with a different passage or a shorter quotation.
 
    If a section still cannot be written, keep its heading and write under it a `! ` line saying
    the section is omitted today (`! The second homily is omitted today.`), and carry on with the
    next section. Do not abandon the file.
-6. Check the draft before moving it: front matter `date: X`, and the headings `# Aspirations`,
+7. Check the draft before moving it: front matter `date: X`, and the headings `# Aspirations`,
    `# Homilies`, `# Litany |`, `# Hours` and every hour the current day files carry, are all
    present, e.g. `grep -c '^# \(Aspirations\|Homilies\|Litany\|Hours\)' .draft-X.md` gives 4.
-7. Only then `mv .draft-X.md <slot>.md` and commit it as *Committing* describes.
+8. Only then `mv .draft-X.md <slot>.md` and commit it as *Committing* describes.
 
 ## Rules
 
