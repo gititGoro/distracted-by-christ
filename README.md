@@ -58,6 +58,10 @@ Douay-Rheims (Challoner), with the Douay or Coverdale psalter for the psalms. Th
 draws five saints at random from `saint-roster.txt` and adds one genuine quotation from each to
 `saints.md`, once per UTC day. `CLAUDE.md` holds the procedure.
 
+Every commit of the run stamps all three day files with an `updated:` time, and the header shows
+it under the site name ("Updated 4 Dec 2026, 03:40 UTC"). If that time is not from shortly after
+00:10 UTC today, the run did not finish.
+
 Why three files cover everyone: local time runs from UTC−12 to UTC+14, so a reader's local date is
 always within a day of the UTC date. Between runs the buffer holds T−1, T and T+1. In the ten
 minutes before a run (T−2, T−1, T) every reader's date is still T−1 or T. Readers stay covered through the run and the Pages deploy, as long as

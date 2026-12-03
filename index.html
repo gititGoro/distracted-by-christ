@@ -46,6 +46,8 @@ select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--
 .top{position:sticky;top:0;z-index:5;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 .bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:16px;min-height:64px}
 .brand{font:700 26px/1 "Cormorant Garamond",serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brandbox{display:flex;flex-direction:column;gap:3px}
+#updated{font-size:12px;line-height:1;color:var(--mute);white-space:nowrap}
 .lday{flex:1;font-size:16px;line-height:1.3}
 .lday span{display:block;color:var(--mute)}
 .ribbon{align-self:flex-start;background:var(--lit);color:#fff;padding:10px 14px 22px;font-size:15px;line-height:1.2;text-align:center;clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 12px),0 100%);margin-bottom:-14px;max-width:9em}
@@ -147,7 +149,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 <body>
 <header class="top">
   <div class="bar">
-    <a class="brand" href="#homily">Distracted by Christ</a>
+    <div class="brandbox"><a class="brand" href="#homily">Distracted by Christ</a><small id="updated" hidden></small></div>
     <div class="lday"><b id="day">Loading the day…</b><span id="memo"></span></div>
     <div class="ribbon"><span id="season"></span><small id="colour"></small></div>
   </div>
@@ -1756,6 +1758,17 @@ function pickDay(days,iso){
   return{day:days[1]||ok[0]||null,stale:true};
 }
 
+/* "Updated …" under the brand: the newest `updated:` (UTC, YYYY-MM-DDTHH:MMZ) in the three day
+   files. Every run stamps all three with the same time, so it shows when the site last changed. */
+function showUpdated(days){
+  const t=days.map(d=>d&&d.meta&&Date.parse(d.meta.updated||'')).filter(n=>n>0);
+  if(!t.length)return;
+  const d=new Date(Math.max(...t)),el=$('#updated');
+  el.textContent='Updated '+d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})+', '+d.toISOString().slice(11,16)+' UTC';
+  el.title='Last update to the day files (yesterday.md, today.md, tomorrow.md)';
+  el.hidden=false;
+}
+
 /* Served over http(s): the live day files, library.md and saints.md win, so a host can update them alone.
    Opened from disk (file://): use the copies build.py inlined below. */
 const inlined=id=>document.getElementById(id)?.value||'';
@@ -1766,6 +1779,7 @@ Promise.all([load('library.md'),load('saints.md'),...SLOTS.map(n=>load(n+'.md'))
   if(!l&&!ds.some(Boolean)){$('#day').textContent='No texts found. Run python3 build.py to inline the day files and library.md.';return}
   const days=ds.map(d=>{if(!d)return null;try{return parse(d)}catch(e){return null}});
   const pick=pickDay(days,iso);
+  showUpdated(days);
   if(!pick.day&&ds.some(Boolean)){$('#day').textContent='None of yesterday.md, today.md or tomorrow.md could be read.';return}
   let Q=null;try{Q=parse(q)}catch(e){Q=null}
   try{boot(parse(l),pick.day||parse(''),Q)}catch(err){$('#day').textContent='Something in the day files could not be read: '+err.message}
