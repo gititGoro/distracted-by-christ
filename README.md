@@ -13,6 +13,11 @@ data erases them. A note still open when midnight passes stays on its own day: t
 click or type in the pad, it clears for the new day and a short message says which day kept your
 note and that ‹ steps back to it.
 
+In the pray-along chaplet, **Auto** steps through the prayers by itself, silently turning each word red as
+it is "read" at the speed you pick (1 slowest, 10 fastest, remembered in this browser) and pausing
+briefly before the next prayer; it is off whenever the page loads and switches itself off at the end
+of the chaplet or when the day changes.
+
 ## Files
 
 | File | What it is |
