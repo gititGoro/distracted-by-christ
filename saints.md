@@ -127,3 +127,19 @@ I confess with faith and adore thee, O Father, Son and Holy Spirit, uncreated an
 
 ## St Mary Magdalene de' Pazzi | Revelations and Trials (adapted)
 Come, Holy Spirit. You, Spirit of truth, are the reward of the saints, the refreshment of souls, light in darkness, riches to the poor, treasure to lovers, food for the hungry, comfort to the wanderer; in a word, you are the one in whom all treasures are contained.
+
+<!-- added 2026-12-03 -->
+## St Cyprian of Carthage | On the Unity of the Catholic Church, 6
+He can no longer have God for his Father, who has not the Church for his mother.
+
+## St Clare of Assisi | Third Letter to Agnes of Prague, 12-13 (adapted)
+Place your mind before the mirror of eternity; place your soul in the brilliance of glory; place your heart in the figure of the divine substance, and through contemplation transform your whole being into the image of the Godhead itself.
+
+## St Louis IX of France | Teachings to his son Philip, 2 (adapted)
+If God sends you adversity, receive it in patience and give thanks to our Lord, and think that you have deserved it; and if he gives you prosperity, thank him humbly, so that you be not made worse by pride, or in any other way, by that which ought to make you better.
+
+## St Elizabeth Ann Seton | Conference to her Sisters (adapted)
+The first end I propose in our daily work is to do the will of God; secondly, to do it in the manner he wills it; and thirdly, to do it because it is his will.
+
+## St Pius X | E Supremi, 4
+We proclaim that We have no other program in the Supreme Pontificate but that "of restoring all things in Christ."
