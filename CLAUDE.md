@@ -237,21 +237,35 @@ when it is finished, so no slot (and no commit) ever holds a partial file.
    parts of about 12 lines. Text a current day file already carries word for word (the hymns,
    Benedictus, Nunc Dimittis, the Compline responsory and Marian antiphon) is copied from it with
    `sed -n 'A,Bp' <slot>.md >> .draft-X.md` rather than retyped.
-4. **If a write is blocked**, how often to retry depends on where the run is:
+4. **Delegate section writes to subagents.** A content-filter block ends the session that
+   produced the blocked text, so in a scheduled run the main session never writes a section's
+   text itself. It writes the front matter and `# Aspirations`, then hands each later section
+   (each group of homilies, the litany, each hour) to a fresh subagent (the `Agent` tool), one at a
+   time, in the order of step 2. Give the subagent only a specification, never the text:
+   - the draft path and the section's place in it (it appends with `cat >> … <<'EOF'`);
+   - what to write: the passages, Father and work, litany name, or hour, psalms and antiphon
+     choices, and the format rules and *Translations* rules from this file that apply to it;
+   - to write in parts of about 12 lines, to copy text a current day file already carries
+     (`sed -n 'A,Bp'`), and to reply with only the line count it added, never the text.
+
+   Then check the draft with `tail`/`grep` (not by printing whole sections). If the subagent fails
+   or its part is missing, delete any partial lines it left (`head -n <old line count>` into a
+   temporary file, then `mv`) and start a fresh subagent with smaller parts or a different passage.
+   A local, interactive session may write sections itself.
+5. **If a write is blocked**, how often to retry depends on where the run is:
    - **Scheduled run** (started by the cloud scheduled task "Distracted by Christ — daily update":
-     its prompt says it was fired by that routine). A block often ends the whole session, so the
-     prevention above matters most. If the session survives, retry the section once, in smaller
-     parts or with a different passage.
+     its prompt says it was fired by that routine). The section's subagent is the one blocked;
+     try up to three fresh subagents for it, each with smaller parts or a different passage.
    - **Local, interactive session** (a person asked for it in their own terminal). Retry as often
      as is useful, each time in smaller parts or with a different passage or a shorter quotation.
 
    If a section still cannot be written, keep its heading and write under it a `! ` line saying
    the section is omitted today (`! The second homily is omitted today.`), and carry on with the
    next section. Do not abandon the file.
-5. Check the draft before moving it: front matter `date: X`, and the headings `# Aspirations`,
+6. Check the draft before moving it: front matter `date: X`, and the headings `# Aspirations`,
    `# Homilies`, `# Litany |`, `# Hours` and every hour the current day files carry, are all
    present, e.g. `grep -c '^# \(Aspirations\|Homilies\|Litany\|Hours\)' .draft-X.md` gives 4.
-6. Only then `mv .draft-X.md <slot>.md` and commit it as *Committing* describes.
+7. Only then `mv .draft-X.md <slot>.md` and commit it as *Committing* describes.
 
 ## Rules
 

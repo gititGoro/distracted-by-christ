@@ -127,19 +127,3 @@ I confess with faith and adore thee, O Father, Son and Holy Spirit, uncreated an
 
 ## St Mary Magdalene de' Pazzi | Revelations and Trials (adapted)
 Come, Holy Spirit. You, Spirit of truth, are the reward of the saints, the refreshment of souls, light in darkness, riches to the poor, treasure to lovers, food for the hungry, comfort to the wanderer; in a word, you are the one in whom all treasures are contained.
-
-<!-- added 2026-12-03 -->
-## St Benedict of Nursia | Rule, 72.11-12
-Let them prefer nothing whatever to Christ, and may he bring us all alike to life everlasting.
-
-## St Edmund Campion | Letter to the Lords of the Privy Council ("Campion's Brag"), 1580, 8
-The expense is reckoned, the enterprise is begun; it is of God, it cannot be withstood. So the faith was planted: so it must be restored.
-
-## St Chromatius of Aquileia | Tractates on Matthew, 5 (adapted)
-The Lord called his disciples the salt of the earth because they season with heavenly wisdom the hearts of men, made dull by the devil. He called them the light of the world because, lit by him who is the true and everlasting light, they themselves became light for those sitting in darkness.
-
-## St Cyril of Jerusalem | Catechetical Lectures, 18.23 (adapted)
-The Church is called catholic because it is spread through the whole world, from one end of the earth to the other; because it teaches fully, without leaving anything out, every doctrine men need to know; and because it brings every kind of person under godliness and heals every kind of sin.
-
-## St Gregory Nazianzen | Oration 14, On Love for the Poor, 40 (adapted)
-Let us take care of Christ while there is still time. Let us visit Christ in his sickness, give to Christ to eat, clothe Christ when he is naked, and honour Christ in the poor who lie before us on the ground.
