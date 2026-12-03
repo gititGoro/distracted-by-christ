@@ -113,7 +113,9 @@ p{margin:0 0 12px;max-width:68ch}
 .beads i.done{background:var(--lit-ink)}
 .beads i.now{background:var(--rub);border-color:var(--rub);transform:scale(1.35)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
-.chips button[aria-pressed=true]{background:var(--lit);border-color:var(--lit);color:#fff}
+.chips button[aria-pressed=true],#cauto[aria-pressed=true]{background:var(--lit);border-color:var(--lit);color:#fff}
+.w.on{color:var(--rub)}
+#cspdl[hidden]{display:none}
 .chips button.none{color:var(--mute);border-style:dashed}
 .outline{display:flex;flex-wrap:wrap;gap:4px 2px;font-size:16px;margin:0 0 16px}
 .outline button{min-height:36px;padding:0 10px;border:0;background:none;color:var(--mute)}
@@ -143,7 +145,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 .mbox p.big{font:600 clamp(30px,5vw,42px)/1.1 "Cormorant Garamond",serif;margin:8px auto 24px;text-wrap:balance}
 .mbox .row{justify-content:center}
 @media(max-width:600px){.lday{display:none}.ribbon{margin-left:auto}.pcard{min-height:240px}}
-@media(prefers-reduced-motion:no-preference){.beads i{transition:transform .25s,background .25s}.track{scroll-behavior:smooth}#nbub{animation:nbub .3s ease-out}@keyframes nbub{from{opacity:0;transform:translateY(4px)}}}
+@media(prefers-reduced-motion:no-preference){.beads i{transition:transform .25s,background .25s}.w{transition:color .15s}.track{scroll-behavior:smooth}#nbub{animation:nbub .3s ease-out}@keyframes nbub{from{opacity:0;transform:translateY(4px)}}}
 </style>
 </head>
 <body>
@@ -206,7 +208,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
         <p class="lab" id="cset"></p>
         <div class="beads" id="beads" aria-hidden="true"></div>
         <p class="mute" id="cprog"></p>
-        <div class="row"><button id="cback">Back one</button><button id="crestart">Start again</button></div>
+        <div class="row"><button id="cback">Back one</button><button id="crestart">Start again</button><button id="cauto" aria-pressed="false">Auto</button><label class="ctl" id="cspdl" hidden>Speed <select id="cspd"></select></label></div>
       </div>
     </div>
   </div>
@@ -458,6 +460,7 @@ function boot(L,D,Q){
     }
     $('#beads').innerHTML=st.map((x,j)=>`<i class="${x.big?'l ':''}${j<i?'done':''}${j===i?'now':''}"></i>`).join('');
     $('#cprog').textContent=`${Math.min(i+1,st.length)} of ${st.length} prayers`;
+    aGo();
   };
   const stepC=d=>{const c=chaps[ci];if(!c)return;S.cs[c.name]=Math.max(0,Math.min(c.steps.length,(S.cs[c.name]||0)+d));save();renderC()};
   $('#csel').onchange=e=>{ci=+e.target.value;S.chap=chaps[ci].name;save();renderC()};
@@ -465,6 +468,24 @@ function boot(L,D,Q){
   $('#cnext').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();stepC(1)}};
   $('#cback').onclick=()=>stepC(-1);
   $('#crestart').onclick=()=>{S.cs[chaps[ci].name]=0;save();renderC()};
+  /* auto: silent red sweep, word by word; in-memory only, speed kept in S.cspd */
+  let aon=0,at=0,aday='',aw=[],ak=0;
+  const spd=()=>{const v=S.cspd;return Number.isInteger(v)&&v>=1&&v<=10?v:5},wdur=()=>60000/(60+(spd()-1)*20);
+  $('#cspd').innerHTML=[...Array(10)].map((_,i)=>`<option value="${i+1}">${i+1}</option>`).join('');
+  $('#cspd').value=spd();
+  const wrapW=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);
+    for(const n of ns){if(!/\S/.test(n.data)||n.parentElement.closest('.rub'))continue;const f=document.createDocumentFragment();
+      for(const t of n.data.split(/(\s+)/)){if(!t)continue;if(/^\s+$/.test(t))f.append(t);else{const w=document.createElement('span');w.className='w';w.textContent=t;f.append(w)}}
+      n.replaceWith(f)}
+    return[...el.querySelectorAll('.w')]};
+  const aStop=()=>{aon=0;clearTimeout(at);$('#cauto').setAttribute('aria-pressed','false');$('#cspdl').hidden=true;renderC()};
+  const aNext=()=>{if(!aon)return;if(localISO()!==aday)return aStop();stepC(1)};
+  const aTick=()=>{if(!aon)return;if(localISO()!==aday)return aStop();
+    if(ak<aw.length){aw[ak++].classList.add('on');at=setTimeout(aTick,wdur())}else at=setTimeout(aNext,3*wdur())};
+  function aGo(){clearTimeout(at);if(!aon)return;const c=chaps[ci];if(!c||(S.cs[c.name]||0)>=c.steps.length)return aStop();aw=wrapW($('#ctext'));ak=0;aTick()}
+  $('#cauto').onclick=()=>{if(aon)return aStop();aon=1;aday=localISO();$('#cauto').setAttribute('aria-pressed','true');$('#cspdl').hidden=false;renderC()};
+  $('#cspd').onchange=e=>{S.cspd=+e.target.value;save()};
+  document.addEventListener('visibilitychange',()=>{if(aon&&!document.hidden&&localISO()!==aday)aStop()});
   renderC();
 
   /* hours */
