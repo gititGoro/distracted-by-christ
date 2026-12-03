@@ -5,7 +5,7 @@ memorial:
 season: Advent
 colour: violet
 psalter: Week I
-updated: 2026-12-03T03:16Z
+updated: 2026-12-03T03:17Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
