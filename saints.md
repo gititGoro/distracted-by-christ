@@ -143,3 +143,19 @@ The first end I propose in our daily work is to do the will of God; secondly, to
 
 ## St Pius X | E Supremi, 4
 We proclaim that We have no other program in the Supreme Pontificate but that "of restoring all things in Christ."
+
+<!-- added 2026-12-04 -->
+## St Claude de la Colombière | Act of Confidence in God (adapted)
+My God, I am so persuaded that thou watchest over those who hope in thee, and that we can want for nothing when we look for all from thee, that I am resolved in the future to live free from every care, and to turn all my anxieties over to thee.
+
+## St Hildegard of Bingen | Scivias, Declaration (adapted)
+It happened in the eleven hundred and forty-first year of the Incarnation of Jesus Christ, when I was forty-two years and seven months old, that the heavens were opened and a fiery light of exceeding brilliance came and permeated my whole brain, and inflamed my whole heart and my whole breast, not like a burning but like a warming flame, as the sun warms anything its rays touch.
+
+## St John Climacus | The Ladder of Divine Ascent, Step 28 (adapted)
+Do not try to use fine words when you pray, for the simple and unadorned prattle of children has often won the heart of their Father in heaven. Do not strive to talk much when you pray, lest your mind be distracted in searching for words. One word of the publican won God's mercy; one word spoken with faith saved the thief.
+
+## St Francis of Assisi | Admonitions, 27
+Where there is charity and wisdom, there is neither fear nor ignorance. Where there is patience and humility, there is neither anger nor disturbance. Where there is poverty with joy, there is neither covetousness nor avarice. Where there is quiet and meditation, there is neither anxiety nor dissipation.
+
+## St Thomas More | A Godly Meditation, written in the Tower
+Give me thy grace, good Lord, to set the world at nought; to set my mind fast upon thee, and not to hang upon the blast of men's mouths.
