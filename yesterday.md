@@ -5,7 +5,7 @@ memorial: St John Damascene, Priest and Doctor (optional memorial)
 season: Advent
 colour: violet
 psalter: Week I
-updated: 2026-12-05T00:14Z
+updated: 2026-12-05T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
