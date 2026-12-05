@@ -1,11 +1,11 @@
 ---
-date: 2026-12-04
-day: Friday of the First Week of Advent
-memorial: St John Damascene, Priest and Doctor (optional memorial)
+date: 2026-12-05
+day: Saturday of the First Week of Advent
+memorial:
 season: Advent
 colour: violet
 psalter: Week I
-updated: 2026-12-04T00:14Z
+updated: 2026-12-05T00:14Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
@@ -17,47 +17,44 @@ Mark paraphrase as (adapted). Never invent a quotation.
 -->
 
 # Aspirations
-- Have mercy on us, O Son of David. (Matthew 9:27)
-- According to your faith, be it done unto you. (Matthew 9:29)
-- The Lord is my light and my salvation, whom shall I fear? (Psalm 26:1)
-- Come, Lord Jesus. (Revelation 22:20)
+- Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest. (Matthew 9:38)
+- Freely have you received, freely give. (Matthew 10:8)
+- Blessed are all they that wait for him. (Isaias 30:18)
+- Behold the handmaid of the Lord; be it done to me according to thy word. (Luke 1:38)
 
 # Homilies
-## Matthew 9:27-31 | Gospel of the day
-> And as Jesus passed from thence, there followed him two blind men crying out and saying, Have mercy on us, O Son of David. And when he was come to the house, the blind men came to him. And Jesus saith to them, Do you believe, that I can do this unto you? They say to him, Yea, Lord. Then he touched their eyes, saying, According to your faith, be it done unto you. And their eyes were opened, and Jesus strictly charged them, saying, See that no man know this. But they going out, spread his fame abroad in all that country.
-### St John Chrysostom | Homilies on Matthew, 32 (adapted)
-Why does he let them cry after him along the road, and heal them only in the house? To teach us that he did nothing for display, and to make their longing plain. They follow and keep crying, and he asks them, Do you believe that I can do this? For he looks first for faith, and so raises them from calling him only Son of David to know him as Lord.
-He touches their eyes and says, According to your faith be it done to you, showing that the gift is measured by the faith of those who ask. Then he bids them tell no one, out of humility; but they, out of gratitude, cannot keep silent. So he teaches us not to seek praise for ourselves, and to give thanks to our benefactor without ceasing.
+## Matthew 9:35-10:1, 5, 6-8 | Gospel of the day
+> And Jesus went about all the cities, and towns, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every disease, and every infirmity. And seeing the multitudes, he had compassion on them: because they were distressed, and lying like sheep that have no shepherd. Then he saith to his disciples, The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest. And having called his twelve disciples together, he gave them power over unclean spirits, to cast them out, and to heal all manner of diseases, and all manner of infirmities. ... These twelve Jesus sent: commanding them, saying: ... Go ye rather to the lost sheep of the house of Israel. And going, preach, saying: The kingdom of heaven is at hand. Heal the sick, raise the dead, cleanse the lepers, cast out devils: freely have you received, freely give.
+### St Gregory the Great | Homilies on the Gospels, 17 (adapted)
+The harvest is great and the labourers are few, and we cannot speak of this without sorrow. The world is full of priests, yet few are found working in God's harvest; we take up the office but do not do its work. Many hear the word gladly, but there are few to bring it to them.
+Therefore the Lord bids us pray the Lord of the harvest to send labourers, and we ought to pray for those who speak to us, that they may speak well. Yet prayer does not excuse us from the work: let each look to what he has received, and give freely as he has freely received. Whoever can turn a neighbour from evil to good is himself a labourer in that harvest.
 
 ## Mark 1:1-8 | Coming Sunday, Second Sunday of Advent
 > The beginning of the gospel of Jesus Christ, the Son of God. As it is written in Isaias the prophet: Behold I send my angel before thy face, who shall prepare the way before thee. A voice of one crying in the desert: Prepare ye the way of the Lord, make straight his paths. John was in the desert baptizing, and preaching the baptism of penance, unto remission of sins. And there went out to him all the country of Judea, and all they of Jerusalem, and were baptized by him in the river of Jordan, confessing their sins. And John was clothed with camel's hair, and a leathern girdle about his loins; and he ate locusts and wild honey. And he preached, saying: There cometh after me one mightier than I, the latchet of whose shoes I am not worthy to stoop down and loose. I have baptized you with water; but he shall baptize you with the Holy Ghost.
-### Eusebius of Caesarea | Commentary on Isaias, 40 (adapted)
-The prophecy says that the voice cries in the desert, and it was fulfilled when John preached the coming of God in the wilderness by the Jordan. It shows that the salvation proclaimed is not for Jerusalem alone but for the desert, that is, for the nations long without God and without knowledge of him.
-In that desert the way of the Lord is made ready, and there the glory of the Lord is revealed, so that all flesh shall see the salvation of God. Souls that were barren and untrodden become the place where Christ comes, once the road is made straight for him by penance.
+### Origen | Homilies on Luke, 21 (adapted)
+The way of the Lord is to be prepared within, in the heart; for the heart of man is great and wide, able to hold the Word of God, if only it be made clean. Do not think it small: it can receive the very Lord who comes to it.
+Make ready, then, a way in your heart, and make straight its paths, so that nothing crooked or rough remains to hinder him. Let the valleys of faint-heartedness be filled and the hills of pride brought low, that the Word may walk in you freely.
 
-## Isaias 29:17-19 | First reading: the deaf shall hear
-> Is it not yet a very little while, and Libanus shall be turned into charmel, and charmel shall be esteemed as a forest? And in that day the deaf shall hear the words of the book, and out of darkness and obscurity the eyes of the blind shall see. And the meek shall increase their joy in the Lord, and the poor men shall rejoice in the Holy One of Israel.
+## Isaias 30:19-21, 23-26 | First reading: thy eyes shall see thy teacher
+> For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shall hear, he will answer thee. And the Lord will give you spare bread, and short water: and will not cause thy teacher to flee away from thee any more, and thy eyes shall see thy teacher. And thy ears shall hear the word of one admonishing thee behind thy back: This is the way, walk ye in it: and go not aside neither to the right hand, nor to the left. ... And the light of the moon shall be as the light of the sun, and the light of the sun shall be sevenfold, ... in the day when the Lord shall bind up the wound of his people, and shall heal the stroke of their wound.
 ### St Jerome | Commentary on Isaias, 9 (adapted)
-In a very little while, at the coming of the Saviour, all is turned about: what was lofty is brought low, and the ground that had been wild bears fruit. The nations that had not received the law become a fruitful field, while those who boasted of it are left like a forest without fruit.
-Then the deaf hear the words of the book, for the Gentiles who had never heard the prophets receive the Scriptures through the Gospel; and the blind, who sat in darkness, see the light. It is the meek and the poor who rejoice in the Holy One of Israel, for to them the Lord gives understanding.
+The teacher who will no longer be hidden is Christ, whom the prophets foretold in shadows and whom the people would at last see with their own eyes in the flesh. Then the bread of affliction and the water of distress give way to the comfort of his presence.
+The voice behind them is his word following and guiding them: This is the way, walk ye in it. He who is himself the Way keeps them from turning aside to right or left, so that they walk the straight road of his commandments until the day he heals their wounds.
 
+## Luke 1:26-28, 38 | Saturday of Our Lady: the handmaid of the Lord
+> And in the sixth month, the angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women. ... And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word. And the angel departed from her.
+### St Bernard of Clairvaux | Homilies in Praise of the Virgin Mother, 4.8 (adapted)
+The angel waits for your answer, O Virgin, for it is time for him to return to God who sent him. We too are waiting, we who lie under the sentence of death, for a word of mercy. The price of our salvation is offered to you; if you consent, we shall be set free at once. Adam with all his children, Abraham and David and the holy fathers, the whole world kneels at your feet and waits on your reply.
+Answer quickly, O Virgin, give the angel your word, and receive the Word of God. Why delay, why fear? Believe, give praise, and receive. Let humility be bold and modesty trustful: open your heart to faith, your lips to consent, your womb to the Creator. Behold, the desired of all nations stands at the door and knocks; rise, run, open, and say: Behold the handmaid of the Lord.
 
-## John 1:14, 16-18 | St John Damascene: the Word was made flesh
-> And the Word was made flesh, and dwelt among us, (and we saw his glory, the glory as it were of the only begotten of the Father,) full of grace and truth. And of his fulness we all have received, and grace for grace. For the law was given by Moses; grace and truth came by Jesus Christ. No man hath seen God at any time: the only begotten Son who is in the bosom of the Father, he hath declared him.
-### St John Damascene | On the Divine Images, 1.16 (adapted)
-Of old the God who has no body or form could not be depicted at all; but now that God has been seen in the flesh and has lived among men, I may make an image of the God whom I have seen. I do not worship matter; I worship the Creator of matter, who became matter for my sake.
-He was pleased to dwell in matter, and through matter he worked my salvation. So I will not cease to honour the matter through which my salvation came, honouring it not as God but as filled with divine grace and power.
+## Galatians 4:4-5 | When the fulness of the time was come
+> But when the fulness of the time was come, God sent his Son, made of a woman, made under the law: that he might redeem them who were under the law: that we might receive the adoption of sons.
+### St Charles Borromeo | Pastoral Letters, on the season of Advent (adapted)
+This is the acceptable time, beloved, the season in which the Church bids us call to mind the great love of God, who sent his only-begotten Son to save us. She asks us to keep before our eyes the mystery of his coming with grateful and devoted hearts, and to rejoice in it each year as if it were new.
+For he did not come for the profit of his own time only; the power of his coming is still offered to every one of us, if we will receive him through holy faith and the sacraments. He who came once in the flesh is ready to come again, at every hour, to dwell in our hearts with all the riches of his grace, if we put away what hinders him.
 
-## 2 Peter 3:8-9, 13-14 | Looking for the day of the Lord
-> But of this one thing be not ignorant, my beloved, that one day with the Lord is as a thousand years, and a thousand years as one day. The Lord delayeth not his promise, as some imagine, but dealeth patiently for your sake, not willing that any should perish, but that all should return to penance.
-> But we look for new heavens and a new earth according to his promises, in which justice dwelleth. Wherefore, dearly beloved, waiting for these things, be diligent that you may be found before him unspotted and blameless in peace.
-### St Cyril of Jerusalem | Catechetical Lectures, 15.1 (adapted)
-We preach not one coming of Christ only, but a second also, far more glorious than the first. The first was a sign of his patience; the second brings the crown of the divine kingdom. In the first he was wrapped in swaddling clothes in the manger; in the second he is clothed with light as with a garment.
-In the first he endured the cross, despising the shame; in the second he comes attended by a host of angels, glorified. So let us not rest in his first coming alone, but look also for his second, and as we said at the first, Blessed is he that cometh in the name of the Lord, we shall say it again when we go out to meet him.
-
-
-# Litany | Litany of the Sacred Heart of Jesus
-! Friday: the Litany of the Sacred Heart, in a plain translation from the Latin.
+# Litany | Litany of Loreto
+! Saturday, Our Lady's day: the Litany of Loreto, in a plain traditional translation from the Latin.
 - Lord, have mercy on us. | Christ, have mercy on us.
 - Lord, have mercy on us. | Christ, hear us.
 - Christ, graciously hear us.
@@ -65,46 +62,66 @@ In the first he endured the cross, despising the shame; in the second he comes a
 - God the Son, Redeemer of the world,
 - God the Holy Ghost,
 - Holy Trinity, one God,
-- Heart of Jesus, Son of the Eternal Father,
-- Heart of Jesus, formed by the Holy Ghost in the womb of the Virgin Mother,
-- Heart of Jesus, substantially united to the Word of God,
-- Heart of Jesus, of infinite majesty,
-- Heart of Jesus, holy temple of God,
-- Heart of Jesus, tabernacle of the Most High,
-- Heart of Jesus, house of God and gate of heaven,
-- Heart of Jesus, burning furnace of charity,
-- Heart of Jesus, abode of justice and love,
-- Heart of Jesus, full of goodness and love,
-- Heart of Jesus, abyss of all virtues,
-- Heart of Jesus, most worthy of all praise,
-- Heart of Jesus, king and centre of all hearts,
-- Heart of Jesus, in whom are all the treasures of wisdom and knowledge,
-- Heart of Jesus, in whom dwelleth all the fullness of the Godhead,
-- Heart of Jesus, in whom the Father was well pleased,
-- Heart of Jesus, of whose fullness we have all received,
-- Heart of Jesus, desire of the everlasting hills,
-- Heart of Jesus, patient and of much mercy,
-- Heart of Jesus, rich unto all that call upon thee,
-- Heart of Jesus, fountain of life and holiness,
-- Heart of Jesus, propitiation for our sins,
-- Heart of Jesus, filled with reproaches,
-- Heart of Jesus, bruised for our offences,
-- Heart of Jesus, made obedient unto death,
-- Heart of Jesus, pierced with a lance,
-- Heart of Jesus, source of all consolation,
-- Heart of Jesus, our life and resurrection,
-- Heart of Jesus, our peace and reconciliation,
-- Heart of Jesus, victim for sinners,
-- Heart of Jesus, salvation of them that hope in thee,
-- Heart of Jesus, hope of them that die in thee,
-- Heart of Jesus, delight of all the saints,
+- Holy Mary, | pray for us.
+- Holy Mother of God,
+- Holy Virgin of virgins,
+- Mother of Christ,
+- Mother of the Church,
+- Mother of mercy,
+- Mother of divine grace,
+- Mother of hope,
+- Mother most pure,
+- Mother most chaste,
+- Mother inviolate,
+- Mother undefiled,
+- Mother most amiable,
+- Mother most admirable,
+- Mother of good counsel,
+- Mother of our Creator,
+- Mother of our Saviour,
+- Virgin most prudent,
+- Virgin most venerable,
+- Virgin most renowned,
+- Virgin most powerful,
+- Virgin most merciful,
+- Virgin most faithful,
+- Mirror of justice,
+- Seat of wisdom,
+- Cause of our joy,
+- Spiritual vessel,
+- Vessel of honour,
+- Singular vessel of devotion,
+- Mystical rose,
+- Tower of David,
+- Tower of ivory,
+- House of gold,
+- Ark of the covenant,
+- Gate of heaven,
+- Morning star,
+- Health of the sick,
+- Refuge of sinners,
+- Solace of migrants,
+- Comforter of the afflicted,
+- Help of Christians,
+- Queen of Angels,
+- Queen of Patriarchs,
+- Queen of Prophets,
+- Queen of Apostles,
+- Queen of Martyrs,
+- Queen of Confessors,
+- Queen of Virgins,
+- Queen of all Saints,
+- Queen conceived without original sin,
+- Queen assumed into heaven,
+- Queen of the most holy Rosary,
+- Queen of families,
+- Queen of peace,
 - Lamb of God, who takest away the sins of the world, | spare us, O Lord.
 - Lamb of God, who takest away the sins of the world, | graciously hear us, O Lord.
 - Lamb of God, who takest away the sins of the world, | have mercy on us.
-- Jesus, meek and humble of heart. | Make our hearts like unto thine.
+- Pray for us, O holy Mother of God. | That we may be made worthy of the promises of Christ.
 
-Let us pray. Almighty and everlasting God, look upon the Heart of thy well-beloved Son, and upon the praises and satisfaction which he offereth unto thee in the name of sinners; and to them that seek thy mercy, do thou, in thy great goodness, grant pardon in the name of the same Jesus Christ thy Son, who liveth and reigneth with thee, world without end. Amen.
-
+Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts; that we, to whom the Incarnation of Christ thy Son was made known by the message of an angel, may by his Passion and Cross be brought to the glory of his Resurrection. Through the same Christ our Lord. Amen.
 
 # Hours
 ## Lauds
@@ -137,50 +154,41 @@ To God the Father, God the Son,
 And God the Spirit, Three in One,
 Laud, honour, might, and glory be
 From age to age eternally. Amen.
-### Psalm 50 (51)
-! Antiphon: A contrite and humbled heart, O God, thou wilt not despise.
-Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity.
-Wash me yet more from my iniquity, and cleanse me from my sin.
-For I know my iniquity, and my sin is always before me.
-To thee only have I sinned, and have done evil before thee: that thou mayst be justified in thy words, and mayst overcome when thou art judged.
-For behold I was conceived in iniquities; and in sins did my mother conceive me.
-For behold thou hast loved truth: the uncertain and hidden things of thy wisdom thou hast made manifest to me.
-Thou shalt sprinkle me with hyssop, and I shall be cleansed: thou shalt wash me, and I shall be made whiter than snow.
-To my hearing thou shalt give joy and gladness: and the bones that have been humbled shall rejoice.
-Turn away thy face from my sins, and blot out all my iniquities.
-Create a clean heart in me, O God: and renew a right spirit within my bowels.
-Cast me not away from thy face; and take not thy holy spirit from me.
-Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit.
-I will teach the unjust thy ways: and the wicked shall be converted to thee.
-Deliver me from blood, O God, thou God of my salvation: and my tongue shall extol thy justice.
-O Lord, thou wilt open my lips: and my mouth shall declare thy praise.
-For if thou hadst desired sacrifice, I would indeed have given it: with burnt offerings thou wilt not be delighted.
-A sacrifice to God is an afflicted spirit: a contrite and humbled heart, O God, thou wilt not despise.
-Deal favourably, O Lord, in thy good will with Sion; that the walls of Jerusalem may be built up.
-Then shalt thou accept the sacrifice of justice, oblations and whole burnt offerings: then shall they lay calves upon thy altar.
+### Psalm 118 (119) | vv. 145-152
+! Antiphon: I cried with my whole heart, hear me, O Lord.
+I cried with my whole heart, hear me, O Lord: I will seek thy justifications.
+I cried unto thee, save me: that I may keep thy commandments.
+I prevented the dawning of the day, and cried: because in thy words I very much hoped.
+My eyes to thee have prevented the morning: that I might meditate on thy words.
+Hear thou my voice, O Lord, according to thy mercy: and quicken me according to thy judgment.
+They that persecute me have drawn nigh to iniquity; but they are gone far off from thy law.
+Thou art near, O Lord: and all thy ways are truth.
+I have known from the beginning concerning thy testimonies: that thou hast founded them for ever.
 ! Glory be. Repeat the antiphon.
-### Canticle | Isaias 45:15-17, 21-25
-! Antiphon: Be converted to me, and you shall be saved, all ye ends of the earth.
-Verily thou art a hidden God, the God of Israel the saviour.
-They are all confounded and ashamed: the forgers of errors are gone together into confusion.
-Israel is saved in the Lord with an eternal salvation: you shall not be confounded, and you shall not be ashamed for ever and ever.
-Tell ye, and come, and consult together: who hath declared this from the beginning, who hath foretold this from that time? have not I the Lord, and there is no God else besides me? A just God and a saviour, there is none besides me.
-Be converted to me, and you shall be saved, all ye ends of the earth: for I am God, and there is no other.
-I have sworn by myself, the word of justice shall go out of my mouth, and shall not return: for every knee shall be bowed to me, and every tongue shall swear.
-Therefore shall he say: In the Lord are my justices and empire: they shall come to him, and all that resist him shall be confounded.
-In the Lord shall all the seed of Israel be justified and praised.
+### Canticle | Exodus 15:1-4, 8-13, 17-18
+! Antiphon: The Lord is my strength and my praise, and he is become salvation to me.
+Let us sing to the Lord: for he is gloriously magnified, the horse and the rider he hath thrown into the sea.
+The Lord is my strength and my praise, and he is become salvation to me: he is my God and I will glorify him: the God of my father, and I will exalt him.
+The Lord is as a man of war, Almighty is his name.
+Pharao's chariots and his army he hath cast into the sea: his chosen captains are drowned in the Red Sea.
+And with the blast of thy anger the waters were gathered together: the flowing water stood, the depths were gathered together in the midst of the sea.
+The enemy said: I will pursue and overtake, I will divide the spoils, my soul shall have its fill: I will draw my sword, my hand shall slay them.
+Thy wind blew and the sea covered them: they sunk as lead in the mighty waters.
+Who is like to thee, among the strong, O Lord? who is like to thee, glorious in holiness, terrible and praiseworthy, doing wonders?
+Thou stretchedst forth thy hand, and the earth swallowed them.
+In thy mercy thou hast been a leader to the people which thou hast redeemed: and in thy strength thou hast carried them to thy holy habitation.
+Thou shalt bring them in, and plant them in the mountain of thy inheritance, in thy most firm habitation which thou hast made, O Lord; thy sanctuary, O Lord, which thy hands have established.
+The Lord shall reign for ever and ever.
 ! Glory be. Repeat the antiphon.
-### Psalm 99 (100)
-! Antiphon: Serve ye the Lord with gladness.
-Sing joyfully to God, all the earth: serve ye the Lord with gladness. Come in before his presence with exceeding great joy.
-Know ye that the Lord he is God: he made us, and not we ourselves. We are his people and the sheep of his pasture.
-Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name:
-For the Lord is sweet: his mercy endureth for ever, and his truth to generation and generation.
+### Psalm 116 (117)
+! Antiphon: His mercy is confirmed upon us.
+O praise the Lord, all ye nations: praise him, all ye people.
+For his mercy is confirmed upon us: and the truth of the Lord remaineth for ever.
 ! Glory be. Repeat the antiphon.
-### Reading | Isaias 45:8
-Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him.
+### Reading | Romans 13:11-12
+And that knowing the season; that it is now the hour for us to rise from sleep. For now our salvation is nearer than when we believed. The night is passed, and the day is at hand. Let us therefore cast off the works of darkness, and put on the armour of light.
 ### Benedictus | Luke 1:68-79
-! Antiphon: According to your faith, be it done unto you. (Matthew 9:29)
+! Antiphon: Freely have you received, freely give. (Matthew 10:8)
 Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people:
 and hath raised up an horn of salvation to us, in the house of David his servant:
 as he spoke by the mouth of his holy prophets, who are from the beginning:
@@ -196,15 +204,15 @@ to enlighten them that sit in darkness, and in the shadow of death: to direct ou
 ! Glory be. Repeat the antiphon.
 ### Intercessions
 ! Response: Come, Lord Jesus.
-- You gave sight to the blind men who trusted in you; increase our faith in your power and mercy. | Come, Lord Jesus.
-- You open the eyes of the blind; open our eyes to see you coming in our own day.
-- You promised that the deaf shall hear and the poor shall rejoice in the Holy One; bring your joy to the deaf, the poor and the forgotten.
-- You gave Saint John Damascene courage to defend the holy images of your saints; help us to honour you in all that you have made holy.
-- You are the light of those who sit in darkness; bring the faithful departed into the light of your face.
+- You sent your disciples to gather the harvest; send labourers into your harvest in our own day. | Come, Lord Jesus.
+- You healed every disease and every infirmity; heal the sick and comfort all who suffer.
+- You promised that our eyes shall see our teacher; let those who sit in darkness behold you and walk in your way.
+- Mary said, Be it done to me according to thy word; make us ready like her to receive your will.
+- You are the resurrection and the life; bring the faithful departed into the light of your face.
 ### Our Father
 Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.
-### Concluding prayer | Collect of Friday, First Week of Advent (from the Latin)
-Stir up thy might, we beseech thee, O Lord, and come: that from the dangers that hang over us because of our sins we may be found worthy to be rescued by thy protection and saved by thy deliverance. Who livest and reignest with God the Father, in the unity of the Holy Ghost, God, for ever and ever. Amen.
+### Concluding prayer | Collect of Saturday, First Week of Advent (from the Latin)
+O God, who didst send thine only-begotten Son into this world to free mankind from the old bondage of sin: grant to those who devoutly wait for him that they may obtain the grace of thy loving-kindness and come to the reward of true freedom. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
 ### Dismissal
 - May the Lord bless us, keep us from all evil, and bring us to life everlasting. | Amen.
 
@@ -213,37 +221,34 @@ Stir up thy might, we beseech thee, O Lord, and come: that from the dangers that
 ### Opening
 - O God, come to my assistance. | O Lord, make haste to help me.
 - Glory be to the Father, and to the Son, and to the Holy Ghost: | as it was in the beginning, is now, and ever shall be, world without end. Amen.
-### Psalm 21 (22) | vv. 2-12
-! Antiphon: In thee have our fathers hoped: they have hoped, and thou hast delivered them.
-O God my God, look upon me: why hast thou forsaken me? Far from my salvation are the words of my sins.
-O my God, I shall cry by day, and thou wilt not hear: and by night, and it shall not be reputed as folly in me.
-But thou dwellest in the holy place, the praise of Israel.
-In thee have our fathers hoped: they have hoped, and thou hast delivered them.
-They cried to thee, and they were saved: they trusted in thee, and were not confounded.
-But I am a worm, and no man: the reproach of men, and the outcast of the people.
-All they that saw me have laughed me to scorn: they have spoken with the lips, and wagged the head.
-He hoped in the Lord, let him deliver him: let him save him, seeing he delighteth in him.
-For thou art he that hast drawn me out of the womb: my hope from the breasts of my mother.
-I was cast upon thee from the womb. From my mother's womb thou art my God,
-Depart not from me. For tribulation is very near: for there is none to help me.
+### Psalm 118 (119) | vv. 17-24
+! Antiphon: Open thou my eyes: and I will consider the wondrous things of thy law.
+Give bountifully to thy servant, enliven me: and I shall keep thy words.
+Open thou my eyes: and I will consider the wondrous things of thy law.
+I am a sojourner on the earth: hide not thy commandments from me.
+My soul hath coveted to long for thy justifications, at all times.
+Thou hast rebuked the proud: they are cursed who decline from thy commandments.
+Remove from me reproach and contempt: because I have sought after thy testimonies.
+For princes sat, and spoke against me: but thy servant was employed in thy justifications.
+For thy testimonies are my meditation: and thy justifications my counsel.
 ! Glory be. Repeat the antiphon.
-### Psalm 21 (22) | vv. 23-32
-! Antiphon: All the ends of the earth shall remember, and shall be converted to the Lord.
-I will declare thy name to my brethren: in the midst of the church will I praise thee.
-Ye that fear the Lord, praise him: all ye the seed of Jacob, glorify him.
-Let all the seed of Israel fear him: because he hath not slighted nor despised the supplication of the poor man. Neither hath he turned away his face from me: and when I cried to him he heard me.
-With thee is my praise in a great church: I will pay my vows in the sight of them that fear him.
-The poor shall eat and shall be filled: and they shall praise the Lord that seek him: their hearts shall live for ever and ever.
-All the ends of the earth shall remember, and shall be converted to the Lord: And all the kindreds of the Gentiles shall adore in his sight.
-For the kingdom is the Lord's; and he shall have dominion over the nations.
-All the fat ones of the earth have eaten and have adored: all they that go down to the earth shall fall before him.
-And to him my soul shall live: and my seed shall serve him.
-There shall be declared to the Lord a generation to come: and the heavens shall shew forth his justice to a people that shall be born, which the Lord hath made.
+### Psalm 33 (34) | vv. 2-11
+! Antiphon: O taste, and see that the Lord is sweet.
+I will bless the Lord at all times, his praise shall be always in my mouth.
+In the Lord shall my soul be praised: let the meek hear and rejoice.
+O magnify the Lord with me; and let us extol his name together.
+I sought the Lord, and he heard me; and he delivered me from all my troubles.
+Come ye to him and be enlightened: and your faces shall not be confounded.
+This poor man cried, and the Lord heard him: and saved him out of all his troubles.
+The angel of the Lord shall encamp round about them that fear him: and shall deliver them.
+O taste, and see that the Lord is sweet: blessed is the man that hopeth in him.
+Fear the Lord, all ye his saints: for there is no want to them that fear him.
+The rich have wanted, and have suffered hunger: but they that seek the Lord shall not be deprived of any good.
 ! Glory be. Repeat the antiphon.
-### Reading | Isaias 2:3
-And many people shall go, and say: Come and let us go up to the mountain of the Lord, and to the house of the God of Jacob, and he will teach us his ways, and we will walk in his paths: for the law shall come forth from Sion, and the word of the Lord from Jerusalem.
+### Reading | Jeremias 23:5
+Behold the days come, saith the Lord, and I will raise up to David a just branch: and a king shall reign, and shall be wise, and shall execute judgment and justice in the earth.
 ### Prayer
-Stir up thy might, we beseech thee, O Lord, and come: that from the dangers that hang over us because of our sins we may be found worthy to be rescued by thy protection and saved by thy deliverance. Who livest and reignest with God the Father, in the unity of the Holy Ghost, God, for ever and ever. Amen.
+O God, who didst send thine only-begotten Son into this world to free mankind from the old bondage of sin: grant to those who devoutly wait for him that they may obtain the grace of thy loving-kindness and come to the reward of true freedom. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
 ### Conclusion
 - Let us bless the Lord. | Thanks be to God.
 
@@ -269,29 +274,29 @@ O Father, that we ask be done,
 Through Jesus Christ thine only Son;
 Who, with the Holy Ghost and thee,
 Doth live and reign eternally. Amen.
-### Psalm 87 (88)
-! Antiphon: Let my prayer come in before thee, O Lord.
-O Lord, the God of my salvation: I have cried in the day, and in the night before thee.
-Let my prayer come in before thee: incline thy ear to my petition.
-For my soul is filled with evils: and my life hath drawn nigh to hell.
-I am counted among them that go down to the pit: I am become as a man without help,
-Free among the dead. Like the slain sleeping in the sepulchres, whom thou rememberest no more: and they are cast off from thy hand.
-They have laid me in the lower pit: in the dark places, and in the shadow of death.
-Thy wrath is strong over me: and all thy waves thou hast brought in upon me.
-Thou hast put away my acquaintance far from me: they have set me an abomination to themselves. I was delivered up, and came not forth:
-My eyes languished through poverty. All the day I cried to thee, O Lord: I stretched out my hands to thee.
-Wilt thou shew wonders to the dead? or shall physicians raise to life, and give praise to thee?
-Shall any one in the sepulchre declare thy mercy: and thy truth in destruction?
-Shall thy wonders be known in the dark; and thy justice in the land of forgetfulness?
-But I, O Lord, have cried to thee: and in the morning my prayer shall prevent thee.
-Lord, why castest thou off my prayer: why turnest thou away thy face from me?
-I am poor, and in labours from my youth: and being exalted have been humbled and troubled.
-Thy wrath hath come upon me: and thy terrors have troubled me.
-They have come round about me like water all the day: they have compassed me about together.
-Friend and neighbour thou hast put far from me: and my acquaintance, because of misery.
+### Psalm 4 | vv. 2-10
+! Antiphon: Have mercy on me, O Lord: and hear my prayer.
+When I called upon him, the God of my justice heard me: when I was in distress, thou hast enlarged me.
+Have mercy on me: and hear my prayer.
+O ye sons of men, how long will you be dull of heart? why do you love vanity, and seek after lying?
+Know ye also that the Lord hath made his holy one wonderful: the Lord will hear me when I shall cry unto him.
+Be ye angry, and sin not: the things you say in your hearts, be sorry for them upon your beds.
+Offer up the sacrifice of justice, and trust in the Lord: many say, Who sheweth us good things?
+The light of thy countenance, O Lord, is signed upon us: thou hast given gladness in my heart.
+By the fruit of their corn, their wine and oil, they rest.
+In peace in the selfsame I will sleep, and I will rest:
+For thou, O Lord, singularly hast settled me in hope.
 ! Glory be. Repeat the antiphon.
-### Reading | Jeremias 14:9
-But thou, O Lord, art among us, and thy name is called upon by us, forsake us not.
+### Psalm 133 (134)
+! Antiphon: In the nights lift up your hands to the holy places, and bless ye the Lord.
+Behold now bless ye the Lord, all ye servants of the Lord:
+Who stand in the house of the Lord, in the courts of the house of our God.
+In the nights lift up your hands to the holy places, and bless ye the Lord.
+May the Lord out of Sion bless thee, he that made heaven and earth.
+! Glory be. Repeat the antiphon.
+### Reading | Deuteronomy 6:4-7
+Hear, O Israel, the Lord our God is one Lord. Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole strength.
+And these words which I command thee this day, shall be in thy heart: And thou shalt tell them to thy children, and thou shalt meditate upon them sitting in thy house, and walking on thy journey, sleeping and rising.
 ### Responsory | Psalm 30:6
 - Into thy hands I commend my spirit. | Into thy hands I commend my spirit.
 - Thou hast redeemed me, O Lord, the God of truth. | I commend my spirit.
