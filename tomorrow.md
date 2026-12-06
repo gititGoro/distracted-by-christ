@@ -5,7 +5,7 @@ memorial: St Ambrose, Bishop and Doctor of the Church
 season: Advent
 colour: white
 psalter: Week II
-updated: 2026-12-06T00:14Z
+updated: 2026-12-06T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
