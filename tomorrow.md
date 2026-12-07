@@ -5,7 +5,7 @@ memorial: The Immaculate Conception of the Blessed Virgin Mary, Solemnity
 season: Advent
 colour: white
 psalter: Week II
-updated: 2026-12-07T00:14Z
+updated: 2026-12-07T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.

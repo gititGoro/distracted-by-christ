@@ -191,3 +191,19 @@ There is, brethren, one God, the knowledge of whom we gain from the Holy Scriptu
 
 ## St Teresa of Ávila | Life, 8.7 (adapted)
 Mental prayer is nothing else, in my opinion, but being on terms of friendship with God, frequently conversing in secret with Him who, we know, loves us.
+
+<!-- added 2026-12-07 -->
+## St Nicholas of Flüe | Letter to the Council of Bern, 4 December 1482 (adapted)
+Peace is always in God, for God is peace, and peace cannot be destroyed; but discord is destroyed.
+
+## St Hildegard of Bingen | Symphonia, antiphon "Spiritus Sanctus vivificans vita" (from the Latin)
+The Holy Spirit is life that gives life, moving all things, and the root in every creature. He washes all things clean of impurity, wipes away sins and anoints wounds; and so he is shining and praiseworthy life, awakening and reawakening all things.
+
+## St Bernardine of Siena | Sermon 2 on St Joseph, 1 (adapted)
+This is the general rule for all the singular graces given to any rational creature: whenever God's grace chooses someone for a singular grace or a high state, it gives all the gifts that person needs for it, and adorns them richly.
+
+## St Andrew Kim Taegon | Last letter to his parishioners, 1846 (adapted)
+We have received baptism, entrance into the Church, and the honour of being called Christians. Yet what good will this do us if we are Christians in name only and not in fact?
+
+## St Aphrahat the Persian Sage | Demonstrations, 4 (On Prayer), 1
+Purity of heart constitutes prayer more than all the prayers that are uttered aloud; and silence united to a sincere mind is better than the loud voice of one crying out.
