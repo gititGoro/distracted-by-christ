@@ -5,7 +5,7 @@ memorial: St Juan Diego Cuauhtlatoatzin, Optional Memorial
 season: Advent
 colour: violet
 psalter: Week II
-updated: 2026-12-08T00:14Z
+updated: 2026-12-08T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.

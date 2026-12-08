@@ -207,3 +207,19 @@ We have received baptism, entrance into the Church, and the honour of being call
 
 ## St Aphrahat the Persian Sage | Demonstrations, 4 (On Prayer), 1
 Purity of heart constitutes prayer more than all the prayers that are uttered aloud; and silence united to a sincere mind is better than the loud voice of one crying out.
+
+<!-- added 2026-12-08 -->
+## St Leo the Great | Sermon 21 (First Sermon on the Nativity), 3
+Christian, remember your dignity, and now that you share in God's own nature, do not return by sin to your former base condition. Bear in mind whose head and whose body you are a member of.
+
+## St Bonaventure | The Journey of the Mind into God, 7.6 (adapted)
+If you ask how these things come about, ask grace, not learning; desire, not understanding; the groaning of prayer, not diligent reading; the Bridegroom, not the teacher; God, not man; darkness, not brightness.
+
+## St Thomas Aquinas | Summa Theologiae, II-II q.23 a.8 (adapted)
+Charity is the form of all the virtues, because it directs the acts of all the other virtues to the last end, which is God.
+
+## St John Fisher | Words on the scaffold, 22 June 1535, from the early Life of Fisher (adapted)
+Christian people, I am come hither to die for the faith of Christ's Catholic Church. Help me with your prayers, that at the very point of my death I may stand steadfast without fainting in any one point of the Catholic faith.
+
+## St Louis IX of France | Teachings to his son Philip, on the poor (adapted)
+Dear son, have a tender and pitying heart toward the poor, the wretched and the afflicted, and comfort and help them as far as you are able.
