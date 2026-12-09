@@ -13,6 +13,11 @@ data erases them. A note still open when midnight passes stays on its own day: t
 click or type in the pad, it clears for the new day and a short message says which day kept your
 note and that ‹ steps back to it.
 
+On the "From the saints" card, the bookmark at the top right saves the quote you are reading as a
+favourite (filled when bookmarked; press again to remove it). Bookmarked quotes come first, in the
+order you bookmarked them, followed by the rest of the collection newest first; the total count stays
+the same. Bookmarks live only in this browser's `localStorage` (key `dbc:favs:v1`), like the notes.
+
 In the pray-along chaplet, **Auto** steps through the prayers by itself, silently turning each word red as
 it is "read" at the speed you pick (1 slowest, 10 fastest, remembered in this browser) and pausing
 briefly before the next prayer; it is off whenever the page loads and switches itself off at the end

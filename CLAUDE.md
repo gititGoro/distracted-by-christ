@@ -15,7 +15,10 @@ Besides the three day files and `library.md`, two files feed the "From the saint
 Page layout: the homily leaves on the left; on the right the Aspiration card, the "From the
 saints" card and, below it, the Scratchpad card (`#notes`); then chaplet, hours, litany, "in a
 year" and the endless feed. The scratchpad is reader-side only: per-day notes in the browser's
-`localStorage` under `dbc:notes:v1`. No repo file feeds it, and the daily run never touches it.
+`localStorage` under `dbc:notes:v1`. No repo file feeds it, and the daily run never touches it. The
+saints card's bookmarks are reader-side too: an array of `name|title` heading keys in the
+browser's `localStorage` under `dbc:favs:v1`, shown first in bookmark order. They rely on each
+`saints.md` heading staying unique and unchanged, which the never-edit rule already guarantees.
 
 The header shows "Updated <date>, <HH:MM> UTC" under the site name: the newest `updated:` front
 matter value among the three day files. Every commit of a run stamps all three files with the same

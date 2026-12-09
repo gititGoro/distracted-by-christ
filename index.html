@@ -88,6 +88,14 @@ p{margin:0 0 12px;max-width:68ch}
 .aspt{font:600 clamp(24px,2.6vw,30px)/1.15 "Cormorant Garamond",serif;margin:0 0 14px;text-wrap:balance}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .mute{color:var(--mute);font-size:16px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-12px -12px 6px 0}
+.qhead .lab{margin:0}
+#qfav{flex:none;border:0;background:none;color:var(--mute)}
+#qfav:hover{color:var(--ink)}
+#qfav svg{display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+#qfav[aria-pressed=true]{color:var(--ink)}
+#qfav[aria-pressed=true] svg{fill:currentColor}
+#qfav[hidden]{display:none}
 #quote{font-size:20px;margin:0 0 10px}
 .who{font-size:16px;margin:0 0 12px}
 .who span{color:var(--mute);font-style:italic}
@@ -178,7 +186,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
         <div class="row"><button class="pri" id="aspgo">Pray it</button><span class="mute" id="count"></span></div>
       </div>
       <div class="card" id="saints">
-        <p class="lab">From the saints</p>
+        <div class="qhead"><p class="lab">From the saints</p><button class="ico" id="qfav" aria-pressed="false" aria-label="Bookmark this quote"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg></button></div>
         <blockquote id="quote"></blockquote>
         <p class="who"><b id="qwho"></b> <span id="qsrc"></span></p>
         <div class="ctl"><button class="ico" id="qprev" aria-label="Previous quote">‹</button><span id="qn"></span><button class="ico" id="qnext" aria-label="Next quote">›</button></div>
@@ -252,7 +260,7 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 
 <footer class="band">
   <div class="in">
-    <p class="mute">This page sets no cookies and has no analytics or trackers, and its fonts are served from this site. Your notes, prayer progress and settings stay in this browser on this device and are never sent anywhere. Videos load from YouTube (youtube.com and youtube-nocookie.com) only when you press play. The site is hosted on GitHub Pages, which keeps standard server logs.</p>
+    <p class="mute">This page sets no cookies and has no analytics or trackers, and its fonts are served from this site. Your notes, bookmarked saint quotes, prayer progress and settings stay in this browser on this device and are never sent anywhere. Videos load from YouTube (youtube.com and youtube-nocookie.com) only when you press play. The site is hosted on GitHub Pages, which keeps standard server logs.</p>
     <p class="mute">The texts here come from three day files, <code>yesterday.md</code>, <code>today.md</code> and <code>tomorrow.md</code>, which roll forward each day at 00:10 UTC (the page shows the one dated for your own local date), <code>library.md</code>, which holds the fixed prayers, and <code>saints.md</code>, a collection of saint quotations that grows by five every day. Commentaries marked “adapted” are paraphrases; check them against a breviary.</p>
     <details>
       <summary>Prompt for the daily refresh</summary>
@@ -1737,6 +1745,7 @@ const fetchText=f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch((
 /* scratchpad: one note per local calendar day, kept in its own key so a long note never touches the UI state.
    It needs only localStorage, so it starts before the day files load and works for the session without it. */
 const NK='dbc:notes:v1';
+const FK='dbc:favs:v1';
 const localISO=(d=new Date())=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`;
 const notePut=(N,day,t)=>{if(String(t||'').trim())N[day]=t;else delete N[day];return N};
 /* the days the arrows step through: every day with a note, up to and including the live day */
@@ -1824,11 +1833,23 @@ function boot(L,D,Q){
   /* the growing collection in saints.md, newest first; the day file's own quotes only if saints.md is missing or empty */
   const sq=(Q?.secs?.saints?.items||[]).slice().reverse();
   const qs=sq.length?sq:(D.secs.saints?.items||[]);
-  /* position is kept per day, like the homilies; a new day (or an old numeric value) starts at the newest quote */
+  /* bookmarks: an array of "name|title" keys in bookmark order, in their own key so a UI-state reset never loses them.
+     Keys that match no current quote are kept but not shown, so a missing saints.md never wipes the list. */
+  const qkey=q=>q.name+'|'+q.title;
+  let favs=[];try{const v=JSON.parse(localStorage.getItem(FK));if(Array.isArray(v)&&v.every(k=>typeof k==='string'))favs=v}catch(e){}
+  const saveF=()=>{try{localStorage.setItem(FK,JSON.stringify(favs))}catch(e){}};
+  /* the order the card shows: bookmarks first in bookmark order, then the rest newest first; same length as qs.
+     qs itself keeps the collection order for the endless feed */
+  const qorder=()=>{const at=new Map();favs.forEach((k,i)=>at.has(k)||at.set(k,i));const f=qs.filter(q=>at.has(qkey(q))).sort((a,b)=>at.get(qkey(a))-at.get(qkey(b)));return[...f,...qs.filter(q=>!at.has(qkey(q)))]};
+  let qv=qorder();
+  /* position is kept per day, like the homilies; a new day (or an old numeric value) starts at the first card */
   let qi=S.q&&typeof S.q==='object'&&S.q.d===dkey&&Number.isInteger(S.q.i)?S.q.i:0;
-  const showQ=i=>{if(!qs.length)return;qi=(i%qs.length+qs.length)%qs.length;S.q={d:dkey,i:qi};save();const q=qs[qi];$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${qi+1} of ${qs.length}`};
+  $('#qfav').hidden=!qv.length;
+  const showQ=i=>{if(!qv.length)return;qi=(i%qv.length+qv.length)%qv.length;S.q={d:dkey,i:qi};save();const q=qv[qi],on=favs.includes(qkey(q));$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${qi+1} of ${qv.length}`;$('#qfav').setAttribute('aria-pressed',String(on));$('#qfav').setAttribute('aria-label',on?'Remove bookmark':'Bookmark this quote')};
   $('#qprev').onclick=()=>showQ(qi-1);
   $('#qnext').onclick=()=>showQ(qi+1);
+  /* toggling keeps the same quote on screen; its number moves with the new order */
+  $('#qfav').onclick=()=>{if(!qv.length)return;const q=qv[qi],k=qkey(q);favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();qv=qorder();showQ(qv.indexOf(q))};
   showQ(qi);
 
   /* chaplets */
