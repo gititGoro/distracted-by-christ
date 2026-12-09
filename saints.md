@@ -223,3 +223,19 @@ Christian people, I am come hither to die for the faith of Christ's Catholic Chu
 
 ## St Louis IX of France | Teachings to his son Philip, on the poor (adapted)
 Dear son, have a tender and pitying heart toward the poor, the wretched and the afflicted, and comfort and help them as far as you are able.
+
+<!-- added 2026-12-09 -->
+## St Carlo Acutis | Saying recorded by his mother, Antonia Salzano Acutis (adapted)
+The Eucharist is my highway to heaven.
+
+## St John XXIII | Opening address of the Second Vatican Council, Gaudet Mater Ecclesia, 11 October 1962, 7.2 (adapted)
+Nowadays the Spouse of Christ prefers to make use of the medicine of mercy rather than that of severity.
+
+## St Caesarius of Arles | Sermon 25, 1 (adapted)
+How sweet is the name of mercy, dearly beloved! And if the name is so sweet, how much sweeter is the thing itself!
+
+## St Pius X | Tra le sollecitudini (motu proprio on sacred music), introduction (adapted)
+The faithful draw the true Christian spirit from its foremost and indispensable fount, which is active participation in the most holy mysteries and in the public and solemn prayer of the Church.
+
+## St Lawrence of Brindisi | Lenten Sermon (Quadragesimale secundum), 2 (adapted)
+The word of God is light to the mind and fire to the will. It enables man to know God and to love him.
