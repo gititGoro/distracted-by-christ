@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Distracted by Christ</title>
+<link rel="icon" id="favicon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232e6b3f'/><path d='M28 9h8v13h13v8H36v25h-8V30H15v-8h13z' fill='%23faf8f4'/></svg>">
 <link rel="preload" href="fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Self-hosted fonts (SIL OFL 1.1, licences in fonts/): Google Fonts' own latin + latin-ext woff2 subsets and unicode-ranges.
@@ -1798,6 +1799,7 @@ function boot(L,D,Q){
   const m=D.meta,fresh=!m.date||m.date===iso,[sn,sc]=season(today);
   const colour=((fresh&&m.colour)||sc).toLowerCase();
   document.documentElement.style.setProperty('--lit',COL[colour]||COL.green);
+  $('#favicon').href='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='${COL[colour]||COL.green}'/><path d='M28 9h8v13h13v8H36v25h-8V30H15v-8h13z' fill='#faf8f4'/></svg>`);
   $('#season').textContent=(fresh&&m.season)||sn;
   $('#colour').textContent=colour;
   $('#day').textContent=(fresh&&m.day)||today.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'});
