@@ -32,6 +32,7 @@ of the chaplet or when the day changes.
 | `saints.md` | The "From the saints" collection. Five new quotations are added every day and none are removed; the page shows the newest first. |
 | `saint-roster.txt` | The saints the daily run draws five from at random: the Doctors and Fathers of the Church and many more, one per line. |
 | `src/template.html` | The page itself (HTML, CSS, JS), including the scratchpad card. Edit this, never `index.html`. |
+| `prompts/day-file.md` | A standalone prompt for writing a single day file by hand. Not shown on the page. |
 | `build.py` | Inlines `library.md`, `saints.md` and the three day files into `index.html`. |
 | `index.html` | Built output. Committed so it can be opened or hosted as-is. |
 | `fonts/` | Self-hosted web fonts: Google Fonts' latin and latin-ext woff2 files for Cormorant Garamond (600, 700) and EB Garamond (400, 400 italic, 600), with their SIL Open Font License texts (`OFL-*.txt`). Static; publish it alongside `index.html`. |
@@ -95,7 +96,7 @@ Scheduled task (cloud `/schedule`):
   ```
 
 You can also ask Claude to "update it for the day" by hand. A shorter prompt for writing a single
-day file is on the page itself under *Prompt for the daily refresh*.
+day file is in `prompts/day-file.md`.
 
 ## Hosting
 

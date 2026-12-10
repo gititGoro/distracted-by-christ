@@ -146,7 +146,6 @@ p{margin:0 0 12px;max-width:68ch}
 .fc h3{font-size:22px;margin:0 0 6px}
 #sent{height:1px}
 footer{border-top:1px solid var(--line)}
-footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;max-height:360px;overflow:auto}
 .modal{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:16px;background:color-mix(in oklab,var(--bg) 70%,transparent);backdrop-filter:blur(6px)}
 .modal[hidden]{display:none}
 .mbox{max-width:560px;width:100%;background:var(--bg);border:1px solid var(--line);border-top:8px solid var(--lit);border-radius:8px;padding:clamp(24px,5vw,44px);text-align:center;box-shadow:0 20px 60px -30px #000}
@@ -261,12 +260,6 @@ footer pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;backg
 <footer class="band">
   <div class="in">
     <p class="mute">This page sets no cookies and has no analytics or trackers, and its fonts are served from this site. Your notes, bookmarked saint quotes, prayer progress and settings stay in this browser on this device and are never sent anywhere. Videos load from YouTube (youtube.com and youtube-nocookie.com) only when you press play. The site is hosted on GitHub Pages, which keeps standard server logs.</p>
-    <p class="mute">The texts here come from three day files, <code>yesterday.md</code>, <code>today.md</code> and <code>tomorrow.md</code>, which roll forward each day at 00:10 UTC (the page shows the one dated for your own local date), <code>library.md</code>, which holds the fixed prayers, and <code>saints.md</code>, a collection of saint quotations that grows by five every day. Commentaries marked “adapted” are paraphrases; check them against a breviary.</p>
-    <details>
-      <summary>Prompt for the daily refresh</summary>
-      <div class="row" style="margin:12px 0"><button id="copyp">Copy prompt</button><span class="mute" id="copied" aria-live="polite"></span></div>
-      <pre id="prompt"></pre>
-    </details>
   </div>
 </footer>
 
@@ -397,7 +390,7 @@ function boot(L,D,Q){
   $('#colour').textContent=colour;
   $('#day').textContent=(fresh&&m.day)||today.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'});
   $('#memo').textContent=fresh?(m.memorial||''):'';
-  if(!fresh){$('#stale').hidden=false;$('#stale').textContent=`The texts below are for ${m.date}. The season and colour above are worked out for today. None of yesterday.md, today.md or tomorrow.md is dated ${iso}, so the daily rotation may have missed a run. Refresh them with the prompt at the bottom of the page.`}
+  if(!fresh){$('#stale').hidden=false;$('#stale').textContent=`The texts below are for ${m.date}. The season and colour above are worked out for today. None of yesterday.md, today.md or tomorrow.md is dated ${iso}, so the daily rotation may have missed a run.`}
   if(m.psalter)$('#psalter').textContent='Psalter '+m.psalter;
   const dkey=m.date||iso;
 
@@ -602,18 +595,6 @@ function boot(L,D,Q){
   });
 }
 
-const PROMPT=`Write the day file for "Distracted by Christ" for {DATE}. The site keeps three of them, yesterday.md, today.md and tomorrow.md, one per UTC date; put this one in whichever slot is dated {DATE} (or follow the rotation in the repo's CLAUDE.md). Keep the exact format of the current files.
-
-- Front matter: date (YYYY-MM-DD), day (the liturgical day's name), memorial (or blank), season, colour (green | violet | white | red | rose | black), psalter week.
-- # Aspirations: 2 to 4 short aspirations that suit the day or feast.
-- # Homilies: 5 or 6 entries. First the day's Gospel, then the coming Sunday's, then passages that fit the season. Each entry: "## Reference | label", the passage as "> " lines, then "### Father | Work, section" and two short paragraphs of commentary from a Father or Doctor (the Office of Readings is a good source). Quote real text. Mark any paraphrase "(adapted)".
-- # Litany | Name: the full litany as "- invocation | response" lines (a line without "|" repeats the last response), then the closing prayer. Choose by feast; otherwise by weekday: Sunday Holy Name, Monday Holy Spirit, Tuesday the Holy Angels or the Precious Blood, Wednesday St Joseph, Thursday the Blessed Sacrament, Friday the Sacred Heart, Saturday Loreto. Put the reason on a "! " line.
-- No saints section: saint quotations no longer go in the day files. They live in saints.md, where the daily run adds 5 new ones, each from a saint drawn at random from saint-roster.txt, with an exact source and never invented (see "Add 5 saint quotes" in CLAUDE.md).
-- # Hours: "## Lauds", "## Terce", "## Sext", "## None", "## Vespers", "## Compline", each split into "### Step | note" parts (opening, hymn, each psalm with its antiphon as a "! " line, reading, responsory, Gospel canticle, intercessions, Our Father, prayer, dismissal), following the psalter week, with psalm headings as "Psalm 50 (51)" (Vulgate number, then Hebrew).
-- Translations: quote all Scripture from the Douay-Rheims (Challoner); for psalms the Douay or the Coverdale psalter (Book of Common Prayer 1662) may be used. Both are public domain. Never use the RSV, NRSV, NABRE, ESV, Jerusalem Bible, Grail psalms or any ICEL text (antiphons, collects, intercessions), which are copyrighted. Antiphons are verses from the same public-domain translation; prayers are old public-domain translations or your own translation from the Latin.
-Return only the file.`;
-$('#prompt').textContent=PROMPT.replace('{DATE}',iso);
-$('#copyp').onclick=()=>{const t=$('#prompt').textContent;(navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>{$('#copied').textContent='Copied'},()=>{const r=document.createRange();r.selectNodeContents($('#prompt'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('#copied').textContent='Selected; press Ctrl+C'})};
 
 /* Pick the day file for the reader's own local date (iso). days: parsed files, in slot order
    yesterday, today, tomorrow (null for a missing or unreadable one). An exact date match wins;
