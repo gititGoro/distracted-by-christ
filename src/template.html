@@ -85,6 +85,12 @@ p{margin:0 0 12px;max-width:68ch}
 .dots i.on{background:var(--lit-ink)}
 .side{display:grid;gap:20px;align-content:start}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:20px}
+#tip{text-align:center}
+#tip p{margin:0 0 12px}
+.kofi{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 22px 8px 16px;border-radius:999px;background:#72a4f2;color:#fff;font:700 16px/1.2 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 0 #4f82d4}
+.kofi:hover{background:#5f95ef}
+.kofi:active{transform:translateY(1px);box-shadow:0 1px 0 #4f82d4}
+.kofi svg{flex:none}
 .lab{font-size:16px;color:var(--rub);font-style:italic;margin:0 0 6px}
 .aspt{font:600 clamp(24px,2.6vw,30px)/1.15 "Cormorant Garamond",serif;margin:0 0 14px;text-wrap:balance}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -197,6 +203,10 @@ footer{border-top:1px solid var(--line)}
         <div role="status" aria-live="polite"><p id="nbub" hidden><span id="nbubt"></span><button class="ico" id="nbubx" aria-label="Dismiss">×</button></p></div>
         <div class="ctl"><button class="ico" id="nprev" aria-label="Earlier day">‹</button><span id="nday" aria-live="polite"></span><button class="ico" id="nnext" aria-label="Later day">›</button></div>
         <p class="mute" id="ndisc">Saved only in this browser on this device. Nothing is sent or collected, and it isn't available on your other devices. Clearing your browser data erases it.</p>
+      </div>
+      <div class="card" id="tip">
+        <p class="mute">Free, with no ads or trackers. If it helps you pray, you can help keep it going.</p>
+        <a class="kofi" href="https://ko-fi.com/distractedbychrist" target="_blank" rel="noopener"><svg viewBox="0 0 32 24" width="30" height="23" aria-hidden="true" focusable="false"><path d="M3 3h20v11a7 7 0 0 1-7 7h-6a7 7 0 0 1-7-7z" fill="#fff"/><path d="M23 6h2.5a4.5 4.5 0 0 1 0 9H23" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M13 16.5l-4-3.8a2.4 2.4 0 0 1 4-2.7 2.4 2.4 0 0 1 4 2.7z" fill="#ff5e5b"/></svg>Support me on Ko-fi</a>
       </div>
     </aside>
   </div>
