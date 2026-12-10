@@ -153,6 +153,8 @@ p{margin:0 0 12px;max-width:68ch}
 .fc h3{font-size:22px;margin:0 0 6px}
 #sent{height:1px}
 footer{border-top:1px solid var(--line)}
+.fin{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+.fin p{margin:0}
 .modal{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:16px;background:color-mix(in oklab,var(--bg) 70%,transparent);backdrop-filter:blur(6px)}
 .modal[hidden]{display:none}
 .mbox{max-width:560px;width:100%;background:var(--bg);border:1px solid var(--line);border-top:8px solid var(--lit);border-radius:8px;padding:clamp(24px,5vw,44px);text-align:center;box-shadow:0 20px 60px -30px #000}
@@ -269,8 +271,9 @@ footer{border-top:1px solid var(--line)}
 </section>
 
 <footer class="band">
-  <div class="in">
+  <div class="in fin">
     <p class="mute">This page sets no cookies and has no analytics or trackers, and its fonts are served from this site. Your notes, bookmarked saint quotes, prayer progress and settings stay in this browser on this device and are never sent anywhere. Videos load from YouTube (youtube.com and youtube-nocookie.com) only when you press play. The site is hosted on GitHub Pages, which keeps standard server logs.</p>
+    <a class="kofi" href="https://ko-fi.com/distractedbychrist" target="_blank" rel="noopener"><svg viewBox="0 0 32 24" width="30" height="23" aria-hidden="true" focusable="false"><path d="M3 3h20v11a7 7 0 0 1-7 7h-6a7 7 0 0 1-7-7z" fill="#fff"/><path d="M23 6h2.5a4.5 4.5 0 0 1 0 9H23" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M13 16.5l-4-3.8a2.4 2.4 0 0 1 4-2.7 2.4 2.4 0 0 1 4 2.7z" fill="#ff5e5b"/></svg>Support me on Ko-fi</a>
   </div>
 </footer>
 
