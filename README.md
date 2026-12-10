@@ -100,6 +100,8 @@ day file is in `prompts/day-file.md`.
 
 ## Hosting
 
-Served by GitHub Pages from `main` (repo root): https://gititgoro.github.io/distracted-by-christ/
+Served by GitHub Pages from `main` (repo root) at https://distractedbychrist.com/ (the `CNAME`
+file names the domain; DNS is on Cloudflare, "DNS only"). The old
+https://gititgoro.github.io/distracted-by-christ/ address redirects there.
 Every push redeploys. `.nojekyll` stops Pages turning the markdown files into HTML, so the page
 can fetch them as-is.
