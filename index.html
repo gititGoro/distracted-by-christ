@@ -282,6 +282,8 @@ In a Year items: &quot;start: MM-DD&quot;, &quot;days: N&quot;, &quot;url: https
 &quot;list: &lt;playlist id&gt;&quot; plays the day in an in-page player instead. &quot;offset: n&quot; is the playlist position of
 day N minus N; where intros or reordering break that, give &quot;day:offset&quot; pairs (&quot;3 6:4 27:5&quot; = days 1-5
 offset 3, days 6-26 offset 4, day 27 on offset 5). Re-check offsets if the playlist changes.
+&quot;track: off&quot; drops the day tracking (day number, meter, − / + controls); the url is a plain link.
+A Spotify url is labelled &quot;Listen … on Spotify&quot;.
 --&gt;
 
 # Aspirations
@@ -454,17 +456,18 @@ url: https://www.youtube.com/results?search_query=Catechism+in+a+Year+Fr+Mike+Sc
 list: PLHprCs14Z-sCSlrl1ueVisUKm3lnvqC0S
 offset: 1
 
-## Rosary in a Year | Ascension
+## Rosary in a Year | Fr Mark-Mary Ames, Ascension Press
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Rosary+in+a+Year+Ascension+Day+{day}
 list: PLa3qQN5y1Q4QnzJASr6p1y7XCNH3ro1Uy
 offset: 1 8:356 16:-6 69:-5 189:-4 209:-3 336:-2
 
-## Diary of St Faustina in a Year | Search
+## Diary of St Faustina in a Year | Fr. Joe Roesch, Marian Press
 start: 01-01
 days: 365
-url: https://www.youtube.com/results?search_query=Diary+of+St+Faustina+in+a+Year+Day+{day}
+url: https://open.spotify.com/show/6Prdg7S7vRSWxgqgp9EN4y?si=e62431dcd5b343df
+track: off
 </textarea>
 <textarea hidden id="md-saints"># Saints
 &lt;!-- seeded 2026-11-28 from day files (yesterday.md 2026-11-26, today.md 2026-11-27, tomorrow.md 2026-11-28) --&gt;
@@ -1960,10 +1963,11 @@ function boot(L,D,Q){
   const ytLoad=()=>ytApi||(ytApi=new Promise((ok,no)=>{if(window.YT&&YT.Player)return ok(YT);const prev=window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady=()=>{prev&&prev();ok(YT)};const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>{ytApi=null;sc.remove();no()};document.head.append(sc)}));
   const yurl=(y,d)=>/^https:\/\//.test(y.url||'')?y.url.replace('{day}',d):'';
-  const ycard=(y,i)=>{const d=yday(y),n=+y.days||365,u=yurl(y,d),l=ylist(y);
+  const ycard=(y,i)=>{const d=yday(y),n=+y.days||365,u=yurl(y,d),l=ylist(y),tr=y.track!=='off';
+    if(!tr)return`<div class="card"><p class="lab">${esc(y.by)}</p><h3>${esc(y.name)}</h3>${u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">${/^https:\/\/open\.spotify\.com\//.test(u)?'Listen on Spotify':'Watch on YouTube'} →</a></p>`:''}</div>`;
     return`<div class="card"><p class="lab">${esc(y.by)}</p><h3>${esc(y.name)}</h3><p class="ynum">Day ${d}</p><div class="meter"><i style="width:${(d/n*100).toFixed(1)}%"></i></div>
     ${l?`<div class="player"><button class="pri" data-play="${i}">▶ Play day ${d}</button></div>${u?`<p class="ytalt"><a href="${esc(u)}" target="_blank" rel="noopener">Trouble playing? Open on YouTube</a></p>`:''}`
-      :u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">Watch day ${d} on YouTube →</a></p>`:''}
+      :u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">${/^https:\/\/open\.spotify\.com\//.test(u)?`Listen to day ${d} on Spotify`:`Watch day ${d} on YouTube`} →</a></p>`:''}
     <div class="row"><button class="ico" data-y="${i}" data-d="-1" aria-label="Previous day">−</button><button class="ico" data-y="${i}" data-d="1" aria-label="Next day">+</button><span class="mute">of ${n}</span></div></div>`};
   const renderY=()=>{$('#ygrid').innerHTML=ys.map(ycard).join('')};
   const yplay=b=>{const i=+b.dataset.play,y=ys[i],d=yday(y),box=b.parentNode,l=ylist(y);if(!l)return;

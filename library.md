@@ -9,6 +9,8 @@ In a Year items: "start: MM-DD", "days: N", "url: https://..." ({day} is replace
 "list: <playlist id>" plays the day in an in-page player instead. "offset: n" is the playlist position of
 day N minus N; where intros or reordering break that, give "day:offset" pairs ("3 6:4 27:5" = days 1-5
 offset 3, days 6-26 offset 4, day 27 on offset 5). Re-check offsets if the playlist changes.
+"track: off" drops the day tracking (day number, meter, − / + controls); the url is a plain link.
+A Spotify url is labelled "Listen … on Spotify".
 -->
 
 # Aspirations
@@ -181,14 +183,15 @@ url: https://www.youtube.com/results?search_query=Catechism+in+a+Year+Fr+Mike+Sc
 list: PLHprCs14Z-sCSlrl1ueVisUKm3lnvqC0S
 offset: 1
 
-## Rosary in a Year | Ascension
+## Rosary in a Year | Fr Mark-Mary Ames, Ascension Press
 start: 01-01
 days: 365
 url: https://www.youtube.com/results?search_query=Rosary+in+a+Year+Ascension+Day+{day}
 list: PLa3qQN5y1Q4QnzJASr6p1y7XCNH3ro1Uy
 offset: 1 8:356 16:-6 69:-5 189:-4 209:-3 336:-2
 
-## Diary of St Faustina in a Year | Search
+## Diary of St Faustina in a Year | Fr. Joe Roesch, Marian Press
 start: 01-01
 days: 365
-url: https://www.youtube.com/results?search_query=Diary+of+St+Faustina+in+a+Year+Day+{day}
+url: https://open.spotify.com/show/6Prdg7S7vRSWxgqgp9EN4y?si=e62431dcd5b343df
+track: off

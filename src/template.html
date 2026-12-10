@@ -551,10 +551,11 @@ function boot(L,D,Q){
   const ytLoad=()=>ytApi||(ytApi=new Promise((ok,no)=>{if(window.YT&&YT.Player)return ok(YT);const prev=window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady=()=>{prev&&prev();ok(YT)};const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>{ytApi=null;sc.remove();no()};document.head.append(sc)}));
   const yurl=(y,d)=>/^https:\/\//.test(y.url||'')?y.url.replace('{day}',d):'';
-  const ycard=(y,i)=>{const d=yday(y),n=+y.days||365,u=yurl(y,d),l=ylist(y);
+  const ycard=(y,i)=>{const d=yday(y),n=+y.days||365,u=yurl(y,d),l=ylist(y),tr=y.track!=='off';
+    if(!tr)return`<div class="card"><p class="lab">${esc(y.by)}</p><h3>${esc(y.name)}</h3>${u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">${/^https:\/\/open\.spotify\.com\//.test(u)?'Listen on Spotify':'Watch on YouTube'} →</a></p>`:''}</div>`;
     return`<div class="card"><p class="lab">${esc(y.by)}</p><h3>${esc(y.name)}</h3><p class="ynum">Day ${d}</p><div class="meter"><i style="width:${(d/n*100).toFixed(1)}%"></i></div>
     ${l?`<div class="player"><button class="pri" data-play="${i}">▶ Play day ${d}</button></div>${u?`<p class="ytalt"><a href="${esc(u)}" target="_blank" rel="noopener">Trouble playing? Open on YouTube</a></p>`:''}`
-      :u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">Watch day ${d} on YouTube →</a></p>`:''}
+      :u?`<p><a class="watch" href="${esc(u)}" target="_blank" rel="noopener">${/^https:\/\/open\.spotify\.com\//.test(u)?`Listen to day ${d} on Spotify`:`Watch day ${d} on YouTube`} →</a></p>`:''}
     <div class="row"><button class="ico" data-y="${i}" data-d="-1" aria-label="Previous day">−</button><button class="ico" data-y="${i}" data-d="1" aria-label="Next day">+</button><span class="mute">of ${n}</span></div></div>`};
   const renderY=()=>{$('#ygrid').innerHTML=ys.map(ycard).join('')};
   const yplay=b=>{const i=+b.dataset.play,y=ys[i],d=yday(y),box=b.parentNode,l=ylist(y);if(!l)return;
