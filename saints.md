@@ -239,3 +239,19 @@ The faithful draw the true Christian spirit from its foremost and indispensable 
 
 ## St Lawrence of Brindisi | Lenten Sermon (Quadragesimale secundum), 2 (adapted)
 The word of God is light to the mind and fire to the will. It enables man to know God and to love him.
+
+<!-- added 2026-12-10 -->
+## St Proclus of Constantinople | Homily 1 on the Mother of God, 1 (adapted)
+The festival of the Virgin moves our tongue today to sing her praise. She is the spotless treasure of virginity, the spiritual paradise of the second Adam, the workshop in which the two natures were united.
+
+## St Leo the Great | Sermon 74 (Second Sermon on the Ascension), 2
+What was visible in our Redeemer has passed over into the sacraments.
+
+## St Joan of Arc | Trial of Condemnation, session of 17 March 1431 (adapted)
+Of Jesus Christ and the Church, I know only that they are all one, and that we should not make a difficulty of it.
+
+## St Cyril of Jerusalem | Catechetical Lectures, 4, 2
+For the method of godliness consists of these two things, pious doctrines and virtuous practice.
+
+## St Thomas Aquinas | Adoro te devote, stanza 1 (tr. G. M. Hopkins)
+Godhead here in hiding, whom I do adore, masked by these bare shadows, shape and nothing more, see, Lord, at thy service low lies here a heart lost, all lost in wonder at the God thou art.
