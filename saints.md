@@ -255,3 +255,19 @@ For the method of godliness consists of these two things, pious doctrines and vi
 
 ## St Thomas Aquinas | Adoro te devote, stanza 1 (tr. G. M. Hopkins)
 Godhead here in hiding, whom I do adore, masked by these bare shadows, shape and nothing more, see, Lord, at thy service low lies here a heart lost, all lost in wonder at the God thou art.
+
+<!-- added 2026-12-11 -->
+## St Jerome | Commentary on Isaias, Prologue
+Ignorance of the Scriptures is ignorance of Christ.
+
+## St Richard of Chichester | Prayer at his death, from the Life by Ralph Bocking (adapted)
+Thanks be to thee, my Lord Jesus Christ, for all the benefits which thou hast given me, for all the pains and insults which thou hast borne for me. O most merciful Redeemer, friend and brother, may I know thee more clearly, love thee more dearly, and follow thee more nearly.
+
+## St Bernard of Clairvaux | Sermons on the Song of Songs, Sermon 83, 4 (adapted)
+Love is sufficient of itself; it pleases by itself and for its own sake. It is its own merit and its own reward. Love seeks no cause beyond itself and no fruit: its fruit is its use. I love because I love; I love that I may love.
+
+## St Robert Southwell | The Burning Babe, lines 1-4
+As I in hoary winter's night stood shivering in the snow, Surprised I was with sudden heat which made my heart to glow; And lifting up a fearful eye to view what fire was near, A pretty Babe all burning bright did in the air appear.
+
+## St Gregory of Nyssa | The Life of Moses, Book 2, 239 (adapted)
+This truly is the vision of God: never to be satisfied in the desire to see him.
