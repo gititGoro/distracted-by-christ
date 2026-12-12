@@ -271,3 +271,19 @@ As I in hoary winter's night stood shivering in the snow, Surprised I was with s
 
 ## St Gregory of Nyssa | The Life of Moses, Book 2, 239 (adapted)
 This truly is the vision of God: never to be satisfied in the desire to see him.
+
+<!-- added 2026-12-12 -->
+## St Paul VI | Evangelii Nuntiandi, 14
+Evangelizing is in fact the grace and vocation proper to the Church, her deepest identity. She exists in order to evangelize.
+
+## St Cyprian of Carthage | Letter 73, to Jubaianus, 21 (adapted)
+Outside the Church there is no salvation.
+
+## St Elizabeth of the Trinity | Prayer to the Trinity, 21 November 1904
+O my God, Trinity whom I adore, help me to forget myself entirely that I may be established in you, unmovable and peaceful, as if my soul were already in eternity.
+
+## St Charles Borromeo | Sermon at his last synod, Acta Ecclesiae Mediolanensis, on the care of one's own soul (adapted)
+Are you in charge of a parish? Then do not neglect the parish of your own soul. Do not give yourself to others so completely that you have nothing left for yourself; you must not be so mindful of the souls of others that you forget your own.
+
+## St Anthony Mary Claret | Autobiography, 494
+A Son of the Immaculate Heart of Mary is a man on fire with love, who spreads its flames wherever he goes.
