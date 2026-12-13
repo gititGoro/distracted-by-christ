@@ -287,3 +287,19 @@ Are you in charge of a parish? Then do not neglect the parish of your own soul. 
 
 ## St Anthony Mary Claret | Autobiography, 494
 A Son of the Immaculate Heart of Mary is a man on fire with love, who spreads its flames wherever he goes.
+
+<!-- added 2026-12-13 -->
+## St John of the Cross | Sayings of Light and Love, 59
+In the evening of life you will be examined in love. Learn to love as God wishes to be loved, and leave your own ways.
+
+## St Louis de Montfort | True Devotion to the Blessed Virgin, 1
+It was through the most holy Virgin Mary that Jesus came into the world, and it is also through her that he has to reign in the world.
+
+## St Melito of Sardis | On Pascha, 103
+I am your forgiveness, I am the Pascha of salvation, I am the lamb slain for you, I am your ransom, I am your life, I am your light, I am your salvation, I am your resurrection, I am your king.
+
+## St John Bosco | Letter from Rome, 10 May 1884 (adapted)
+Without affection there can be no confidence, and without confidence there can be no education. Let the young not only be loved, but know that they are loved.
+
+## St John of Capistrano | Mirror of the Clergy, Part 1 (adapted)
+Those who are called to the table of the Lord must shine with the brightness of a good and blameless life. They are the light of the world, set on a lampstand, and their own lives must give light to all who are in the house.
