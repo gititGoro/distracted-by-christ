@@ -303,3 +303,19 @@ Without affection there can be no confidence, and without confidence there can b
 
 ## St John of Capistrano | Mirror of the Clergy, Part 1 (adapted)
 Those who are called to the table of the Lord must shine with the brightness of a good and blameless life. They are the light of the world, set on a lampstand, and their own lives must give light to all who are in the house.
+
+<!-- added 2026-12-14 -->
+## St Catherine of Genoa | Treatise on Purgatory, 2 (adapted)
+I believe no happiness can be found worthy to be compared with that of a soul in purgatory, except that of the saints in paradise; and day by day this happiness grows as God flows into these souls, more and more as the hindrance to his entrance is consumed.
+
+## St Vincent Ferrer | Treatise on the Spiritual Life, 13 (adapted)
+Do you desire to study to your advantage? Let devotion accompany all your studies, and study less to make yourself learned than to become a saint.
+
+## St Aloysius Gonzaga | Letter to his mother, 10 June 1591 (adapted)
+Take care above all things, most honoured lady, not to insult God's boundless loving kindness, as you would if you mourned as dead one who lives face to face with God, and whose prayers can bring you more help in your troubles than they could on earth.
+
+## St Damien of Molokai | Letter to his brother Pamphile, 1873 (adapted)
+I make myself a leper with the lepers, to gain all to Jesus Christ.
+
+## St John Paul II | Homily at the inauguration of his pontificate, 22 October 1978, 5
+Do not be afraid! Open wide the doors for Christ!
