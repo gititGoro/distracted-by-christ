@@ -319,3 +319,19 @@ I make myself a leper with the lepers, to gain all to Jesus Christ.
 
 ## St John Paul II | Homily at the inauguration of his pontificate, 22 October 1978, 5
 Do not be afraid! Open wide the doors for Christ!
+
+<!-- added 2026-12-15 -->
+## St Faustina Kowalska | Diary, 1578
+The graces of My mercy are drawn by means of one vessel only, and that is — trust. The more a soul trusts, the more it will receive.
+
+## St Hippolytus of Rome | Against Noetus, 10
+God, subsisting alone, and having nothing contemporaneous with Himself, determined to create the world.
+
+## St Anthony the Great | St Athanasius, Life of Antony, 20 (adapted)
+Virtue has need of our will alone, since it is within us and springs from us.
+
+## St Benedict of Nursia | Rule, chapter 4, 21
+To prefer nothing to the love of Christ.
+
+## St Clement of Rome | First Letter to the Corinthians, 7
+Let us fix our eyes on the blood of Christ and understand how precious it is unto His Father, because being shed for our salvation it won for the whole world the grace of repentance.
