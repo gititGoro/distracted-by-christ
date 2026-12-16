@@ -335,3 +335,19 @@ To prefer nothing to the love of Christ.
 
 ## St Clement of Rome | First Letter to the Corinthians, 7
 Let us fix our eyes on the blood of Christ and understand how precious it is unto His Father, because being shed for our salvation it won for the whole world the grace of repentance.
+
+<!-- added 2026-12-16 -->
+## St John Damascene | An Exact Exposition of the Orthodox Faith, Book 3, chapter 24
+Prayer is an ascent of the mind to God or a petitioning of God for what is fitting.
+
+## St Pacian of Barcelona | Letter 1 to Sympronian, 4
+Christian is my name, but Catholic my surname.
+
+## St Teresa of Ávila | The Way of Perfection, chapter 26, 3 (adapted)
+I am not asking you now to think of Him, or to form many conceptions of Him, or to make long and subtle meditations with your understanding. I am asking you only to look at Him.
+
+## St Carlo Acutis | Saying, quoted in Pope Francis, Christus Vivit, 106
+Everyone is born as an original, but many people end up dying as photocopies.
+
+## St Ignatius of Loyola | Spiritual Exercises, 230 (Contemplation to Attain Love)
+Love ought to be put more in deeds than in words.
