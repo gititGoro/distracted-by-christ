@@ -367,3 +367,19 @@ He who prays is certainly saved; he who prays not is certainly lost.
 
 ## St Augustine | Sermon 185, 1 (adapted)
 Awake, O man: for your sake God was made man. Awake, you who sleep, rise from the dead, and Christ will enlighten you. For your sake, I say, God was made man.
+
+<!-- added 2026-12-18 -->
+## St John Cassian | Conferences, Conference 10, chapter 10
+O God, make speed to save me: O Lord, make haste to help me. This verse has not unreasonably been chosen out of the whole of Scripture; for it embraces all the feelings which can be implanted in human nature, and can be fitly adapted to every condition and every assault.
+
+## St John of the Cross | Letter to Madre María de la Encarnación, 6 July 1591 (adapted)
+Think nothing else but that God ordains all; and where there is no love, put love, and you will draw out love.
+
+## St Francis Xavier | Letter to St Ignatius and his companions in Rome, Cochin, 15 January 1544 (adapted)
+Many people here are not becoming Christians for one reason only: there is no one to make them Christians. Again and again I have thought of going round the universities of Europe and crying out like a madman to those who have more learning than charity: how many souls are lost to heaven through your neglect!
+
+## St John Vianney | Catechism on Prayer (adapted)
+Prayer is nothing else but union with God. When the heart is pure and united to God, it feels within itself a joy, a sweetness that inebriates it, a light that dazzles it.
+
+## St Aloysius Gonzaga | Life by Virgilio Cepari (adapted)
+I am a crooked piece of iron, and I have entered religion to be made straight by the hammer of mortification and penance.
