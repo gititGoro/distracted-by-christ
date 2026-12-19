@@ -5,7 +5,7 @@ memorial:
 season: Advent
 colour: violet
 psalter: Week III
-updated: 2026-12-19T00:13Z
+updated: 2026-12-19T00:14Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.

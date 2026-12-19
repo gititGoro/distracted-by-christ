@@ -383,3 +383,19 @@ Prayer is nothing else but union with God. When the heart is pure and united to 
 
 ## St Aloysius Gonzaga | Life by Virgilio Cepari (adapted)
 I am a crooked piece of iron, and I have entered religion to be made straight by the hammer of mortification and penance.
+
+<!-- added 2026-12-19 -->
+## St Peter Damian | The Book "The Lord Be With You" (Opusculum 11), chapters 5-6 (adapted)
+The Church of Christ is bound together in all her members by so great a bond of charity that she is one in many and whole in each. So the hermit alone in his cell, saying "The Lord be with you", does not speak amiss: in him the whole Church speaks.
+
+## St Bonaventure | The Journey of the Mind into God, Prologue, 3 (adapted)
+No one is in any way disposed for the divine contemplations that lead to the soul's rapture unless, like Daniel, he is a man of desires. Such desires are kindled in us by the cry of prayer and by the flash of contemplation.
+
+## St Peter Canisius | Confessions (Testament), on his solemn profession in Rome, 1549 (adapted)
+At last it was as if you opened to me the heart of your most sacred body, and bade me drink from that fountain, inviting me to draw the waters of my salvation from your springs, my Saviour.
+
+## St Joseph Calasanz | Memorial to Cardinal Michelangelo Tonti, 1621 (adapted)
+It is a most noble ministry, and most meritorious, to devote oneself to the education of children, above all the poor, so as to teach them not only learning but the spirit of the faith, for the good of their souls and of the whole commonwealth.
+
+## St Boniface | Letter to Cuthbert, Archbishop of Canterbury (Letter 78) (adapted)
+Let us not be dumb dogs, nor silent watchmen, nor hirelings who flee before the wolf, but careful shepherds watching over the flock of Christ. Let us preach the whole counsel of God to great and small, to rich and poor, in season and out of season.
