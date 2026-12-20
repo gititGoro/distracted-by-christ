@@ -1,11 +1,11 @@
 ---
-date: 2026-12-19
-day: Saturday of the Third Week of Advent (19 December)
+date: 2026-12-20
+day: Fourth Sunday of Advent
 memorial:
 season: Advent
 colour: violet
-psalter: Week III
-updated: 2026-12-19T00:14Z
+psalter: Week IV
+updated: 2026-12-20T00:14Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
@@ -16,42 +16,14 @@ Hours: "## Lauds" (Terce, Sext, None, Vespers, Compline); each "### Step | note"
 Mark paraphrase as (adapted). Never invent a quotation.
 -->
 # Aspirations
-- O Root of Jesse, who standest for an ensign of the people, before whom kings shall keep silence, unto whom the Gentiles shall make their supplication: come to deliver us, and tarry not. (O Radix Jesse, from the Latin)
-- Fear not, Zachary, for thy prayer is heard. (Luke 1:13)
-- Holy Mary, Mother of God, make me ready for his coming.
+- O Key of David, and Sceptre of the house of Israel, who openest and no man shutteth, who shuttest and no man openeth: come, and bring forth from the prison house the captive that sitteth in darkness and in the shadow of death. (O Clavis David, from the Latin)
+- Behold the handmaid of the Lord; be it done to me according to thy word. (Luke 1:38)
+- Hail, full of grace, the Lord is with thee. (Luke 1:28)
 - Come, Lord Jesus. (Apocalypse 22:20)
 
 
 # Homilies
-## Luke 1:5-25 | Gospel of the day
-> There was in the days of Herod, the king of Judea, a certain priest named Zachary, of the course of Abia; and his wife was of the daughters of Aaron, and her name Elizabeth.
-> And they were both just before God, walking in all the commandments and justifications of the Lord without blame.
-> And they had no son, for that Elizabeth was barren, and they both were well advanced in years.
-> And it came to pass, when he executed the priestly function in the order of his course before God,
-> According to the custom of the priestly office, it was his lot to offer incense, going into the temple of the Lord.
-> And all the multitude of the people was praying without, at the hour of incense.
-> And there appeared to him an angel of the Lord, standing on the right side of the altar of incense.
-> And Zachary seeing him, was troubled, and fear fell upon him.
-> But the angel said to him: Fear not, Zachary, for thy prayer is heard; and thy wife Elizabeth shall bear thee a son, and thou shalt call his name John:
-> And thou shalt have joy and gladness, and many shall rejoice in his nativity.
-> For he shall be great before the Lord; and shall drink no wine nor strong drink: and he shall be filled with the Holy Ghost, even from his mother's womb.
-> And he shall convert many of the children of Israel to the Lord their God.
-> And he shall go before him in the spirit and power of Elias; that he may turn the hearts of the fathers unto the children, and the incredulous to the wisdom of the just, to prepare unto the Lord a perfect people.
-> And Zachary said to the angel: Whereby shall I know this? for I am an old man, and my wife is advanced in years.
-> And the angel answering, said to him: I am Gabriel, who stand before God: and am sent to speak to thee, and to bring thee these good tidings.
-> And behold, thou shalt be dumb, and shalt not be able to speak until the day wherein these things shall come to pass, because thou hast not believed my words, which shall be fulfilled in their time.
-> And the people were waiting for Zachary; and they wondered that he tarried so long in the temple.
-> And when he came out, he could not speak to them: and they understood that he had seen a vision in the temple. And he made signs to them, and remained dumb.
-> And it came to pass, after the days of his office were accomplished, he departed to his own house.
-> And after those days, Elizabeth his wife conceived, and hid herself five months, saying:
-> Thus hath the Lord dealt with me in the days wherein he hath had regard to take away my reproach among men.
-### St Ambrose | Exposition of the Gospel according to Luke, Book 1 (adapted)
-Ambrose notes that Scripture praises Zachary and Elizabeth as just before God, not merely before men. Many seem just to their neighbours while their hearts are hidden; these two were just in the sight of him who sees all. Their justice was shown in walking in the commandments without blame, and their holiness was proved by their long patience in a barrenness the world counted a reproach. So the forerunner was born of parents whose virtue had prepared the way for him.
-
-It is fitting, Ambrose says, that the angel appeared at the altar of incense, at the hour when the people prayed, for the coming of salvation was announced in the place of sacrifice. Yet Zachary doubted, and so was struck dumb, that his silence might teach him to believe what he had not trusted when he heard. His tongue was bound until the promise was fulfilled, and loosed when he named the child. John, the voice crying in the wilderness, was given to a father made mute, so that the old voice of the law fell silent before the forerunner of the Word.
-
-
-## Luke 1:26-38 | Coming Sunday, Fourth Sunday of Advent
+## Luke 1:26-38 | Gospel of the day
 > And in the sixth month, the angel Gabriel was sent from God into a city of Galilee, called Nazareth,
 > To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary.
 > And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.
@@ -70,113 +42,138 @@ Bernard pictures the whole world waiting on the Virgin's answer. The angel await
 
 The King himself, Bernard says, desires her consent, for he has chosen to save the world through it. Let her open her heart to faith, her lips to consent, her womb to the Creator. Let not humility make her hesitant, for here humility must not be timid. Behold, the one desired of all nations stands at the door and knocks. Rise, run, open. And Mary answers: Behold the handmaid of the Lord; be it done to me according to thy word.
 
-## Judges 13:2-7, 24-25 | First reading: the birth of Samson foretold
-> Now there was a certain man of Saraa, and of the race of Dan, whose name was Manue, and his wife was barren.
-> And an angel of the Lord appeared to her, and said: Thou art barren and without children: but thou shalt conceive and bear a son.
-> Now therefore beware and drink no wine nor strong drink, and eat not any unclean thing.
-> Because thou shalt conceive and bear a son, and no razor shall touch his head: for he shall be a Nazarite of God, from his infancy, and from his mother's womb, and he shall begin to deliver Israel from the hands of the Philistines.
-> And when she was come to her husband, she said to him: A man of God came to me, having the countenance of an angel, very awful. And when I asked him, who he was, and whence he came, and by what name he was called, he would not tell me:
-> But he answered: Behold thou shalt conceive and bear a son: now take heed thou drink no wine, nor strong drink, nor eat any unclean thing: for the child shall be a Nazarite of God from his infancy, from his mother's womb until the day of his death.
-> And she bore a son, and called his name Samson. And the child grew, and the Lord blessed him.
-> And the Spirit of the Lord began to be with him in the camp of Dan, between Saraa and Esthaol.
-### St Augustine | Sermon on Samson (Sermon 364) (adapted)
-Augustine says Samson is a figure of Christ. He is born of a mother who was barren, his birth is announced by an angel, and he is set apart for God from the womb. His strength was not his own but came from the Spirit of the Lord, and with it he began to deliver Israel from its enemies, as Christ came to free his people from the enemy of all mankind.
+## Luke 2:22-32 | Coming Sunday, the Holy Family
+> And after the days of her purification, according to the law of Moses, were accomplished, they carried him to Jerusalem, to present him to the Lord:
+> As it is written in the law of the Lord: Every male opening the womb shall be called holy to the Lord:
+> And to offer a sacrifice, according as it is written in the law of the Lord, a pair of turtledoves, or two young pigeons:
+> And behold there was a man in Jerusalem named Simeon, and this man was just and devout, waiting for the consolation of Israel; and the Holy Ghost was in him.
+> And he had received an answer from the Holy Ghost, that he should not see death, before he had seen the Christ of the Lord.
+> And he came by the Spirit into the temple. And when his parents brought in the child Jesus, to do for him according to the custom of the law,
+> He also took him into his arms, and blessed God, and said:
+> Now thou dost dismiss thy servant, O Lord, according to thy word in peace;
+> Because my eyes have seen thy salvation,
+> Which thou hast prepared before the face of all peoples:
+> A light to the revelation of the Gentiles, and the glory of thy people Israel.
+### St Ambrose | Exposition of the Gospel according to Luke, Book 2 (adapted)
+Ambrose notes that the Lord's birth is witnessed not only by angels and prophets and shepherds, but by the old and the just. Simeon, a righteous man waiting for the consolation of Israel, had been promised that he would not die before seeing the Christ. Led by the Spirit into the temple, he does more than look upon the Child: he takes him into his arms. Ambrose sees in this embrace the longing of the whole ancient people of God at last fulfilled.
 
-The same pattern, Augustine notes, runs through the Gospel of these days. Elizabeth too was barren, and an angel foretold the birth of her son John, who would drink no wine nor strong drink and would be filled with the Holy Ghost from his mother's womb. God opens closed wombs to show that the child is his gift. Each such birth points beyond itself to the birth of the One from a virgin, the true deliverer whom Samson only foreshadowed.
+Having held the Lord, Simeon asks to be let go. Ambrose observes that he speaks of release as a servant set free, for he no longer fears death once he has seen the one who conquers it. Whoever wishes to depart in peace, Ambrose says, must come into the temple by the Spirit, receive the Word, and hold Christ in the arms of good works. Then death is not an ending but a dismissal into the peace that the eyes have already glimpsed.
 
-## Psalm 70 (71):3-6, 16-17 | Responsorial psalm: my mouth shall be filled with praise
-> Be thou unto me a God, a protector, and a place of strength: that thou mayst make me safe. For thou art my firmament and my refuge.
-> Deliver me, O my God, out of the hand of the sinner, and out of the hand of the transgressor of the law and of the unjust.
-> For thou art my patience, O Lord: my hope, O Lord, from my youth.
-> By thee have I been confirmed from the womb: from my mother's womb thou art my protector. Of thee shall I continually sing:
-> Because I have not known learning, I will enter into the powers of the Lord: O Lord, I will be mindful of thy justice alone.
-> Thou hast taught me, O God, from my youth: and till now I will declare thy wonderful works.
-### St Augustine | Expositions on the Psalms, Psalm 71 (adapted)
-Augustine hears in this psalm the voice of Christ and of his body, the Church: the Head and the members speaking as one. God has been the protector of that body from the womb, for no one gives himself life or grace. Whatever strength we have, Augustine says, we have received; so we must not make our own strength our refuge, but take God alone as our firmament.
+## 2 Kings 7:1-5, 8-12, 14, 16 | First reading: thy throne shall be firm for ever
+> And it came to pass when the king sat in his house, and the Lord had given him rest on every side from all his enemies,
+> He said to Nathan the prophet: Dost thou see that I dwell in a house of cedar, and the ark of God is lodged within skins?
+> And Nathan said to the king: Go, do all that is in thy heart: because the Lord is with thee.
+> But it came to pass that night, that the word of the Lord came to Nathan, saying:
+> Go, and say to my servant David: Thus saith the Lord: Shalt thou build me a house to dwell in?
+> And now thus shalt thou say to my servant David: Thus saith the Lord of hosts: I took thee out of the pastures from following the sheep to be ruler over my people Israel:
+> And I have been with thee wheresoever thou hast walked, and have slain all thy enemies from before thy face: and I have made thee a great man, like unto the name of the great ones that are on the earth.
+> And I will appoint a place for my people Israel, and I will plant them, and they shall dwell therein, and shall be disturbed no more: neither shall the children of iniquity afflict them any more as they did before,
+> From the day that I appointed judges over my people Israel: and I will give thee rest from all thy enemies. And the Lord foretelleth to thee, that the Lord will make thee a house.
+> And when thy days shall be fulfilled, and thou shalt sleep with thy fathers, I will raise up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom.
+> I will be to him a father, and he shall be to me a son:
+> And thy house shall be faithful, and thy kingdom for ever before thy face, and thy throne shall be firm for ever.
+### St Augustine | The City of God, Book 17, chapters 8-9 (adapted)
+Augustine asks whether this promise was fulfilled in Solomon, the son who built the temple of stone. He answers that it was only foreshadowed there. Solomon's kingdom was divided after him, and his house did not stand for ever; whoever thinks the oracle was wholly kept in him, Augustine says, is mistaken. The promise of a house and a throne without end looks beyond Solomon to a greater Son of David.
 
-Augustine notes that the psalmist hopes in the Lord from his youth and was taught by him from his youth. He does not boast of learning, but enters into the powers of the Lord and is mindful of God's justice alone, not his own. Such a one, taught by God from the beginning, does not grow weary in praising him. His whole life, from the womb until old age, becomes one long song of God's wonderful works.
-
-## Isaias 11:1-5 | Advent: a rod out of the root of Jesse
-> And there shall come forth a rod out of the root of Jesse, and a flower shall rise up out of his root.
-> And the spirit of the Lord shall rest upon him: the spirit of wisdom, and of understanding, the spirit of counsel, and of fortitude, the spirit of knowledge, and of godliness.
-> And he shall be filled with the spirit of the fear of the Lord. He shall not judge according to the sight of the eyes, nor reprove according to the hearing of the ears.
-> But he shall judge the poor with justice, and shall reprove with equity for the meek of the earth: and he shall strike the earth with the rod of his mouth, and with the breath of his lips he shall slay the wicked.
-> And justice shall be the girdle of his loins: and faith the girdle of his reins.
-### St Jerome | Commentary on Isaias, Book 4 (adapted)
-Jerome says the rod that comes forth from the root of Jesse is the holy Virgin Mary, slender and straight, with no shoot growing beside her. The flower that rises from the rod is Christ, who says of himself in the Canticle that he is the flower of the field and the lily of the valleys. From the house of David, cut down like a stump in the days of its humiliation, God brings forth a new and living growth.
-
-Upon this flower, Jerome says, the Spirit of the Lord rests, not for a time, as on the prophets, but wholly and for ever. The sevenfold gifts of wisdom, understanding, counsel, fortitude, knowledge, godliness and fear of the Lord are poured on him in their fullness. From that fullness we all receive. So he judges not by what the eyes see, but with justice for the poor and equity for the meek.
+That Son is Christ, born of David's line according to the flesh, who builds a house not of cedar but of living stones, the Church gathered from every people. In him, Augustine says, God truly is a Father and the King truly a Son, and his kingdom has no end. So the word spoken to Nathan points to the same throne the angel promised to Mary, the throne of David his father, on which Christ reigns for ever.
 
 
-# Litany | Litany of Loreto
-! Saturday: the Litany of Loreto, Our Lady's day, in a plain translation from the Latin.
+## Romans 16:25-27 | Second reading: the mystery kept secret from eternity
+> Now to him that is able to establish you, according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery which was kept secret from eternity,
+> (Which now is made manifest by the scriptures of the prophets, according to the precept of the eternal God, for the obedience of faith,) known among all nations;
+> To God the only wise, through Jesus Christ, to whom be honour and glory for ever and ever. Amen.
+### St John Chrysostom | Homilies on the Epistle to the Romans, Homily 27 (adapted)
+Chrysostom observes that Paul ends his letter as he began it, with praise to God. The mystery, he says, was not newly invented but hidden from the beginning, known to God before the ages and kept in silence until the appointed time. Now it is made plain, and not to one people only but to all the nations. The prophets had spoken of it, and what they foretold is shown at last to be true.
+
+He adds that the purpose of this revelation is the obedience of faith. God does not ask the nations merely to admire the mystery but to believe it and live by it. And Paul gives the glory to God through Jesus Christ, for it is through the Son that the Father's wisdom is made known. Chrysostom says that if we have received so great a gift, we too must answer with glory and thanks.
+
+## Isaias 7:10-14 | Advent: behold a virgin shall conceive
+> And the Lord spoke again to Achaz, saying:
+> Ask thee a sign of the Lord thy God either unto the depth of hell, or unto the height above.
+> And Achaz said: I will not ask, and I will not tempt the Lord.
+> And he said: Hear ye therefore, O house of David: Is it a small thing for you to be grievous to men, that you are grievous to my God also?
+> Therefore the Lord himself shall give you a sign. Behold a virgin shall conceive, and bear a son, and his name shall be called Emmanuel.
+### St Irenaeus | Against Heresies, Book 3, chapter 21 (adapted)
+Irenaeus defends the word of the prophet against those who would read "a young woman" in place of "a virgin". He points out that the elders who translated the Scriptures into Greek, long before the Lord came, wrote "virgin", so no one can say the Church altered the text to suit itself. A young woman bearing a child would be no sign at all. The sign lies in this, that a virgin conceives and bears a son.
+
+For Irenaeus the sign is given by the Lord himself, and its meaning is in the name: Emmanuel, God with us. Man could not save himself; only God could do it, and so God himself would come. He took flesh from the Virgin so that the one who saves us would be truly God and truly one of our race. In this unlooked-for sign, Irenaeus says, the promise made to the house of David is fulfilled.
+
+# Litany | Litany of the Holy Name of Jesus
+! Sunday: the Litany of the Holy Name of Jesus, in a plain traditional translation from the Latin.
 - Lord, have mercy on us. | Christ, have mercy on us.
-- Lord, have mercy on us. | Christ, hear us.
-- Christ, graciously hear us.
+- Lord, have mercy on us. | Jesus, hear us.
+- Jesus, graciously hear us.
 - God the Father of heaven, | have mercy on us.
 - God the Son, Redeemer of the world,
 - God the Holy Ghost,
 - Holy Trinity, one God,
-- Holy Mary, | pray for us.
-- Holy Mother of God,
-- Holy Virgin of virgins,
-- Mother of Christ,
-- Mother of the Church,
-- Mother of mercy,
-- Mother of divine grace,
-- Mother of hope,
-- Mother most pure,
-- Mother most chaste,
-- Mother inviolate,
-- Mother undefiled,
-- Mother most amiable,
-- Mother most admirable,
-- Mother of good counsel,
-- Mother of the Creator,
-- Mother of the Saviour,
-- Virgin most prudent,
-- Virgin most venerable,
-- Virgin most renowned,
-- Virgin most powerful,
-- Virgin most merciful,
-- Virgin most faithful,
-- Mirror of justice,
-- Seat of wisdom,
-- Cause of our joy,
-- Spiritual vessel,
-- Vessel of honour,
-- Singular vessel of devotion,
-- Mystical rose,
-- Tower of David,
-- Tower of ivory,
-- House of gold,
-- Ark of the covenant,
-- Gate of heaven,
-- Morning star,
-- Health of the sick,
-- Refuge of sinners,
-- Solace of migrants,
-- Comforter of the afflicted,
-- Help of Christians,
-- Queen of angels,
-- Queen of patriarchs,
-- Queen of prophets,
-- Queen of apostles,
-- Queen of martyrs,
-- Queen of confessors,
-- Queen of virgins,
-- Queen of all saints,
-- Queen conceived without original sin,
-- Queen assumed into heaven,
-- Queen of the most holy Rosary,
-- Queen of families,
-- Queen of peace,
-- Lamb of God, who takest away the sins of the world, | spare us, O Lord.
-- Lamb of God, who takest away the sins of the world, | graciously hear us, O Lord.
-- Lamb of God, who takest away the sins of the world, | have mercy on us.
-- Pray for us, O holy Mother of God. | That we may be made worthy of the promises of Christ.
+- Jesus, Son of the living God,
+- Jesus, splendour of the Father,
+- Jesus, brightness of eternal light,
+- Jesus, King of glory,
+- Jesus, sun of justice,
+- Jesus, Son of the Virgin Mary,
+- Jesus, most amiable,
+- Jesus, most admirable,
+- Jesus, the mighty God,
+- Jesus, Father of the world to come,
+- Jesus, angel of great counsel,
+- Jesus, most powerful,
+- Jesus, most patient,
+- Jesus, most obedient,
+- Jesus, meek and humble of heart,
+- Jesus, lover of chastity,
+- Jesus, lover of us,
+- Jesus, God of peace,
+- Jesus, author of life,
+- Jesus, example of virtues,
+- Jesus, zealous lover of souls,
+- Jesus, our God,
+- Jesus, our refuge,
+- Jesus, father of the poor,
+- Jesus, treasure of the faithful,
+- Jesus, good Shepherd,
+- Jesus, true light,
+- Jesus, eternal wisdom,
+- Jesus, infinite goodness,
+- Jesus, our way and our life,
+- Jesus, joy of Angels,
+- Jesus, King of Patriarchs,
+- Jesus, Master of the Apostles,
+- Jesus, teacher of the Evangelists,
+- Jesus, strength of Martyrs,
+- Jesus, light of Confessors,
+- Jesus, purity of Virgins,
+- Jesus, crown of all Saints,
+- Be merciful, | spare us, O Jesus.
+- Be merciful, | graciously hear us, O Jesus.
+- From all evil, | Jesus, deliver us.
+- From all sin,
+- From thy wrath,
+- From the snares of the devil,
+- From the spirit of fornication,
+- From everlasting death,
+- From the neglect of thy inspirations,
+- Through the mystery of thy holy Incarnation,
+- Through thy Nativity,
+- Through thine infancy,
+- Through thy most divine life,
+- Through thy labours,
+- Through thine agony and passion,
+- Through thy cross and dereliction,
+- Through thy sufferings,
+- Through thy death and burial,
+- Through thy Resurrection,
+- Through thine Ascension,
+- Through thine institution of the most Holy Eucharist,
+- Through thy joys,
+- Through thy glory,
+- Lamb of God, who takest away the sins of the world, | spare us, O Jesus.
+- Lamb of God, who takest away the sins of the world, | graciously hear us, O Jesus.
+- Lamb of God, who takest away the sins of the world, | have mercy on us, O Jesus.
+- Jesus, hear us. | Jesus, graciously hear us.
 
-Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts, that we, to whom the incarnation of Christ thy Son was made known by the message of an angel, may by his passion and cross be brought to the glory of his resurrection. Through the same Christ our Lord. Amen.
+Let us pray. O Lord Jesus Christ, who hast said: Ask, and you shall receive; seek, and you shall find; knock, and it shall be opened unto you: mercifully attend to our supplications, and grant us the gift of thy most divine love, that we may love thee with all our heart, in all our words and works, and never cease to praise thee. Make us, O Lord, to have a perpetual fear and love of thy holy Name, for thou never failest to govern those whom thou dost solidly establish in thy love. Who livest and reignest world without end. Amen.
 
 
 # Hours
@@ -211,41 +208,45 @@ And God the Spirit, Three in One,
 Laud, honour, might, and glory be
 From age to age eternally. Amen.
 
-### Psalm 118 (119) | vv. 145-152
-! Antiphon: Thou art near, O Lord: and all thy ways are truth. (Psalm 118:151)
-I cried with my whole heart, hear me, O Lord: I will seek thy justifications.
-I cried unto thee, save me: that I may keep thy commandments.
-I prevented the dawning of the day, and cried: because in thy words I very much hoped.
-My eyes to thee have prevented the morning: that I might meditate on thy words.
-Hear thou my voice, O Lord, according to thy mercy: and quicken me according to thy judgment.
-They that persecute me have drawn nigh to iniquity; but they are gone far off from thy law.
-Thou art near, O Lord: and all thy ways are truth.
-I have known from the beginning concerning thy testimonies: that thou hast founded them for ever.
+### Psalm 117 (118) | vv. 1, 14-24
+! Antiphon: Behold the handmaid of the Lord; be it done to me according to thy word. (Luke 1:38)
+Give praise to the Lord, for he is good: for his mercy endureth for ever.
+The Lord is my strength and my praise: and he is become my salvation.
+The voice of rejoicing and of salvation is in the tabernacles of the just.
+The right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me: the right hand of the Lord hath wrought strength.
+I shall not die, but live: and shall declare the works of the Lord.
+The Lord chastising hath chastised me: but he hath not delivered me over to death.
+Open ye to me the gates of justice: I will go in to them, and give praise to the Lord.
+This is the gate of the Lord, the just shall enter into it.
+I will give glory to thee because thou hast heard me: and art become my salvation.
+The stone which the builders rejected; the same is become the head of the corner.
+This is the Lord's doing: and it is wonderful in our eyes.
+This is the day which the Lord hath made: let us be glad and rejoice therein.
 ! Glory be. Repeat the antiphon.
 
-### Canticle | Wisdom 9:1-6, 9-11
-! Antiphon: Give me wisdom, that sitteth by thy throne. (Wisdom 9:4)
-God of my fathers, and Lord of mercy, who hast made all things with thy word,
-And by thy wisdom hast appointed man, that he should have dominion over the creature that was made by thee,
-That he should order the world according to equity and justice, and execute justice with an upright heart:
-Give me wisdom, that sitteth by thy throne, and cast me not off from among thy children:
-For I am thy servant, and the son of thy handmaid, a weak man, and of short time, and falling short of the understanding of judgment and laws.
-For if one be perfect among the children of men, yet if thy wisdom be not with him, he shall be nothing regarded.
-And thy wisdom with thee, which knoweth thy works, which then also was present when thou madest the world, and knew what was agreeable to thy eyes, and what was right in thy commandments.
-Send her out of thy holy heaven, and from the throne of thy majesty, that she may be with me, and may labour with me, that I may know what is acceptable with thee:
-For she knoweth and understandeth all things, and shall lead me soberly in my works, and shall preserve me by her power.
+### Canticle | Daniel 3:52-57
+! Antiphon: The Lord God shall give unto him the throne of David his father. (Luke 1:32)
+Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever: and blessed is the holy name of thy glory: and worthy to be praised, and exalted above all in all ages.
+Blessed art thou in the holy temple of thy glory: and exceedingly to be praised, and exceeding glorious for ever.
+Blessed art thou on the throne of thy kingdom, and exceedingly to be praised, and exalted above all for ever.
+Blessed art thou, that beholdest the depths, and sittest upon the cherubims: and worthy to be praised and exalted above all for ever.
+Blessed art thou in the firmament of heaven: and worthy of praise, and glorious for ever.
+All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.
 ! Glory be. Repeat the antiphon.
 
-### Psalm 116 (117)
-! Antiphon: O praise the Lord, all ye nations. (Psalm 116:1)
-O praise the Lord, all ye nations: praise him, all ye people.
-For his mercy is confirmed upon us: and the truth of the Lord remaineth for ever.
+### Psalm 150
+! Antiphon: Thy house shall be faithful, and thy kingdom for ever before thy face. (2 Kings 7:16)
+Praise ye the Lord in his holy places: praise ye him in the firmament of his power.
+Praise ye him for his mighty acts: praise ye him according to the multitude of his greatness.
+Praise him with sound of trumpet: praise him with psaltery and harp.
+Praise him with timbrel and choir: praise him with strings and organs.
+Praise him on high sounding cymbals: praise him on cymbals of joy: let every spirit praise the Lord. Alleluia.
 ! Glory be. Repeat the antiphon.
 
-### Reading | Isaias 11:1-2
-And there shall come forth a rod out of the root of Jesse, and a flower shall rise up out of his root. And the spirit of the Lord shall rest upon him: the spirit of wisdom, and of understanding, the spirit of counsel, and of fortitude, the spirit of knowledge, and of godliness.
+### Reading | Isaias 7:14
+Therefore the Lord himself shall give you a sign. Behold a virgin shall conceive, and bear a son, and his name shall be called Emmanuel.
 ### Benedictus | Luke 1:68-79
-! Antiphon: Fear not, Zachary, for thy prayer is heard; and thy wife Elizabeth shall bear thee a son, and thou shalt call his name John. (Luke 1:13)
+! Antiphon: The Holy Ghost shall come upon thee, and the power of the most High shall overshadow thee. (Luke 1:35)
 Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people:
 and hath raised up an horn of salvation to us, in the house of David his servant:
 as he spoke by the mouth of his holy prophets, who are from the beginning:
@@ -262,48 +263,44 @@ to enlighten them that sit in darkness, and in the shadow of death: to direct ou
 
 ### Intercessions
 ! Response: Come, Lord Jesus.
-- Root of Jesse, standing as a sign for the peoples, gather the nations to yourself and let all the earth seek you.
-- You heard the prayer of Zachary and Elizabeth in their old age; hear the prayers your people have long offered.
-- You sent John before your face to prepare your ways; make ready our hearts for your coming.
-- Comfort the barren and all who wait long in prayer, and give them patience and hope in your promise.
-- Visit the dying with the Orient from on high, and guide their feet into the way of peace.
+- You sent the angel Gabriel to a virgin of Nazareth; let us receive your word with faith as she did.
+- You promised David through Nathan a house and a throne for ever; establish your kingdom in our hearts and in your Church.
+- Key of David, who openest and no man shutteth; bring out of the prison house those who sit in darkness.
+- Your handmaid said, Be it done to me according to thy word; teach us to give our whole consent to your will.
+- The mystery hidden from eternity is now made known to all nations; let every people come to the obedience of faith.
 ### Our Father
 Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.
-### Concluding prayer | Collect of 19 December (from the Latin)
-O God, who didst vouchsafe to reveal to the world the splendour of thy glory through the child-bearing of the holy Virgin: grant, we beseech thee, that we may venerate the mystery of so great an incarnation with undivided faith, and ever confess it with devoted service. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
+### Concluding prayer | Collect of the Fourth Sunday of Advent (from the Latin)
+Pour forth, we beseech thee, O Lord, thy grace into our hearts; that we, to whom the Incarnation of Christ thy Son was made known by the message of an angel, may by his Passion and Cross be brought to the glory of his Resurrection. Through the same Christ our Lord. Amen.
 ### Dismissal
 - May the Lord bless us, keep us from all evil, and bring us to life everlasting. | Amen.
-
 
 ## Sext
 ### Opening
 - O God, come to my assistance. | O Lord, make haste to help me.
 - Glory be to the Father, and to the Son, and to the Holy Ghost: | as it was in the beginning, is now, and ever shall be, world without end. Amen.
-### Psalm 118 (119) | vv. 153-160
-! Antiphon: The beginning of thy words is truth. (Psalm 118:160)
-See my humiliation and deliver me: for I have not forgotten thy law.
-Judge my judgment and redeem me: quicken thou me for thy word's sake.
-Salvation is far from sinners; because they have not sought thy justifications.
-Many, O Lord, are thy mercies: quicken me according to thy judgment.
-Many are they that persecute me, and afflict me; but I have not declined from thy testimonies.
-I beheld the transgressors, and I pined away; because they kept not thy word.
-Behold I have loved thy commandments, O Lord; quicken me thou in thy mercy.
-The beginning of thy words is truth: all the judgments of thy justice are for ever.
+### Psalm 22 (23)
+! Antiphon: The Lord ruleth me: and I shall want nothing. (Psalm 22:1)
+The Lord ruleth me: and I shall want nothing.
+He hath set me in a place of pasture. He hath brought me up, on the water of refreshment:
+He hath converted my soul. He hath led me on the paths of justice, for his own name's sake.
+For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Thy rod and thy staff, they have comforted me.
+Thou hast prepared a table before me against them that afflict me. Thou hast anointed my head with oil; and my chalice which inebriateth me, how goodly is it!
+And thy mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days.
 ! Glory be. Repeat the antiphon.
-### Psalm 44 (45) | vv. 2-8
-! Antiphon: Thou art beautiful above the sons of men: grace is poured abroad in thy lips. (Psalm 44:3)
-My heart hath uttered a good word: I speak my works to the king. My tongue is the pen of a scrivener that writeth swiftly.
-Thou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever.
-Gird thy sword upon thy thigh, O thou most mighty.
-With thy comeliness and thy beauty set out, proceed prosperously, and reign. Because of truth and meekness and justice: and thy right hand shall conduct thee wonderfully.
-Thy arrows are sharp: under thee shall people fall, into the hearts of the king's enemies.
-Thy throne, O God, is for ever and ever: the sceptre of thy kingdom is a sceptre of uprightness.
-Thou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.
+### Psalm 75 (76) | vv. 2-7
+! Antiphon: In Judea God is known: his name is great in Israel. (Psalm 75:2)
+In Judea God is known: his name is great in Israel.
+And his place is in peace: and his abode in Sion:
+There hath he broken the powers of bows, the shield, the sword, and the battle.
+Thou enlightenest wonderfully from the everlasting hills.
+All the foolish of heart were troubled. They have slept their sleep; and all the rich men have found nothing in their hands.
+At thy rebuke, O God of Jacob, they have all slumbered that mounted on horseback.
 ! Glory be. Repeat the antiphon.
-### Reading | Isaias 11:10
-In that day the root of Jesse, who standeth for an ensign of the people, him the Gentiles shall beseech, and his sepulchre shall be glorious.
+### Reading | Romans 16:25-26
+Now to him that is able to establish you, according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery which was kept secret from eternity, (Which now is made manifest by the scriptures of the prophets, according to the precept of the eternal God, for the obedience of faith,) known among all nations.
 ### Prayer
-O Lord Jesus Christ, Root of Jesse, who standest as an ensign of the people: in this hour of the day's full light, gather to thyself all the nations that seek thee, silence in us every word but praise, and come quickly to deliver us. Who livest and reignest for ever and ever. Amen.
+O Lord Jesus Christ, Key of David, who openest and no man shutteth: at this midday hour, when the sun stands highest, unlock the prison of our hearts, lead us out of darkness into thy light, and keep us watchful for thy coming. Who livest and reignest for ever and ever. Amen.
 ### Conclusion
 - Let us bless the Lord. | Thanks be to God.
 
@@ -314,7 +311,7 @@ O Lord Jesus Christ, Root of Jesse, who standest as an ensign of the people: in 
 - Glory be to the Father, and to the Son, and to the Holy Ghost: | as it was in the beginning, is now, and ever shall be, world without end. Amen.
 ### Examination of conscience | Confiteor (from the Latin)
 ! Pause and look back over the day.
-I confess to almighty God, and to you, brothers and sisters, that I have sinned exceedingly in thought, word, deed and omission: through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, all the Angels and Saints, and you, brothers and sisters, to pray for me to the Lord our God.
+I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray to the Lord our God for me.
 - May almighty God have mercy on us, forgive us our sins, and bring us to life everlasting. | Amen.
 ### Hymn | Te lucis ante terminum, tr. J. M. Neale
 Before the ending of the day,
@@ -329,26 +326,27 @@ O Father, that we ask be done,
 Through Jesus Christ thine only Son;
 Who, with the Holy Ghost and thee,
 Doth live and reign eternally. Amen.
-### Psalm 4
-! Antiphon: In peace in the selfsame I will sleep, and I will rest.
-When I called upon him, the God of my justice heard me: when I was in distress, thou hast enlarged me. Have mercy on me: and hear my prayer.
-O ye sons of men, how long will you be dull of heart? why do you love vanity, and seek after lying?
-Know ye also that the Lord hath made his holy one wonderful: the Lord will hear me when I shall cry unto him.
-Be ye angry, and sin not: the things you say in your hearts, be sorry for them upon your beds.
-Offer up the sacrifice of justice, and trust in the Lord: many say, Who sheweth us good things?
-The light of thy countenance O Lord, is signed upon us: thou hast given gladness in my heart.
-By the fruit of their corn, their wine, and oil, they rest.
-In peace in the selfsame I will sleep, and I will rest:
-For thou, O Lord, singularly hast settled me in hope.
+### Psalm 90 (91)
+! Antiphon: Thou shalt not be afraid of the terror of the night.
+He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob.
+He shall say to the Lord: Thou art my protector, and my refuge: my God, in him will I trust.
+For he hath delivered me from the snare of the hunters: and from the sharp word.
+He will overshadow thee with his shoulders: and under his wings thou shalt trust.
+His truth shall compass thee with a shield: thou shalt not be afraid of the terror of the night.
+Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil.
+A thousand shall fall at thy side, and ten thousand at thy right hand: but it shall not come nigh thee.
+But thou shalt consider with thy eyes: and shalt see the reward of the wicked.
+Because thou, O Lord, art my hope: thou hast made the most High thy refuge.
+There shall no evil come to thee: nor shall the scourge come near thy dwelling.
+For he hath given his angels charge over thee; to keep thee in all thy ways.
+In their hands they shall bear thee up: lest thou dash thy foot against a stone.
+Thou shalt walk upon the asp and the basilisk: and thou shalt trample under foot the lion and the dragon.
+Because he hoped in me I will deliver him: I will protect him because he hath known my name.
+He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and glorify him.
+I will fill him with length of days; and I will shew him my salvation.
 ! Glory be. Repeat the antiphon.
-### Psalm 133 (134)
-! Antiphon: In the nights lift up your hands to the holy places, and bless ye the Lord.
-Behold now bless ye the Lord, all ye servants of the Lord: who stand in the house of the Lord, in the courts of the house of our God.
-In the nights lift up your hands to the holy places, and bless ye the Lord.
-May the Lord out of Sion bless thee, he that made heaven and earth.
-! Glory be. Repeat the antiphon.
-### Reading | Deuteronomy 6:4-7
-Hear, O Israel, the Lord our God is one Lord. Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole strength. And these words which I command thee this day, shall be in thy heart: and thou shalt tell them to thy children, and thou shalt meditate upon them sitting in thy house, and walking on thy journey, sleeping and rising.
+### Reading | Apocalypse 22:4-5
+And they shall see his face: and his name shall be on their foreheads. And night shall be no more: and they shall not need the light of the lamp, nor the light of the sun, because the Lord God shall enlighten them, and they shall reign for ever and ever.
 ### Responsory | Psalm 30:6
 - Into thy hands I commend my spirit. | Into thy hands I commend my spirit.
 - Thou hast redeemed me, O Lord, the God of truth. | I commend my spirit.
