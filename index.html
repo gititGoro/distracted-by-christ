@@ -26,7 +26,7 @@ b,strong{font-weight:600}
    COLOUR white or night paper, ink, rubric red, the liturgical colour as ribbon and wash
    TYPE   Cormorant Garamond for heads, EB Garamond for reading
    LAYOUT homily leaves left, aspiration and saint right; then chaplet, hours, litany, series, endless feed */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13110e);--ink:light-dark(#1c1a17,#ece6da);--mute:light-dark(#6a6358,#a59c8d);--line:light-dark(#e7e1d6,#2f2a23);--card:light-dark(#faf8f4,#1b1814);--rub:light-dark(#b3261e,#ff9185);--lit:#2e6b3f;--lit-ink:light-dark(var(--lit),color-mix(in oklab,var(--lit) 55%,#fff));--wash:color-mix(in oklab,var(--lit) 11%,var(--bg))}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13110e);--ink:light-dark(#1c1a17,#ece6da);--mute:light-dark(#6a6358,#a59c8d);--line:light-dark(#e7e1d6,#2f2a23);--card:light-dark(#faf8f4,#1b1814);--rub:light-dark(#b3261e,#ff9185);--lit:#2e6b3f;--lit-ink:light-dark(var(--lit),color-mix(in oklab,var(--lit) 55%,#fff));--wash:color-mix(in oklab,var(--lit) 11%,var(--bg));--lit-deep:color-mix(in oklab,var(--lit) 80%,#000)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -106,6 +106,17 @@ p{margin:0 0 12px;max-width:68ch}
 [data-save] svg{stroke-linecap:round}
 #qfav[aria-pressed=true]{color:var(--ink)}
 #qfav[aria-pressed=true] svg{fill:currentColor}
+/* the saved-quotes pill: "n saved" in the feed, pressed "Back to all N" in saved mode.
+   Pressed uses --lit-deep, not --lit, so white text passes 4.5:1 in gold and rose too */
+#saints .ctl{flex-wrap:wrap}
+#qmode{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:var(--mute)}
+#qmode[hidden]{display:none}
+#qmode svg{flex:none;fill:currentColor}
+#qmode:disabled{opacity:.55;cursor:default}
+#qmode:disabled:hover{border-color:var(--line)}
+#qmode[aria-pressed=true]{background:var(--lit-deep);border-color:var(--lit-deep);color:#fff}
+#saints.saved{background:var(--wash);border-color:var(--lit-ink)}
+#saints.saved #qn{color:light-dark(var(--lit-deep),var(--lit-ink))}
 #quote{font-size:20px;margin:0 0 10px}
 .who{font-size:16px;margin:0 0 12px}
 .who span{color:var(--mute);font-style:italic}
@@ -216,10 +227,10 @@ footer{border-top:1px solid var(--line)}
         <div class="row"><button class="pri" id="aspgo">Pray it</button><span class="mute" id="count"></span></div>
       </div>
       <div class="card" id="saints">
-        <div class="qhead"><p class="lab">From the saints</p><div class="qbtns"><button class="ico ibtn" id="qsave" data-save="saint" aria-label="Save this prayer as PDF" title="Save as PDF"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></button><button class="ico ibtn" id="qfav" aria-pressed="false" aria-label="Bookmark this quote"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg></button></div></div>
+        <div class="qhead"><p class="lab" id="qlab">From the saints</p><div class="qbtns"><button class="ico ibtn" id="qsave" data-save="saint" aria-label="Save this prayer as PDF" title="Save as PDF"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></button><button class="ico ibtn" id="qfav" aria-pressed="false" aria-label="Bookmark this quote"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg></button></div></div>
         <blockquote id="quote"></blockquote>
         <p class="who"><b id="qwho"></b> <span id="qsrc"></span></p>
-        <div class="ctl"><button class="ico" id="qprev" aria-label="Previous quote">‹</button><span id="qn"></span><button class="ico" id="qnext" aria-label="Next quote">›</button></div>
+        <div class="ctl"><button class="ico" id="qprev" aria-label="Previous quote">‹</button><span id="qn" aria-live="polite"></span><button class="ico" id="qnext" aria-label="Next quote">›</button><button id="qmode" aria-pressed="false" hidden></button></div>
       </div>
       <div class="card" id="notes">
         <p class="lab"><label for="pad">Scratchpad</label></p>
@@ -2192,20 +2203,35 @@ function boot(L,D,Q){
   const qkey=q=>q.name+'|'+q.title;
   let favs=[];try{const v=JSON.parse(localStorage.getItem(FK));if(Array.isArray(v)&&v.every(k=>typeof k==='string'))favs=v}catch(e){}
   const saveF=()=>{try{localStorage.setItem(FK,JSON.stringify(favs))}catch(e){}};
-  /* the order the card shows: bookmarks first in bookmark order, then the rest newest first; same length as qs.
-     qs itself keeps the collection order for the endless feed */
-  const qorder=()=>{const at=new Map();favs.forEach((k,i)=>at.has(k)||at.set(k,i));const f=qs.filter(q=>at.has(qkey(q))).sort((a,b)=>at.get(qkey(a))-at.get(qkey(b)));return[...f,...qs.filter(q=>!at.has(qkey(q)))]};
-  let qv=qorder();
-  /* position is kept per day, like the homilies; a new day (or an old numeric value) starts at the first card */
-  let qi=S.q&&typeof S.q==='object'&&S.q.d===dkey&&Number.isInteger(S.q.i)?S.q.i:0;
-  $('#qfav').hidden=$('#qsave').hidden=!qv.length;
-  const showQ=i=>{if(!qv.length)return;qi=(i%qv.length+qv.length)%qv.length;S.q={d:dkey,i:qi};save();const q=qv[qi],on=favs.includes(qkey(q));$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${qi+1} of ${qv.length}`;$('#qfav').setAttribute('aria-pressed',String(on));$('#qfav').setAttribute('aria-label',on?'Remove bookmark':'Bookmark this quote')};
-  $('#qprev').onclick=()=>showQ(qi-1);
-  $('#qnext').onclick=()=>showQ(qi+1);
-  /* toggling keeps the same quote on screen; its number moves with the new order */
-  $('#qfav').onclick=()=>{if(!qv.length)return;const q=qv[qi],k=qkey(q);favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();qv=qorder();showQ(qv.indexOf(q))};
-  showQ(qi);
-  SAVE.saint=()=>{const q=qv[qi];if(!q)return null;return[inl(q.name),inl(q.title),md(q.body),`${q.name} — From the saints`]};
+  /* the card's feed is qs itself, newest first; bookmarking never moves a quote.
+     The saved list is the bookmarks in bookmark order, mapped to their quotes (keys with no quote are skipped, not dropped) */
+  const qsaved=()=>[...new Set(favs)].flatMap(k=>qs.filter(q=>qkey(q)===k));
+  let qv=qsaved();
+  /* per-day state {d,i,s,m}: feed index, saved index, m:'saved' in saved mode. A new day starts in the feed at 0;
+     an old {d,i} loads as feed mode; an out-of-range saved index clamps; saved mode with nothing saved falls back to the feed */
+  const q0=S.q&&typeof S.q==='object'&&S.q.d===dkey?S.q:{};
+  let qi=Number.isInteger(q0.i)?q0.i:0,qsi=Number.isInteger(q0.s)?q0.s:0,qm=q0.m==='saved';
+  const QGLYPH='<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg>';
+  $('#qfav').hidden=$('#qsave').hidden=$('#qmode').hidden=!qs.length;
+  /* the quote on screen, in either mode */
+  const curQ=()=>qm?qv[qsi]:qs[qi];
+  const showQ=()=>{if(!qs.length)return;if(!qv.length)qm=false;qi=(qi%qs.length+qs.length)%qs.length;qsi=qv.length?Math.min(Math.max(qsi,0),qv.length-1):0;
+    S.q={d:dkey,i:qi,s:qsi};if(qm)S.q.m='saved';save();
+    const q=curQ(),on=favs.includes(qkey(q)),n=qv.length,b=$('#qmode');$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);
+    $('#qn').textContent=qm?`Saved ${qsi+1} of ${n}`:`${qi+1} of ${qs.length}`;$('#qlab').textContent=qm?'From the saints · your saved':'From the saints';$('#saints').classList.toggle('saved',qm);
+    $('#qfav').setAttribute('aria-pressed',String(on));$('#qfav').setAttribute('aria-label',on?'Remove bookmark':'Bookmark this quote');
+    b.setAttribute('aria-pressed',String(qm));b.disabled=!qm&&!n;b.innerHTML=qm?`Back to all ${qs.length}`:`${QGLYPH}${n} saved`;
+    b.setAttribute('aria-label',qm?'Back to all quotes':n?`Show your ${n} saved quote${n===1?'':'s'}`:'No saved quotes yet')};
+  const stepQ=d=>{if(qm)qsi=(qsi+d+qv.length)%qv.length;else qi+=d;showQ()};
+  $('#qprev').onclick=()=>stepQ(-1);
+  $('#qnext').onclick=()=>stepQ(1);
+  $('#qmode').onclick=()=>{if(!qm&&!qv.length)return;qm=!qm;showQ()};
+  /* in the feed the quote and its number stay put and only the pill count changes; in saved mode removing the bookmark
+     shows the next saved quote (same index, clamped), and removing the last one returns to the feed where you left it */
+  $('#qfav').onclick=()=>{const q=curQ();if(!q)return;const k=qkey(q),cur=qm?null:qv[qsi];favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();qv=qsaved();
+    if(cur){const j=qv.indexOf(cur);if(j>=0)qsi=j}showQ()};
+  showQ();
+  SAVE.saint=()=>{const q=curQ();if(!q)return null;return[inl(q.name),inl(q.title),md(q.body),`${q.name} — From the saints`]};
 
   /* chaplets */
   const prayers={};(L.secs.prayers?.items||[]).forEach(p=>prayers[p.name.toLowerCase()]=p.body);
