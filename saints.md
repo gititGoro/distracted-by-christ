@@ -399,3 +399,19 @@ It is a most noble ministry, and most meritorious, to devote oneself to the educ
 
 ## St Boniface | Letter to Cuthbert, Archbishop of Canterbury (Letter 78) (adapted)
 Let us not be dumb dogs, nor silent watchmen, nor hirelings who flee before the wolf, but careful shepherds watching over the flock of Christ. Let us preach the whole counsel of God to great and small, to rich and poor, in season and out of season.
+
+<!-- added 2026-12-20 -->
+## St Isidore of Seville | Sentences, Book 3, chapter 8, 2 (adapted)
+When we pray, we ourselves speak with God; but when we read, God speaks with us.
+
+## St Jane Frances de Chantal | Memoirs of Mother de Chaugy, on the martyrdom of love (adapted)
+Love is as strong as death. The martyrs of love suffer far more in staying in this life to do God's will than if they had to give their life a thousand times in witness to the faith.
+
+## St Fulgentius of Ruspe | Sermon 3, on St Stephen, 5-6 (adapted)
+Charity brought Christ down from heaven to earth; charity raised Stephen from earth to heaven. The charity that went first in the King shone forth after in the soldier.
+
+## St John Bosco | Letter from Rome, 10 May 1884, on familiarity with the young (adapted)
+Familiarity leads to love, and love to confidence. It is this that opens hearts, and the young then make everything known without fear to their teachers.
+
+## St Stephen Harding | Charter of Charity, Prologue (adapted)
+We will that, as we are of one mind, so we may live by one charity, under one Rule and in like usages, so that there be no discord in our actions.
