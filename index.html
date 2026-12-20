@@ -26,7 +26,7 @@ b,strong{font-weight:600}
    COLOUR white or night paper, ink, rubric red, the liturgical colour as ribbon and wash
    TYPE   Cormorant Garamond for heads, EB Garamond for reading
    LAYOUT homily leaves left, aspiration and saint right; then chaplet, hours, litany, series, endless feed */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13110e);--ink:light-dark(#1c1a17,#ece6da);--mute:light-dark(#6a6358,#a59c8d);--line:light-dark(#e7e1d6,#2f2a23);--card:light-dark(#faf8f4,#1b1814);--rub:light-dark(#b3261e,#ff9185);--lit:#2e6b3f;--lit-ink:light-dark(var(--lit),color-mix(in oklab,var(--lit) 55%,#fff));--wash:color-mix(in oklab,var(--lit) 11%,var(--bg))}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13110e);--ink:light-dark(#1c1a17,#ece6da);--mute:light-dark(#6a6358,#a59c8d);--line:light-dark(#e7e1d6,#2f2a23);--card:light-dark(#faf8f4,#1b1814);--rub:light-dark(#b3261e,#ff9185);--lit:#2e6b3f;--lit-ink:light-dark(var(--lit),color-mix(in oklab,var(--lit) 55%,#fff));--wash:color-mix(in oklab,var(--lit) 11%,var(--bg));--lit-deep:color-mix(in oklab,var(--lit) 80%,#000)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -97,12 +97,26 @@ p{margin:0 0 12px;max-width:68ch}
 .mute{color:var(--mute);font-size:16px}
 .qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-12px -12px 6px 0}
 .qhead .lab{margin:0}
-#qfav{flex:none;border:0;background:none;color:var(--mute)}
-#qfav:hover{color:var(--ink)}
-#qfav svg{display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.qbtns{display:flex;flex:none}
+/* borderless icon buttons (the saints bookmark, the save-as-PDF icons): muted, ink on hover */
+.ibtn{flex:none;border:0;background:none;color:var(--mute)}
+.ibtn:hover{color:var(--ink)}
+.ibtn svg{display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.ibtn[hidden]{display:none}
+[data-save] svg{stroke-linecap:round}
 #qfav[aria-pressed=true]{color:var(--ink)}
 #qfav[aria-pressed=true] svg{fill:currentColor}
-#qfav[hidden]{display:none}
+/* the saved-quotes pill: "n saved" in the feed, pressed "Back to all N" in saved mode.
+   Pressed uses --lit-deep, not --lit, so white text passes 4.5:1 in gold and rose too */
+#saints .ctl{flex-wrap:wrap}
+#qmode{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:var(--mute)}
+#qmode[hidden]{display:none}
+#qmode svg{flex:none;fill:currentColor}
+#qmode:disabled{opacity:.55;cursor:default}
+#qmode:disabled:hover{border-color:var(--line)}
+#qmode[aria-pressed=true]{background:var(--lit-deep);border-color:var(--lit-deep);color:#fff}
+#saints.saved{background:var(--wash);border-color:var(--lit-ink)}
+#saints.saved #qn{color:light-dark(var(--lit-deep),var(--lit-ink))}
 #quote{font-size:20px;margin:0 0 10px}
 .who{font-size:16px;margin:0 0 12px}
 .who span{color:var(--mute);font-style:italic}
@@ -161,6 +175,25 @@ footer{border-top:1px solid var(--line)}
 .mbox p.big{font:600 clamp(30px,5vw,42px)/1.1 "Cormorant Garamond",serif;margin:8px auto 24px;text-wrap:balance}
 .mbox .row{justify-content:center}
 @media(max-width:600px){.lday{display:none}.ribbon{margin-left:auto}.pcard{min-height:240px}}
+/* save as PDF: savePDF() fills #print and marks <html> with .printing, so only the chosen prayer prints,
+   dark ink on white whatever the theme. A plain Ctrl+P (no .printing) prints the page as before. */
+#print{display:none}
+@page{margin:18mm 16mm}
+@media print{
+  html.printing{color-scheme:light!important;--bg:#fff;--ink:#1c1a17;--mute:#6a6358;--line:#e7e1d6;--card:#fff;--rub:#b3261e;--lit-ink:#1c1a17;--wash:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html.printing body{background:#fff;color:#1c1a17;font-size:12pt;line-height:1.5}
+  html.printing body>*:not(#print){display:none!important}
+  html.printing #print{display:block}
+  #print .pday{margin:0 0 14pt;font-size:10.5pt;color:var(--mute);border-bottom:.5pt solid var(--line);padding-bottom:6pt;max-width:none}
+  #print h1{font:600 24pt/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 4pt}
+  #print .psub{font:italic 12pt/1.4 "EB Garamond",Georgia,serif;color:var(--rub);margin:0 0 12pt}
+  #print p{max-width:none;break-inside:avoid}
+  #print blockquote{font-size:13pt;margin:10pt 0}
+  #print h3{font-size:16pt;margin:16pt 0 2pt;break-after:avoid}
+  #print .src{margin:0 0 6pt;break-after:avoid}
+  #print .pfoot{margin-top:18pt;font-size:9pt;color:var(--mute)}
+  #print a{color:inherit}
+}
 @media(prefers-reduced-motion:no-preference){.beads i{transition:transform .25s,background .25s}.w{transition:color .15s}.track{scroll-behavior:smooth}#nbub{animation:nbub .3s ease-out}@keyframes nbub{from{opacity:0;transform:translateY(4px)}}}
 </style>
 </head>
@@ -182,7 +215,7 @@ footer{border-top:1px solid var(--line)}
     <div>
       <div class="head">
         <h2>A homily between tasks</h2>
-        <div class="ctl"><button class="ico" id="hprev" aria-label="Previous passage">‹</button><span id="hn"></span><button class="ico" id="hnext" aria-label="Next passage">›</button></div>
+        <div class="ctl"><button class="ico ibtn" id="homsave" data-save="homily" aria-label="Save this prayer as PDF" title="Save as PDF"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></button><button class="ico" id="hprev" aria-label="Previous passage">‹</button><span id="hn"></span><button class="ico" id="hnext" aria-label="Next passage">›</button></div>
       </div>
       <div class="leaf"><div class="track" id="track" tabindex="0" aria-label="Gospel passages with commentary"></div></div>
       <div class="dots" id="hdots"></div>
@@ -194,10 +227,10 @@ footer{border-top:1px solid var(--line)}
         <div class="row"><button class="pri" id="aspgo">Pray it</button><span class="mute" id="count"></span></div>
       </div>
       <div class="card" id="saints">
-        <div class="qhead"><p class="lab">From the saints</p><button class="ico" id="qfav" aria-pressed="false" aria-label="Bookmark this quote"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg></button></div>
+        <div class="qhead"><p class="lab" id="qlab">From the saints</p><div class="qbtns"><button class="ico ibtn" id="qsave" data-save="saint" aria-label="Save this prayer as PDF" title="Save as PDF"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></button><button class="ico ibtn" id="qfav" aria-pressed="false" aria-label="Bookmark this quote"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg></button></div></div>
         <blockquote id="quote"></blockquote>
         <p class="who"><b id="qwho"></b> <span id="qsrc"></span></p>
-        <div class="ctl"><button class="ico" id="qprev" aria-label="Previous quote">‹</button><span id="qn"></span><button class="ico" id="qnext" aria-label="Next quote">›</button></div>
+        <div class="ctl"><button class="ico" id="qprev" aria-label="Previous quote">‹</button><span id="qn" aria-live="polite"></span><button class="ico" id="qnext" aria-label="Next quote">›</button><button id="qmode" aria-pressed="false" hidden></button></div>
       </div>
       <div class="card" id="notes">
         <p class="lab"><label for="pad">Scratchpad</label></p>
@@ -236,7 +269,7 @@ footer{border-top:1px solid var(--line)}
 
 <section class="band hero" id="hours">
   <div class="in">
-    <div class="head"><h2>Liturgy of the Hours</h2><span class="ctl" id="psalter"></span></div>
+    <div class="head"><h2>Liturgy of the Hours</h2><div class="ctl"><span id="psalter"></span><button class="ico ibtn" id="hsave" data-save="hour" aria-label="Save this prayer as PDF" title="Save as PDF"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></button></div></div>
     <div class="chips" id="hchips"></div>
     <div class="outline" id="hout"></div>
     <div class="leaf pcard" id="hcard" role="button" tabindex="0" aria-label="Next part of the hour">
@@ -250,7 +283,7 @@ footer{border-top:1px solid var(--line)}
 
 <section class="band" id="litany">
   <div class="in">
-    <div class="head"><h2 id="litname">Litany</h2><button id="litdone"></button></div>
+    <div class="head"><h2 id="litname">Litany</h2><div class="row"><button id="litdone"></button><button class="ico ibtn" id="litsave" data-save="litany" aria-label="Save this prayer as PDF" title="Save as PDF"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></button></div></div>
     <div class="lit" id="litbody"></div>
   </div>
 </section>
@@ -284,6 +317,8 @@ footer{border-top:1px solid var(--line)}
     <div class="row"><button class="pri" id="amen">Amen</button><button id="another">Another</button></div>
   </div>
 </div>
+
+<div id="print" aria-hidden="true"></div>
 
 <textarea hidden id="md-library">&lt;!--
 library.md: the fixed texts. Change rarely.
@@ -2002,6 +2037,33 @@ const md=lines=>{
   }
   flush();return out.join('');
 };
+/* Save as PDF without a library: fill #print with one prayer, mark <html> .printing so the print CSS shows only
+   it, and open the browser's print dialog, where the reader picks "Save as PDF". Nothing leaves the browser.
+   title and subtitle are HTML (already escaped); name, if given, is plain text for the PDF's file name.
+   The day line comes from the header. The document title (the default file name) is restored after printing. */
+const SAVE={};let pdfDate='',pdfArmed=false,pdfTitle=null;
+const pdfDone=()=>{document.documentElement.classList.remove('printing');if(pdfTitle!==null){document.title=pdfTitle;pdfTitle=null}};
+const savePDF=(title,subtitle,html,name)=>{
+  pdfDone();
+  const txt=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/\s+/g,' ').trim()};
+  const when=pdfDate&&!isNaN(Date.parse(pdfDate+'T00:00:00Z'))?new Date(pdfDate+'T00:00:00Z').toLocaleDateString(undefined,{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'';
+  const day=[$('#day').textContent,$('#memo').textContent,$('#season').textContent,when].map(t=>(t||'').trim()).filter(Boolean);
+  $('#print').innerHTML=`<p class="pday">${day.map(esc).join(' · ')}</p><h1>${title}</h1>${subtitle?`<p class="psub">${subtitle}</p>`:''}<div class="pbody">${html}</div><p class="pfoot">Distracted by Christ · distractedbychrist.com</p>`;
+  pdfTitle=document.title;
+  document.title=[name||txt(title),when].filter(Boolean).join(' — ').replace(/:/g,'.').replace(/[\\/*?"<>|]+/g,' ').replace(/\s+/g,' ').trim();
+  document.documentElement.classList.add('printing');
+  pdfArmed=true;
+  try{window.print()}catch(e){pdfDone()}
+};
+/* a later plain Ctrl+P prints the whole page again, even where afterprint never fired */
+addEventListener('beforeprint',()=>{if(pdfArmed)pdfArmed=false;else pdfDone()});
+addEventListener('afterprint',()=>{pdfArmed=false;pdfDone()});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-save]');if(!b)return;
+  e.stopPropagation();
+  const r=SAVE[b.dataset.save]?.();
+  if(r)savePDF(...r);
+});
 const split=s=>{const [n,...r]=s.split('|');return{name:n.trim(),title:r.join('|').trim(),body:[],subs:[]}};
 const parse=src=>{
   src=(src||'').replace(/\r/g,'').replace(/<!--[\s\S]*?-->/g,'');
@@ -2103,6 +2165,7 @@ function boot(L,D,Q){
   if(!fresh){$('#stale').hidden=false;$('#stale').textContent=`The texts below are for ${m.date}. The season and colour above are worked out for today. None of yesterday.md, today.md or tomorrow.md is dated ${iso}, so the daily rotation may have missed a run.`}
   if(m.psalter)$('#psalter').textContent='Psalter '+m.psalter;
   const dkey=m.date||iso;
+  pdfDate=m.date||iso;
 
   /* aspirations */
   const asp=[...new Set([...items(D.secs.aspirations),...items(L.secs.aspirations)])];
@@ -2127,6 +2190,9 @@ function boot(L,D,Q){
   $('#hprev').onclick=()=>goH(hi-1);
   $('#hnext').onclick=()=>goH(hi+1);
   requestAnimationFrame(()=>goH(hi,false));
+  $('#homsave').hidden=!hs.length;
+  /* the current slide in full: passage, then every commentary */
+  SAVE.homily=()=>{const h=hs[hi];if(!h)return null;return[inl(h.name),inl(h.title),`${md(h.body)}${h.subs.map(s=>`<h3>${inl(s.name)}</h3><p class="src">${inl(s.title)}</p>${md(s.body)}`).join('')}`]};
 
   /* saints */
   /* the growing collection in saints.md, newest first; the day file's own quotes only if saints.md is missing or empty */
@@ -2137,19 +2203,35 @@ function boot(L,D,Q){
   const qkey=q=>q.name+'|'+q.title;
   let favs=[];try{const v=JSON.parse(localStorage.getItem(FK));if(Array.isArray(v)&&v.every(k=>typeof k==='string'))favs=v}catch(e){}
   const saveF=()=>{try{localStorage.setItem(FK,JSON.stringify(favs))}catch(e){}};
-  /* the order the card shows: bookmarks first in bookmark order, then the rest newest first; same length as qs.
-     qs itself keeps the collection order for the endless feed */
-  const qorder=()=>{const at=new Map();favs.forEach((k,i)=>at.has(k)||at.set(k,i));const f=qs.filter(q=>at.has(qkey(q))).sort((a,b)=>at.get(qkey(a))-at.get(qkey(b)));return[...f,...qs.filter(q=>!at.has(qkey(q)))]};
-  let qv=qorder();
-  /* position is kept per day, like the homilies; a new day (or an old numeric value) starts at the first card */
-  let qi=S.q&&typeof S.q==='object'&&S.q.d===dkey&&Number.isInteger(S.q.i)?S.q.i:0;
-  $('#qfav').hidden=!qv.length;
-  const showQ=i=>{if(!qv.length)return;qi=(i%qv.length+qv.length)%qv.length;S.q={d:dkey,i:qi};save();const q=qv[qi],on=favs.includes(qkey(q));$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);$('#qn').textContent=`${qi+1} of ${qv.length}`;$('#qfav').setAttribute('aria-pressed',String(on));$('#qfav').setAttribute('aria-label',on?'Remove bookmark':'Bookmark this quote')};
-  $('#qprev').onclick=()=>showQ(qi-1);
-  $('#qnext').onclick=()=>showQ(qi+1);
-  /* toggling keeps the same quote on screen; its number moves with the new order */
-  $('#qfav').onclick=()=>{if(!qv.length)return;const q=qv[qi],k=qkey(q);favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();qv=qorder();showQ(qv.indexOf(q))};
-  showQ(qi);
+  /* the card's feed is qs itself, newest first; bookmarking never moves a quote.
+     The saved list is the bookmarks in bookmark order, mapped to their quotes (keys with no quote are skipped, not dropped) */
+  const qsaved=()=>[...new Set(favs)].flatMap(k=>qs.filter(q=>qkey(q)===k));
+  let qv=qsaved();
+  /* per-day state {d,i,s,m}: feed index, saved index, m:'saved' in saved mode. A new day starts in the feed at 0;
+     an old {d,i} loads as feed mode; an out-of-range saved index clamps; saved mode with nothing saved falls back to the feed */
+  const q0=S.q&&typeof S.q==='object'&&S.q.d===dkey?S.q:{};
+  let qi=Number.isInteger(q0.i)?q0.i:0,qsi=Number.isInteger(q0.s)?q0.s:0,qm=q0.m==='saved';
+  const QGLYPH='<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11v17l-5.5-4.2-5.5 4.2z"/></svg>';
+  $('#qfav').hidden=$('#qsave').hidden=$('#qmode').hidden=!qs.length;
+  /* the quote on screen, in either mode */
+  const curQ=()=>qm?qv[qsi]:qs[qi];
+  const showQ=()=>{if(!qs.length)return;if(!qv.length)qm=false;qi=(qi%qs.length+qs.length)%qs.length;qsi=qv.length?Math.min(Math.max(qsi,0),qv.length-1):0;
+    S.q={d:dkey,i:qi,s:qsi};if(qm)S.q.m='saved';save();
+    const q=curQ(),on=favs.includes(qkey(q)),n=qv.length,b=$('#qmode');$('#quote').innerHTML=md(q.body);$('#qwho').innerHTML=inl(q.name);$('#qsrc').innerHTML=inl(q.title);
+    $('#qn').textContent=qm?`Saved ${qsi+1} of ${n}`:`${qi+1} of ${qs.length}`;$('#qlab').textContent=qm?'From the saints · your saved':'From the saints';$('#saints').classList.toggle('saved',qm);
+    $('#qfav').setAttribute('aria-pressed',String(on));$('#qfav').setAttribute('aria-label',on?'Remove bookmark':'Bookmark this quote');
+    b.setAttribute('aria-pressed',String(qm));b.disabled=!qm&&!n;b.innerHTML=qm?`Back to all ${qs.length}`:`${QGLYPH}${n} saved`;
+    b.setAttribute('aria-label',qm?'Back to all quotes':n?`Show your ${n} saved quote${n===1?'':'s'}`:'No saved quotes yet')};
+  const stepQ=d=>{if(qm)qsi=(qsi+d+qv.length)%qv.length;else qi+=d;showQ()};
+  $('#qprev').onclick=()=>stepQ(-1);
+  $('#qnext').onclick=()=>stepQ(1);
+  $('#qmode').onclick=()=>{if(!qm&&!qv.length)return;qm=!qm;showQ()};
+  /* in the feed the quote and its number stay put and only the pill count changes; in saved mode removing the bookmark
+     shows the next saved quote (same index, clamped), and removing the last one returns to the feed where you left it */
+  $('#qfav').onclick=()=>{const q=curQ();if(!q)return;const k=qkey(q),cur=qm?null:qv[qsi];favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];saveF();qv=qsaved();
+    if(cur){const j=qv.indexOf(cur);if(j>=0)qsi=j}showQ()};
+  showQ();
+  SAVE.saint=()=>{const q=curQ();if(!q)return null;return[inl(q.name),inl(q.title),md(q.body),`${q.name} — From the saints`]};
 
   /* chaplets */
   const prayers={};(L.secs.prayers?.items||[]).forEach(p=>prayers[p.name.toLowerCase()]=p.body);
@@ -2223,6 +2305,7 @@ function boot(L,D,Q){
   const renderH=()=>{
     $('#hchips').innerHTML=HRS.map(h=>`<button data-h="${h}" aria-pressed="${h===cur}" class="${hmap[h.toLowerCase()]?'':'none'}">${h}</button>`).join('');
     const H=hmap[cur.toLowerCase()],k=dkey+cur,steps=H?.subs||[];
+    $('#hsave').hidden=!steps.length||(S.hst[k]||0)>=steps.length;
     if(!steps.length){$('#hout').innerHTML='';$('#hstep').textContent=cur;$('#hname').textContent='Not in today\'s file';$('#htext').innerHTML=`<p>This day's file has no ${esc(cur)}. Ask for it in the daily refresh, or choose another hour.</p>`;$('#htap').hidden=true;return}
     const i=Math.min(S.hst[k]||0,steps.length),done=i>=steps.length,s=steps[i];
     $('#htap').hidden=done;
@@ -2231,6 +2314,9 @@ function boot(L,D,Q){
     $('#hstep').textContent=`${cur} · ${i+1} of ${steps.length}${s.title?' · '+s.title:''}`;
     $('#hname').textContent=s.name;$('#htext').innerHTML=md(s.body);
   };
+  /* the current part only; nothing when the hour is missing or finished. Never advances the part. */
+  SAVE.hour=()=>{const steps=hmap[cur.toLowerCase()]?.subs||[],i=Math.min(S.hst[dkey+cur]||0,steps.length),s=steps[i];if(!s)return null;
+    return[inl(s.name),esc(`${cur} · ${i+1} of ${steps.length}${s.title?' · '+s.title:''}`),md(s.body),`${cur} — ${s.name}`]};
   const setHS=j=>{S.hst[dkey+cur]=j;save();renderH()};
   $('#hchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.h;S.hr={d:dkey,h:cur,t:+now};save();renderH()};
   $('#hout').onclick=e=>{const b=e.target.closest('button');if(b)setHS(+b.dataset.j)};
@@ -2242,6 +2328,9 @@ function boot(L,D,Q){
   /* litany */
   const lit=D.secs.litany;
   if(lit){$('#litname').textContent=lit.title||lit.name;$('#litbody').innerHTML=md(lit.body)}
+  $('#litsave').hidden=!lit;
+  /* the whole litany, closing prayer included */
+  SAVE.litany=()=>lit?[esc(lit.title||lit.name),'',md(lit.body)]:null;
   const litBtn=()=>{$('#litdone').textContent=S.lit===dkey?'Prayed today ✓':'Mark as prayed'};
   $('#litdone').onclick=()=>{S.lit=S.lit===dkey?'':dkey;save();litBtn()};
   litBtn();

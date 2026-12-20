@@ -14,9 +14,20 @@ click or type in the pad, it clears for the new day and a short message says whi
 note and that ‹ steps back to it.
 
 On the "From the saints" card, the bookmark at the top right saves the quote you are reading as a
-favourite (filled when bookmarked; press again to remove it). Bookmarked quotes come first, in the
-order you bookmarked them, followed by the rest of the collection newest first; the total count stays
-the same. Bookmarks live only in this browser's `localStorage` (key `dbc:favs:v1`), like the notes.
+favourite (filled when bookmarked; press again to remove it). Bookmarking never moves a quote: the
+card keeps the collection order, newest first. Your bookmarks form a separate saved list, reached
+through the "n saved" pill beside the ‹ n of N › control. In saved mode the arrows step through your
+saved quotes in the order you bookmarked them, the card is tinted, and the pill reads "Back to all N";
+each list remembers its own place for the day. Bookmarks live only in this browser's `localStorage`
+(key `dbc:favs:v1`), like the notes.
+
+The homily, "From the saints", Liturgy of the Hours and litany sections each have a small save icon
+(a downward arrow) in their heading that saves that prayer as a PDF: the homily slide you are on with all
+its commentary, the quote you are reading with its source, the part of the hour you are on (the icon is
+hidden when the hour is finished or missing) or the whole litany with its closing prayer. It opens the
+browser's print dialog showing only that prayer, dark on white with the day at the top, where you
+choose **Save as PDF**; the suggested file name is the prayer's title and the date. No library is
+loaded and nothing is sent anywhere. The Rosary and other step-by-step chaplets have no save icon.
 
 In the pray-along chaplet, **Auto** steps through the prayers by itself, silently turning each word red as
 it is "read" at the speed you pick (1 slowest, 10 fastest, remembered in this browser) and pausing
@@ -31,7 +42,7 @@ of the chaplet or when the day changes.
 | `library.md` | Fixed texts: prayers, chaplets, rosary mysteries, aspirations, "in a year" series. An "in a year" series with a `list:` playlist id (and `offset:`) plays its day in an in-page player; without one, it links to `url:`. The format is described at the top of the file. |
 | `saints.md` | The "From the saints" collection. Five new quotations are added every day and none are removed; the page shows the newest first. |
 | `saint-roster.txt` | The saints the daily run draws five from at random: the Doctors and Fathers of the Church and many more, one per line. |
-| `src/template.html` | The page itself (HTML, CSS, JS), including the scratchpad card. Edit this, never `index.html`. |
+| `src/template.html` | The page itself (HTML, CSS, JS), including the scratchpad card and the save-as-PDF print layout (`savePDF`, `@media print`). Edit this, never `index.html`. |
 | `prompts/day-file.md` | A standalone prompt for writing a single day file by hand. Not shown on the page. |
 | `build.py` | Inlines `library.md`, `saints.md` and the three day files into `index.html`. |
 | `index.html` | Built output. Committed so it can be opened or hosted as-is. |
