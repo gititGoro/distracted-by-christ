@@ -415,3 +415,19 @@ Familiarity leads to love, and love to confidence. It is this that opens hearts,
 
 ## St Stephen Harding | Charter of Charity, Prologue (adapted)
 We will that, as we are of one mind, so we may live by one charity, under one Rule and in like usages, so that there be no discord in our actions.
+
+<!-- added 2026-12-21 -->
+## St Cyril of Jerusalem | Mystagogical Catecheses, 5 (Catechetical Lecture 23), 21
+In approaching therefore, come not with thy wrists extended, or thy fingers spread; but make thy left hand a throne for the right, as for that which is to receive a King. And having hallowed thy palm, receive the Body of Christ, saying over it, Amen.
+
+## St John Henry Newman | Meditations and Devotions, Part 3, Meditations on Christian Doctrine, 1, Hope in God the Creator, 2
+God has created me to do Him some definite service; He has committed some work to me which He has not committed to another. I have my mission—I may never know it in this life, but I shall be told it in the next.
+
+## St Maximus the Confessor | Four Hundred Chapters on Love, Century 1, 1 (adapted)
+Love is a good disposition of the soul, by which one prefers nothing that exists to the knowledge of God.
+
+## St John Climacus | The Ladder of Divine Ascent, Step 27 (adapted)
+Let the remembrance of Jesus be united with your every breath, and then you will know the value of stillness.
+
+## St Sophronius of Jerusalem | Sermon 3 on the Hypapante, 6-7 (adapted)
+Let us all hasten to meet him, all of us who honour and venerate his mystery. Let no one fail to take part in this meeting, let no one refuse to carry his light. Our lamps are a sign of the divine splendour of the one who comes to drive out the dark shadows of evil.

@@ -5,7 +5,7 @@ memorial:
 season: Advent
 colour: violet
 psalter: Week IV
-updated: 2026-12-21T00:14Z
+updated: 2026-12-21T00:15Z
 ---
 ---
 <!--
