@@ -5,7 +5,7 @@ memorial: St John of Kanty, Priest (optional)
 season: Advent
 colour: violet
 psalter: Week IV
-updated: 2026-12-22T00:14Z
+updated: 2026-12-22T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
