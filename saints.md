@@ -447,3 +447,19 @@ The bread you hold back belongs to the hungry; the cloak you keep in your chest 
 
 ## St Leo the Great | Sermon 21 (First Sermon on the Nativity), 1 (adapted)
 Our Saviour, dearly beloved, was born today: let us rejoice. There is no room for sadness on the birthday of Life, which destroys the fear of death and brings us the joy of the promised eternity.
+
+<!-- added 2026-12-23 -->
+## St John Vianney | Quoted in B. Nodet, Le Curé d'Ars: sa pensée, son cœur, p. 100 (adapted)
+The priesthood is the love of the Heart of Jesus.
+
+## St Columba | Adomnán, Life of St Columba, Book 3, chapter 23 (adapted)
+These, O my children, are the last words I address to you: that ye be at peace, and have unfeigned charity among yourselves; and if you thus follow the example of the holy fathers, God, the Comforter of the good, will be your helper.
+
+## St Isaac of Nineveh | Ascetical Homilies, Homily 71 (adapted)
+What is a merciful heart? It is the heart's burning for the sake of the whole creation: for men, for birds, for beasts, for the demons, and for every created thing.
+
+## St Gregory of Narek | Book of Lamentations, Prayer 1 (adapted)
+The voice of a sobbing heart, its cries and groans, I offer to thee, O Seer of secrets, laying the fruits of my wavering mind as a savoury sacrifice on the fire of my grieving soul.
+
+## St Cyprian of Carthage | On the Lord's Prayer, 8
+Our prayer is public and common; and when we pray, we pray not for one, but for the whole people, because we the whole people are one.
