@@ -463,3 +463,19 @@ The voice of a sobbing heart, its cries and groans, I offer to thee, O Seer of s
 
 ## St Cyprian of Carthage | On the Lord's Prayer, 8
 Our prayer is public and common; and when we pray, we pray not for one, but for the whole people, because we the whole people are one.
+
+<!-- added 2026-12-24 -->
+## St Gregory Nazianzen | Oration 38, On the Theophany, 13
+He who gives riches becomes poor; for he assumes the poverty of my flesh, that I may assume the riches of his Godhead.
+
+## St Jerome | Letter 125, to Rusticus, 11
+Do some kind of work, that the devil may always find you busy.
+
+## St Thomas More | Words on the scaffold, 6 July 1535 (Paris News Letter)
+I die the King's good servant, but God's first.
+
+## St Daniel Comboni | Plan for the Regeneration of Africa, 1864 (adapted)
+Save Africa through Africa.
+
+## St John Cassian | Conferences, Conference 1, chapter 4
+The end of our profession, as we said, is the kingdom of God or the kingdom of heaven: but the immediate aim or goal is purity of heart, without which no one can gain that end.
