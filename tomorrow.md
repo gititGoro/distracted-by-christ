@@ -1,11 +1,11 @@
 ---
-date: 2026-12-25
-day: Friday, the Nativity of the Lord (Christmas Day)
-memorial: The Nativity of the Lord (Solemnity)
-season: Christmas
-colour: white
+date: 2026-12-26
+day: Saturday, St Stephen, the First Martyr
+memorial: St Stephen, the First Martyr (Feast)
+season: Christmas (Octave)
+colour: red
 psalter: Proper (Week I)
-updated: 2026-12-24T00:16Z
+updated: 2026-12-25T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
@@ -16,163 +16,142 @@ Hours: "## Lauds" (Terce, Sext, None, Vespers, Compline); each "### Step | note"
 Mark paraphrase as (adapted). Never invent a quotation.
 -->
 # Aspirations
-- For a child is born to us, and a son is given to us. (Isaias 9:6)
-- Glory to God in the highest; and on earth peace to men of good will. (Luke 2:14)
-- And the Word was made flesh, and dwelt among us. (John 1:14)
-- O come, let us adore him, Christ the Lord. (traditional)
-
+- Lord Jesus, receive my spirit. (Acts 7:58)
+- Lord, lay not this sin to their charge. (Acts 7:59)
+- Behold, I see the heavens opened, and the Son of man standing on the right hand of God. (Acts 7:55)
+- But he that shall persevere unto the end, he shall be saved. (Matthew 10:22)
 
 # Homilies
-## John 1:1-14 | Gospel of the day
-> In the beginning was the Word, and the Word was with God, and the Word was God.
-> The same was in the beginning with God.
-> All things were made by him: and without him was made nothing that was made.
-> In him was life, and the life was the light of men.
-> And the light shineth in darkness, and the darkness did not comprehend it.
-> There was a man sent from God, whose name was John.
-> This man came for a witness, to give testimony of the light, that all men might believe through him.
-> He was not the light, but was to give testimony of the light.
-> That was the true light, which enlighteneth every man that cometh into this world.
-> He was in the world, and the world was made by him, and the world knew him not.
-> He came unto his own, and his own received him not.
-> But as many as received him, he gave them power to be made the sons of God, to them that believe in his name.
-> Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.
-> And the Word was made flesh, and dwelt among us, (and we saw his glory, the glory as it were of the only begotten of the Father,) full of grace and truth.
-### St Augustine | Tractates on the Gospel of John, Tractate 1 (adapted)
-Augustine asks his hearers to think what a word is. When we speak, the word first lives in the heart and then passes into sound, yet the thought is not lost when the sound dies away. So the Word of God is not a passing syllable but the eternal Wisdom of the Father, abiding with him and being God. As a craftsman first holds in his mind the design of the chest he will build, so all things were made by this Word, the greatest angel and the smallest fly alike. And the "nothing" that was made without him, Augustine says, is sin, which is no creature of God but a falling away from him.
+## Matthew 10:17-22 | Gospel of the day
+> But beware of men. For they will deliver you up in councils, and they will scourge you in their synagogues.
+> And you shall be brought before governors, and before kings for my sake, for a testimony to them and to the Gentiles:
+> But when they shall deliver you up, take no thought how or what to speak: for it shall be given you in that hour what to speak.
+> For it is not you that speak, but the Spirit of your Father that speaketh in you.
+> The brother also shall deliver up the brother to death, and the father the son: and the children shall rise up against their parents, and shall put them to death.
+> And you shall be hated by all men for my name's sake: but he that shall persevere unto the end, he shall be saved.
+### St Fulgentius of Ruspe | Sermon 3, On St Stephen, 1-3 (adapted)
+Fulgentius sets the two feasts side by side: yesterday we kept the birth in time of our eternal King, and today the triumphant suffering of his soldier. The King put on the robe of our flesh and came out of the Virgin's womb into the world; the soldier laid aside the tent of his body and went up in triumph to heaven. What the King brought down to earth, the soldier carried back to the King.
 
-In him was life, and that life is the light of men. Augustine warns that the light shines even where it is not seen: a blind man stands in the sun, and the sun is present to him, though he is absent from it. So foolish hearts, darkened by sin, cannot comprehend the Light, and must be healed before they can see. For this reason the Word came near to us in a way our weak eyes could bear. Let us not despair, then, but ask the Physician to cleanse the eye of the heart, that we may behold the One who made us.
+The gift the King brought, Fulgentius says, was love, and love was Stephen's weapon. By it he overcame the fury of Saul, and by it he prayed for those who stoned him, so that the one who persecuted him on earth might be his companion in heaven. Love led Christ down to us and led Stephen up to Christ; let us keep hold of it, and it will lead us there as well.
 
-## Luke 2:22, 25-35 | Coming Sunday, the Holy Family
-> And after the days of her purification, according to the law of Moses, were accomplished, they carried him to Jerusalem, to present him to the Lord:
-> And behold there was a man in Jerusalem named Simeon, and this man was just and devout, waiting for the consolation of Israel; and the Holy Ghost was in him.
-> And he had received an answer from the Holy Ghost, that he should not see death, before he had seen the Christ of the Lord.
-> And he came by the Spirit into the temple. And when his parents brought in the child Jesus, to do for him according to the custom of the law,
-> He also took him into his arms, and blessed God, and said:
-> Now thou dost dismiss thy servant, O Lord, according to thy word in peace;
-> Because my eyes have seen thy salvation,
-> Which thou hast prepared before the face of all peoples:
-> A light to the revelation of the Gentiles, and the glory of thy people Israel.
-> And his father and mother were wondering at those things which were spoken concerning him.
-> And Simeon blessed them, and said to Mary his mother: Behold this child is set for the fall, and for the resurrection of many in Israel, and for a sign which shall be contradicted;
-> And thy own soul a sword shall pierce, that, out of many hearts, thoughts may be revealed.
-### St Ambrose | Exposition of the Gospel of Luke, Book 2 (adapted)
-Ambrose notes that the Lord who gave the law willed to be subject to it, so that he might redeem those who were under the law. At his birth he receives witness from every kind of person: from angels and shepherds, from the just man Simeon, from the widow Anna, from the priest and the virgin. Simeon, a just man, had waited long, and the Holy Spirit kept his promise to him. He asks to be dismissed as one who has longed to be set free from the bonds of the body, now that he has seen the Salvation he waited for. Whoever wishes to be dismissed in peace, Ambrose says, should come to the temple, wait for the Christ of the Lord, and take the Word of God into the arms of faith.
+## Matthew 2:13-15, 19-23 | Coming Sunday, the Holy Family
+> And after they were departed, behold an angel of the Lord appeared in sleep to Joseph, saying: Arise, and take the child and his mother, and fly into Egypt: and be there until I shall tell thee. For it will come to pass that Herod will seek the child to destroy him.
+> Who arose, and took the child and his mother by night, and retired into Egypt: and he was there until the death of Herod:
+> That it might be fulfilled which the Lord spoke by the prophet, saying: Out of Egypt have I called my son.
+> But when Herod was dead, behold an angel of the Lord appeared in sleep to Joseph in Egypt,
+> Saying: Arise, and take the child and his mother, and go into the land of Israel. For they are dead that sought the life of the child.
+> Who arose, and took the child and his mother, and came into the land of Israel.
+> But hearing that Archelaus reigned in Judea in the room of Herod his father, he was afraid to go thither: and being warned in sleep retired into the quarters of Galilee.
+> And coming he dwelt in a city called Nazareth: that it might be fulfilled which was said by the prophets: That he shall be called a Nazarene.
+### St John Chrysostom | Homilies on the Gospel of Matthew, Homily 8 (adapted)
+Chrysostom marvels that the Child is no sooner born than he is hunted, and that his family must flee by night into a strange land. Joseph does not ask why the Son of God must run from a mortal king, nor complain that the promises seem slow; he simply rises and obeys. From the very cradle, Chrysostom says, we learn that trials and comforts are woven together, and that we should not be troubled when dangers come close on the heels of grace.
 
-On the sword that will pierce Mary's soul, Ambrose observes that neither Scripture nor history tells us she left this life by a bodily wound. The sword, he teaches, is the living word of God, sharper than any blade, which reaches to the heart and lays bare its thoughts. Mary, who kept all things in her heart, was not ignorant of the heavenly mystery, and this knowledge passed through her soul at the Passion of her Son. The child is set for the fall and rising of many, for he judges the proud and raises the humble. Let us, then, receive him as Simeon did, so that he may be our rising and not our fall.
+He notes too that Egypt, once the furnace of Israel's slavery and the home of idols, now receives its Lord and is made holy by his coming. So the Holy Family carries Christ into exile and blesses the place of exile. Let us bear our own sorrows as Joseph bore his, waiting quietly for the word of God, sure that he who sends us into Egypt will also call us home.
 
-## Luke 2:15-20 | Christmas at dawn: the shepherds
-> And it came to pass, after the angels departed from them into heaven, the shepherds said one to another: Let us go over to Bethlehem, and let us see this word that is come to pass, which the Lord hath shewed to us.
-> And they came with haste; and they found Mary and Joseph, and the infant lying in the manger.
-> And seeing, they understood of the word that had been spoken to them concerning this child.
-> And all that heard, wondered; and at those things that were told them by the shepherds.
-> But Mary kept all these words, pondering them in her heart.
-> And the shepherds returned, glorifying and praising God, for all the things they had heard and seen, as it was told unto them.
-### St Bede the Venerable | Homilies on the Gospels, Book 1, Homily 7 (adapted)
-Bede sees in the shepherds a figure of the pastors and teachers of the Church, who keep watch over the flock entrusted to them. They do not rest content with what the angels told them, but say to one another, Let us go over to Bethlehem. So we too must pass over in mind from earthly things to the contemplation of the Incarnate Word. Bethlehem means house of bread, and there they find the Bread that came down from heaven, laid in a manger as food for the faithful. They come with haste, Bede says, because no one seeks Christ with sluggishness.
+## Acts 6:8-10; 7:54-59 | First reading: the stoning of Stephen
+> And Stephen, full of grace and fortitude, did great wonders and signs among the people.
+> Now there arose some, of that which is called the synagogue of the Libertines, and of the Cyrenians, and of the Alexandrians, and of them that were of Cilicia and Asia, disputing with Stephen.
+> And they were not able to resist the wisdom and the spirit that spoke.
+> Now hearing these things, they were cut to the heart, and they gnashed with their teeth at him.
+> But he, being full of the Holy Ghost, looking up steadfastly to heaven, saw the glory of God, and Jesus standing on the right hand of God. And he said: Behold, I see the heavens opened, and the Son of man standing on the right hand of God.
+> And they crying out with a loud voice, stopped their ears, and with one accord ran violently upon him.
+> And casting him forth without the city, they stoned him; and the witnesses laid down their garments at the feet of a young man, whose name was Saul.
+> And they stoned Stephen, invoking, and saying: Lord Jesus, receive my spirit.
+> And falling on his knees, he cried with a loud voice, saying: Lord, lay not this sin to their charge. And when he had said this, he fell asleep in the Lord.
+### St Augustine | Sermon 315, On St Stephen (adapted)
+Augustine bids us look at Stephen under the stones: for himself he stands and commends his spirit to the Lord, but for his enemies he kneels and cries aloud. He prayed more earnestly for those who killed him than for himself, because he was sure of his own crown and feared only for their souls. In this he followed his Master, who on the cross asked pardon for those who crucified him.
 
-Mary kept all these words, pondering them in her heart, and Bede praises her virginal modesty. She did not spread abroad the secrets of Christ, but waited for the time when he himself would make them known. She compared what she had seen and heard with what she had read in the prophets, and kept it all in silence. The shepherds return glorifying God, as good pastors return to their flocks to tell what they have learned. Bede bids each of us keep the Lord's words as Mary did, and praise him as the shepherds did, both in our hearts and in our works.
-
-## Isaias 9:2, 6-7 | Christmas: a child is born to us
-> The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen.
-> For a child is born to us, and a son is given to us, and the government is upon his shoulder: and his name shall be called, Wonderful, Counsellor, God the Mighty, the Father of the world to come, and the Prince of Peace.
-> His empire shall be multiplied, and there shall be no end of peace: he shall sit upon the throne of David, and upon his kingdom; to establish it and strengthen it with judgment and with justice, from henceforth and for ever: the zeal of the Lord of hosts will perform this.
-### St Leo the Great | Sermon 21 (First Sermon on the Nativity), 1-3 (adapted)
-Leo tells his people that today our Saviour is born, and that there is no room for sadness on the birthday of Life itself. This Life has destroyed the fear of death and brings the joy of the promised eternity. No one is shut out from this gladness, for all share one common cause of joy. The saint should rejoice because he draws near to his crown, the sinner because he is invited to pardon, and the pagan because he is called to life. The Son of God, in the fullness of time, took our nature to reconcile it to its Maker.
-
-Therefore, Leo says, let us give thanks to God the Father through his Son in the Holy Spirit, who in his great mercy has loved us and made us alive together with Christ when we were dead in sins. Let us put off the old man with his deeds and, sharing in the birth of Christ, renounce the works of the flesh. Christian, acknowledge your dignity: made a partaker of the divine nature, do not return to your former baseness by a degenerate life. Remember whose Head and whose Body you are a member of. Recall that you were rescued from the power of darkness and brought into the light and kingdom of God.
-
-## Titus 2:11-14 | Christmas: the grace of God hath appeared
-> For the grace of God our Saviour hath appeared to all men;
-> Instructing us, that, denying ungodliness and worldly desires, we should live soberly, and justly, and godly in this world,
-> Looking for the blessed hope and coming of the glory of the great God and our Saviour Jesus Christ,
-> Who gave himself for us, that he might redeem us from all iniquity, and might cleanse to himself a people acceptable, a pursuer of good works.
-### St Gregory Nazianzen | Oration 38, On the Theophany, 1, 4, 13, 17-18 (adapted)
-Gregory opens with a summons: Christ is born, give him glory; Christ comes from heaven, go out to meet him; Christ is on earth, be lifted up (1). He asks that the feast be kept not in the manner of the world, with garlands, dancing and feasting on the streets, but in a way that is heavenly and fitting to God (4). For the Word who is beyond time takes a beginning, and the Invisible becomes visible. He takes flesh for the sake of my flesh and joins himself to a rational soul for my soul's sake, purifying like by like (13). He who makes rich becomes poor, taking the poverty of my flesh so that I may gain the riches of his Godhead.
-
-Gregory then invites his hearers to walk through every step of the Lord's life with him (17-18). Travel with the star and bring gifts with the Magi; give glory with the shepherds and sing with the angels. Above all, he says, honour the birth through which you were set free from the chains of your own birth. Grace has come to teach us to live soberly and godly, so that we may be made ready to share in Christ's glory.
+Among the crowd stood Saul, keeping the garments of the stoners, as if he threw a stone with every hand. Yet the prayer of Stephen was heard, Augustine says, and the persecutor became the apostle; if Stephen had not prayed, the Church would not have had Paul. Let us learn from the first martyr to pray for those who wrong us, for we do not know which of them God means to make a saint.
 
 
+## John 12:24-26 | Christmastide: the grain of wheat
+> Amen, amen I say to you, unless the grain of wheat falling into the ground die, itself remaineth alone. But if it die, it bringeth forth much fruit.
+> He that loveth his life shall lose it; and he that hateth his life in this world, keepeth it unto life eternal.
+> If any man minister to me, let him follow me; and where I am, there also shall my minister be. If any man minister to me, him will my Father honour.
+### St Ignatius of Antioch | Letter to the Romans, 4 (adapted)
+Ignatius, on his way to the beasts at Rome, begs the faithful not to hinder his death. He calls himself the wheat of God, to be ground by the teeth of beasts so that he may be found the pure bread of Christ. What the world counts as loss he counts as the beginning of his true life.
 
-# Litany | Litany of the Holy Name of Jesus
-! Christmas Day: the Litany of the Holy Name of Jesus, in a plain traditional translation from the Latin, for the Child born today and called Jesus, because he shall save his people from their sins.
+Stephen is the first grain to fall after the Lord himself. The Child laid in the manger was born to die, and the day after his birth the Church keeps the death of one who followed him. Where Christ is, there his minister will be; Stephen's blood is the first harvest of the seed sown at Bethlehem.
+
+## Galatians 4:4-7 | Christmas: God sent his Son, made of a woman
+> But when the fulness of the time was come, God sent his Son, made of a woman, made under the law:
+> That he might redeem them who were under the law: that we might receive the adoption of sons.
+> And because you are sons, God hath sent the Spirit of his Son into your hearts, crying: Abba, Father.
+> Therefore now he is not a servant, but a son. And if a son, an heir also through God.
+### St Leo the Great | Sermon 26 (Sixth Sermon on the Nativity), 2 (adapted)
+Leo teaches that the Son of God became a son of man so that men might become sons of God. He did not lose what he was by taking what he was not; he came down to our lowliness so that we might be raised to his glory. The birth of the Head is also the birth of the Body.
+
+So Leo asks his hearers to recognize their dignity. Those who have received the Spirit of adoption and cry Abba, Father, must not go back to the slavery of sin. An heir of God should live as one who belongs to the household of the Father.
+
+# Litany | Litany of Loreto
+! Saturday, Our Lady's day: the Litany of Loreto, in a plain traditional translation from the Latin. In the octave of Christmas we stand with the Mother beside the crib, and with the Queen of Martyrs on the feast of the first martyr.
 - Lord, have mercy on us. | Christ, have mercy on us.
-- Lord, have mercy on us. | Jesus, hear us.
-- Jesus, graciously hear us.
+- Lord, have mercy on us. | Christ, hear us.
+- Christ, graciously hear us.
 - God the Father of heaven, | have mercy on us.
 - God the Son, Redeemer of the world,
 - God the Holy Ghost,
 - Holy Trinity, one God,
-- Jesus, Son of the living God,
-- Jesus, splendour of the Father,
-- Jesus, brightness of eternal light,
-- Jesus, King of glory,
-- Jesus, sun of justice,
-- Jesus, Son of the Virgin Mary,
-- Jesus, most amiable,
-- Jesus, most admirable,
-- Jesus, the mighty God,
-- Jesus, Father of the world to come,
-- Jesus, angel of great counsel,
-- Jesus, most powerful,
-- Jesus, most patient,
-- Jesus, most obedient,
-- Jesus, meek and humble of heart,
-- Jesus, lover of chastity,
-- Jesus, lover of us,
-- Jesus, God of peace,
-- Jesus, author of life,
-- Jesus, example of virtues,
-- Jesus, zealous lover of souls,
-- Jesus, our God,
-- Jesus, our refuge,
-- Jesus, father of the poor,
-- Jesus, treasure of the faithful,
-- Jesus, good Shepherd,
-- Jesus, true light,
-- Jesus, eternal wisdom,
-- Jesus, infinite goodness,
-- Jesus, our way and our life,
-- Jesus, joy of Angels,
-- Jesus, King of Patriarchs,
-- Jesus, Master of the Apostles,
-- Jesus, teacher of the Evangelists,
-- Jesus, strength of Martyrs,
-- Jesus, light of Confessors,
-- Jesus, purity of Virgins,
-- Jesus, crown of all Saints,
-- Be merciful, | spare us, O Jesus.
-- Be merciful, | graciously hear us, O Jesus.
-- From all evil, | Jesus, deliver us.
-- From all sin,
-- From thy wrath,
-- From the snares of the devil,
-- From the spirit of fornication,
-- From everlasting death,
-- From the neglect of thy inspirations,
-- Through the mystery of thy holy Incarnation,
-- Through thy Nativity,
-- Through thine infancy,
-- Through thy most divine life,
-- Through thy labours,
-- Through thine agony and passion,
-- Through thy cross and dereliction,
-- Through thy sufferings,
-- Through thy death and burial,
-- Through thy Resurrection,
-- Through thine Ascension,
-- Through thine institution of the most Holy Eucharist,
-- Through thy joys,
-- Through thy glory,
-- Lamb of God, who takest away the sins of the world, | spare us, O Jesus.
-- Lamb of God, who takest away the sins of the world, | graciously hear us, O Jesus.
-- Lamb of God, who takest away the sins of the world, | have mercy on us, O Jesus.
-- Jesus, hear us. | Jesus, graciously hear us.
+- Holy Mary, | pray for us.
+- Holy Mother of God,
+- Holy Virgin of virgins,
+- Mother of Christ,
+- Mother of the Church,
+- Mother of mercy,
+- Mother of divine grace,
+- Mother of hope,
+- Mother most pure,
+- Mother most chaste,
+- Mother inviolate,
+- Mother undefiled,
+- Mother most amiable,
+- Mother most admirable,
+- Mother of good counsel,
+- Mother of our Creator,
+- Mother of our Saviour,
+- Virgin most prudent,
+- Virgin most venerable,
+- Virgin most renowned,
+- Virgin most powerful,
+- Virgin most merciful,
+- Virgin most faithful,
+- Mirror of justice,
+- Seat of wisdom,
+- Cause of our joy,
+- Spiritual vessel,
+- Vessel of honour,
+- Singular vessel of devotion,
+- Mystical rose,
+- Tower of David,
+- Tower of ivory,
+- House of gold,
+- Ark of the covenant,
+- Gate of heaven,
+- Morning star,
+- Health of the sick,
+- Refuge of sinners,
+- Solace of migrants,
+- Comforter of the afflicted,
+- Help of Christians,
+- Queen of Angels,
+- Queen of Patriarchs,
+- Queen of Prophets,
+- Queen of Apostles,
+- Queen of Martyrs,
+- Queen of Confessors,
+- Queen of Virgins,
+- Queen of all Saints,
+- Queen conceived without original sin,
+- Queen assumed into heaven,
+- Queen of the most holy Rosary,
+- Queen of families,
+- Queen of peace,
+- Lamb of God, who takest away the sins of the world, | spare us, O Lord.
+- Lamb of God, who takest away the sins of the world, | graciously hear us, O Lord.
+- Lamb of God, who takest away the sins of the world, | have mercy on us.
+- Pray for us, O holy Mother of God. | That we may be made worthy of the promises of Christ.
 
-Let us pray. O Lord Jesus Christ, who hast said: Ask, and you shall receive; seek, and you shall find; knock, and it shall be opened unto you: mercifully attend to our supplications, and grant us the gift of thy most divine love, that we may love thee with all our heart, in all our words and works, and never cease to praise thee. Make us, O Lord, to have a perpetual fear and love of thy holy Name, for thou never failest to govern those whom thou dost solidly establish in thy love. Who livest and reignest world without end. Amen.
-
-
-
+Let us pray. Grant, we beseech thee, O Lord God, that we thy servants may enjoy perpetual health of mind and body; and by the glorious intercession of blessed Mary, ever Virgin, be delivered from present sorrow, and enjoy eternal gladness. Through Christ our Lord. Amen.
 
 # Hours
 ## Lauds
@@ -180,7 +159,7 @@ Let us pray. O Lord Jesus Christ, who hast said: Ask, and you shall receive; see
 - O God, come to my assistance. | O Lord, make haste to help me.
 - Glory be to the Father, and to the Son, and to the Holy Ghost: | as it was in the beginning, is now, and ever shall be, world without end. Amen.
 ### Hymn | A solis ortus cardine, tr. J. M. Neale
-! The Christmas hymn.
+! The Christmas hymn, sung through the octave.
 From lands that see the sun arise
 To earth's remotest boundaries,
 The Virgin-born to-day we sing,
@@ -204,7 +183,7 @@ To Father and to Paraclete. Amen.
 
 
 ### Psalm 62 (63) | vv. 2-9
-! Antiphon: The Word was made flesh, and dwelt among us. (John 1:14)
+! Antiphon: And they stoned Stephen, invoking, and saying: Lord Jesus, receive my spirit. (Acts 7:58)
 O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted; for thee my flesh, O how many ways!
 In a desert land, and where there is no way, and no water: so in the sanctuary have I come before thee, to see thy power and thy glory.
 For thy mercy is better than lives: thee my lips shall praise.
@@ -216,7 +195,7 @@ My soul hath stuck close to thee: thy right hand hath received me.
 ! Glory be. Repeat the antiphon.
 
 ### Canticle | Daniel 3:57-74, 56
-! Antiphon: Glory to God in the highest; and on earth peace to men of good will. (Luke 2:14)
+! Antiphon: And Stephen, full of grace and fortitude, did great wonders and signs among the people. (Acts 6:8)
 All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.
 O ye angels of the Lord, bless the Lord: praise and exalt him above all for ever.
 O ye heavens, bless the Lord: praise and exalt him above all for ever.
@@ -239,7 +218,7 @@ Blessed art thou in the firmament of heaven: and worthy of praise, and glorious 
 ! Glory be. Repeat the antiphon.
 
 ### Psalm 149
-! Antiphon: For a child is born to us, and a son is given to us. (Isaias 9:6)
+! Antiphon: Behold, I see the heavens opened, and the Son of man standing on the right hand of God. (Acts 7:55)
 Sing ye to the Lord a new canticle: let his praise be in the church of the saints.
 Let Israel rejoice in him that made him: and let the children of Sion be joyful in their king.
 Let them praise his name in choir: let them sing to him with the timbrel and the psaltery.
@@ -252,10 +231,10 @@ To execute upon them the judgment that is written: this glory is to all his sain
 ! Glory be. Repeat the antiphon.
 
 
-### Reading | Hebrews 1:1-2
-God, who, at sundry times and in divers manners, spoke in times past to the fathers by the prophets, last of all, in these days hath spoken to us by his Son, whom he hath appointed heir of all things, by whom also he made the world.
+### Reading | Acts 7:55
+But he, being full of the Holy Ghost, looking up steadfastly to heaven, saw the glory of God, and Jesus standing on the right hand of God. And he said: Behold, I see the heavens opened, and the Son of man standing on the right hand of God.
 ### Benedictus | Luke 1:68-79
-! Antiphon: The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles. (Psalm 97:2)
+! Antiphon: Lord, lay not this sin to their charge. (Acts 7:59)
 Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people:
 and hath raised up an horn of salvation to us, in the house of David his servant:
 as he spoke by the mouth of his holy prophets, who are from the beginning:
@@ -272,25 +251,24 @@ to enlighten them that sit in darkness, and in the shadow of death: to direct ou
 
 ### Intercessions
 ! Response: Glory to thee, O Lord.
-- Eternal Word, who this day wast born of the Virgin Mary; make us glad in thy coming among us.
-- Thou who wast laid in a manger in Bethlehem; teach us to love humility and poverty of spirit.
-- Thou whose birth the angels sang to the shepherds; give peace on earth to men of good will.
-- Light that enlightenest every man; shine on all who do not yet know thee, and draw them to thy Church.
-- Child of Bethlehem, who camest to share our life; keep in thy love the poor, the sick, the lonely and all who keep this feast far from home.
+- Lord Jesus, who didst choose Stephen to serve thy Church as a deacon; make us glad to serve one another.
+- Thou who gavest Stephen to wait on the widows and the poor; open our hands to all who are in need.
+- Thou who didst fill Stephen with grace and fortitude to bear witness to thee; give us courage to confess thy name.
+- Thou who didst teach Stephen to pray for those who stoned him; teach us to forgive and to love our enemies.
+- Thou who receivedst the spirit of thy first martyr; strengthen thy Church wherever she suffers persecution today.
 ### Our Father
 Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.
-### Concluding prayer | Collect of Christmas Day (from the Latin)
-O God, who didst wonderfully create the dignity of human nature, and more wonderfully restore it: grant, we beseech thee, that we may be partakers of his divinity, who vouchsafed to become partaker of our humanity, Jesus Christ thy Son our Lord: Who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
+### Concluding prayer | Collect of St Stephen (from the Latin)
+Grant, we beseech thee, O Lord, that we may imitate what we venerate, and learn to love even our enemies; for we keep the heavenly birthday of him who knew how to pray even for his persecutors to our Lord Jesus Christ thy Son: who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end. Amen.
 ### Dismissal
 - May the Lord bless us, keep us from all evil, and bring us to life everlasting. | Amen.
-
 
 ## Sext
 ### Opening
 - O God, come to my assistance. | O Lord, make haste to help me.
 - Glory be to the Father, and to the Son, and to the Holy Ghost: | as it was in the beginning, is now, and ever shall be, world without end. Amen.
 ### Psalm 97 (98)
-! Antiphon: All the ends of the earth have seen the salvation of our God. (Psalm 97:3)
+! Antiphon: The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles. (Psalm 97:2)
 Sing ye to the Lord a new canticle: because he hath done wonderful things. His right hand hath wrought for him salvation, and his arm is holy.
 The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.
 He hath remembered his mercy and his truth toward the house of Israel. All the ends of the earth have seen the salvation of our God.
@@ -303,7 +281,7 @@ At the presence of the Lord: because he cometh to judge the earth. He shall judg
 ! Glory be. Repeat the antiphon.
 
 ### Psalm 95 (96)
-! Antiphon: Let the heavens rejoice, and let the earth be glad. (Psalm 95:11)
+! Antiphon: Declare his glory among the Gentiles: his wonders among all people. (Psalm 95:3)
 Sing ye to the Lord a new canticle: sing to the Lord, all the earth.
 Sing ye to the Lord and bless his name: shew forth his salvation from day to day.
 Declare his glory among the Gentiles: his wonders among all people.
@@ -319,13 +297,12 @@ Then shall all the trees of the woods rejoice before the face of the Lord, becau
 He shall judge the world with justice, and the people with his truth.
 ! Glory be. Repeat the antiphon.
 
-### Reading | Titus 3:4-5
-But when the goodness and kindness of God our Saviour appeared: Not by the works of justice, which we have done, but according to his mercy, he saved us, by the laver of regeneration, and renovation of the Holy Ghost.
-### Prayer | Collect of Christmas Day (from the Latin)
-O God, who didst wonderfully create the dignity of human nature, and more wonderfully restore it: grant, we beseech thee, that we may be partakers of his divinity, who vouchsafed to become partaker of our humanity, Jesus Christ thy Son our Lord: Who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
+### Reading | Acts 6:8
+And Stephen, full of grace and fortitude, did great wonders and signs among the people.
+### Prayer | Collect of St Stephen (from the Latin)
+Grant, we beseech thee, O Lord, that we may imitate what we venerate, and learn to love even our enemies; for we keep the heavenly birthday of him who knew how to pray even for his persecutors to our Lord Jesus Christ thy Son: who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end. Amen.
 ### Conclusion
 - Let us bless the Lord. | Thanks be to God.
-
 
 ## Compline
 ### Opening
@@ -349,28 +326,28 @@ Through Jesus Christ thine only Son;
 Who, with the Holy Ghost and thee,
 Doth live and reign eternally. Amen.
 
-### Psalm 90 (91)
-! Antiphon: He will overshadow thee with his shoulders: and under his wings thou shalt trust. (Psalm 90:4)
-He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob.
-He shall say to the Lord: Thou art my protector, and my refuge: my God, in him will I trust.
-For he hath delivered me from the snare of the hunters: and from the sharp word.
-He will overshadow thee with his shoulders: and under his wings thou shalt trust.
-His truth shall compass thee with a shield: thou shalt not be afraid of the terror of the night.
-Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil.
-A thousand shall fall at thy side, and ten thousand at thy right hand: but it shall not come nigh thee.
-But thou shalt consider with thy eyes: and shalt see the reward of the wicked.
-Because thou, O Lord, art my hope: thou hast made the most High thy refuge.
-There shall no evil come to thee: nor shall the scourge come near thy dwelling.
-For he hath given his angels charge over thee; to keep thee in all thy ways.
-In their hands they shall bear thee up: lest thou dash thy foot against a stone.
-Thou shalt walk upon the asp and the basilisk: and thou shalt trample under foot the lion and the dragon.
-Because he hoped in me I will deliver him: I will protect him because he hath known my name.
-He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and I will glorify him.
-I will fill him with length of days; and I will shew him my salvation.
+### Psalm 4 | vv. 2-10
+! Antiphon: In peace in the selfsame I will sleep, and I will rest. (Psalm 4:9)
+When I called upon him, the God of my justice heard me: when I was in distress, thou hast enlarged me. Have mercy on me: and hear my prayer.
+O ye sons of men, how long will you be dull of heart? why do you love vanity, and seek after lying?
+Know ye also that the Lord hath made his holy one wonderful: the Lord will hear me when I shall cry unto him.
+Be ye angry, and sin not: the things you say in your hearts, be sorry for them upon your beds.
+Offer up the sacrifice of justice, and trust in the Lord: many say, Who sheweth us good things?
+The light of thy countenance O Lord, is signed upon us: thou hast given gladness in my heart.
+By the fruit of their corn, their wine and oil, they rest.
+In peace in the selfsame I will sleep, and I will rest:
+For thou, O Lord, singularly hast settled me in hope.
 ! Glory be. Repeat the antiphon.
 
-### Reading | Apocalypse 22:4-5
-And they shall see his face: and his name shall be on their foreheads. And night shall be no more: and they shall not need the light of the lamp, nor the light of the sun, because the Lord God shall enlighten them, and they shall reign for ever and ever.
+### Psalm 133 (134)
+! Antiphon: In the nights lift up your hands to the holy places, and bless ye the Lord. (Psalm 133:2)
+Behold now bless ye the Lord, all ye servants of the Lord: who stand in the house of the Lord, in the courts of the house of our God.
+In the nights lift up your hands to the holy places, and bless ye the Lord.
+May the Lord out of Sion bless thee, he that made heaven and earth.
+! Glory be. Repeat the antiphon.
+
+### Reading | Deuteronomy 6:4-7
+Hear, O Israel, the Lord our God is one Lord. Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole strength. And these words which I command thee this day, shall be in thy heart: and thou shalt tell them to thy children, and thou shalt meditate upon them sitting in thy house, and walking on thy journey, sleeping and rising.
 ### Responsory | Psalm 30:6
 - Into thy hands I commend my spirit. | Into thy hands I commend my spirit.
 - Thou hast redeemed me, O Lord, the God of truth. | I commend my spirit.
