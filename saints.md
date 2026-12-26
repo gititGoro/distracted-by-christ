@@ -495,3 +495,19 @@ I do not worship matter; I worship the Creator of matter, who became matter for 
 
 ## St John Climacus | The Ladder of Divine Ascent, Step 1 (adapted)
 A Christian is an imitator of Christ in thought, word and deed, as far as this is humanly possible.
+
+<!-- added 2026-12-26 -->
+## St Pier Giorgio Frassati | Letter to Isidoro Bonini, 27 February 1925 (adapted)
+To live without faith, without a patrimony to defend, without upholding the Truth in a continual struggle, is not living but merely getting by. We must never just get by.
+
+## St Hildegard of Bingen | Letter 1, to Bernard of Clairvaux (adapted)
+Father, I am greatly disturbed by a vision which has appeared to me through divine revelation, a vision seen not with my fleshly eyes but only in my spirit.
+
+## St Anselm | Proslogion, chapter 1
+For I do not seek to understand in order to believe, but I believe in order to understand. For this also I believe: that unless I believe, I shall not understand.
+
+## St Isidore of Seville | Sentences, Book 3, chapter 8, 1 (adapted)
+By prayer we are cleansed; by reading we are instructed.
+
+## St Josemaría Escrivá | The Way, 1 (adapted)
+Let not your life be a barren life. Be useful. Leave a mark.
