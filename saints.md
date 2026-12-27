@@ -511,3 +511,19 @@ By prayer we are cleansed; by reading we are instructed.
 
 ## St Josemaría Escrivá | The Way, 1 (adapted)
 Let not your life be a barren life. Be useful. Leave a mark.
+
+<!-- added 2026-12-27 -->
+## St John of the Cross | Ascent of Mount Carmel, Book 1, chapter 13, 11 (adapted)
+To come to the knowledge of all, desire the knowledge of nothing. To come to possess all, desire the possession of nothing. To arrive at being all, desire to be nothing.
+
+## St John Chrysostom | Homilies on the Gospel of Matthew, Homily 50, 3 (adapted)
+Do you wish to honour the Body of Christ? Do not despise him when he is naked. Do not honour him here in the church with silken garments while you neglect him outside, perishing from cold and nakedness.
+
+## St Paul VI | Populorum Progressio, 87 (adapted)
+If the new name for peace is development, who would not wish to labour for it with all his powers?
+
+## St Aelred of Rievaulx | Spiritual Friendship, Book 1, 1
+Here we are, you and I, and I hope a third, Christ, is in our midst.
+
+## St Catherine of Genoa | Life and Doctrine (Vita), chapter 14 (adapted)
+My Me is God, nor do I know any other Me except my God himself.
