@@ -527,3 +527,19 @@ Here we are, you and I, and I hope a third, Christ, is in our midst.
 
 ## St Catherine of Genoa | Life and Doctrine (Vita), chapter 14 (adapted)
 My Me is God, nor do I know any other Me except my God himself.
+
+<!-- added 2026-12-28 -->
+## St Francis of Assisi | Admonitions, 16 (adapted)
+Blessed are the clean of heart, who despise the things of earth and seek the things of heaven, and who never cease to adore and behold the Lord God, living and true, with a pure heart and mind.
+
+## St Patrick | Confession, 16 (adapted)
+More and more the love of God and the fear of him grew in me, and my faith increased, and my spirit was stirred, so that in a single day I would say as many as a hundred prayers, and almost as many in the night.
+
+## St Paul VI | Ecclesiam Suam, 65
+The Church must enter into dialogue with the world in which it lives. It has something to say, a message to give, a communication to make.
+
+## St Augustine | Sermon 169, 11, 13 (adapted)
+He who made you without you does not justify you without you. He made you without your knowing it; he justifies you only with your willing it.
+
+## St Anselm | Cur Deus Homo, Book 1, chapter 21
+You have not yet considered how great the weight of sin is.
