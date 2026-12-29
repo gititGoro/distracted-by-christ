@@ -543,3 +543,19 @@ He who made you without you does not justify you without you. He made you withou
 
 ## St Anselm | Cur Deus Homo, Book 1, chapter 21
 You have not yet considered how great the weight of sin is.
+
+<!-- added 2026-12-29 -->
+## St Augustine | Expositions on the Psalms, Psalm 37, 14 (adapted)
+Your desire is your prayer; and if your desire is continual, your prayer is continual.
+
+## St John of God | First Letter to the Duchess of Sessa (adapted)
+If we look forward to receiving God's mercy, we can never fail to do good so long as we have the strength.
+
+## St Patrick | Confession, 1 (adapted)
+I, Patrick, a sinner, the most unlearned and the least of all the faithful, and despised by very many.
+
+## St Caesarius of Arles | Sermon 229, 2 (adapted)
+Whenever we come to church, we must prepare our hearts to be as beautiful as we expect the church to be.
+
+## St Columbanus | Instructions, 11.1 (adapted)
+If man makes right use of the faculties God gave his soul, then he will be like God.
