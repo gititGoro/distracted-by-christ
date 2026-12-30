@@ -559,3 +559,19 @@ Whenever we come to church, we must prepare our hearts to be as beautiful as we 
 
 ## St Columbanus | Instructions, 11.1 (adapted)
 If man makes right use of the faculties God gave his soul, then he will be like God.
+
+<!-- added 2026-12-30 -->
+## St Athanasius | On the Incarnation of the Word, 54
+For he was made man that we might be made God; and he manifested himself by a body that we might receive the idea of the unseen Father; and he endured the insolence of men that we might inherit immortality.
+
+## St Irenaeus of Lyons | Against Heresies, Book 5, Preface
+Our Lord Jesus Christ, who did, through his transcendent love, become what we are, that he might bring us to be even what he is himself.
+
+## St Teresa of Ávila | The Interior Castle, Seventh Mansions, chapter 4, 15 (adapted)
+The Lord does not look so much at the greatness of our works as at the love with which they are done.
+
+## St Gregory of Nyssa | The Life of Moses, Book 1, 8 (adapted)
+The one limit of perfection is the fact that it has no limit.
+
+## St John Damascene | An Exact Exposition of the Orthodox Faith, Book 4, chapter 13 (adapted)
+The bread and the wine are not merely figures of the body and blood of Christ, God forbid, but the deified body of the Lord itself: for the Lord has said, This is my body, not, This is a figure of my body.
