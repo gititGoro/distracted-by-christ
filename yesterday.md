@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-day: Monday, the Holy Innocents, Martyrs
-memorial: The Holy Innocents, Martyrs (Feast)
+date: 2026-12-29
+day: Tuesday, the Fifth Day within the Octave of Christmas
+memorial: St Thomas Becket, Bishop and Martyr (Optional memorial)
 season: Christmas (Octave)
-colour: red
+colour: white
 psalter: Proper (Week I)
-updated: 2026-12-29T00:14Z
+updated: 2026-12-30T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
@@ -16,25 +16,33 @@ Hours: "## Lauds" (Terce, Sext, None, Vespers, Compline); each "### Step | note"
 Mark paraphrase as (adapted). Never invent a quotation.
 -->
 # Aspirations
-- A voice in Rama was heard, lamentation and great mourning; Rachel bewailing her children. (Matthew 2:18)
-- Out of the mouth of infants and of sucklings thou hast perfected praise. (Psalm 8:3)
-- These were purchased from among men, the firstfruits to God and to the Lamb. (Apocalypse 14:4)
-- Holy Innocents, pray for all children, born and unborn.
+- Now thou dost dismiss thy servant, O Lord, according to thy word in peace; because my eyes have seen thy salvation. (Luke 2:29-30)
+- He that loveth his brother, abideth in the light. (1 John 2:10)
+- The good shepherd giveth his life for his sheep. (John 10:11)
+- St Thomas Becket, pray for us, that we may stand firm for the Church.
 
 # Homilies
 
-## Matthew 2:13-18 | Gospel of the day
-> And after they were departed, behold an angel of the Lord appeared in sleep to Joseph, saying: Arise, and take the child and his mother, and fly into Egypt: and be there until I shall tell thee. For it will come to pass that Herod will seek the child to destroy him.
-> Who arose, and took the child and his mother by night, and retired into Egypt: and he was there until the death of Herod:
-> That it might be fulfilled which the Lord spoke by the prophet, saying: Out of Egypt have I called my son.
-> Then Herod perceiving that he was deluded by the wise men, was exceeding angry; and sending killed all the menchildren that were in Bethlehem, and in all the borders thereof, from two years old and under, according to the time which he had diligently inquired of the wise men.
-> Then was fulfilled that which was spoken by Jeremias the prophet, saying:
-> A voice in Rama was heard, lamentation and great mourning; Rachel bewailing her children, and would not be comforted, because they are not.
+## Luke 2:22-35 | Gospel of the day
+> And after the days of her purification, according to the law of Moses, were accomplished, they carried him to Jerusalem, to present him to the Lord:
+> As it is written in the law of the Lord: Every male opening the womb shall be called holy to the Lord:
+> And to offer a sacrifice, according as it is written in the law of the Lord, a pair of turtledoves, or two young pigeons:
+> And behold there was a man in Jerusalem named Simeon, and this man was just and devout, waiting for the consolation of Israel; and the Holy Ghost was in him.
+> And he had received an answer from the Holy Ghost, that he should not see death, before he had seen the Christ of the Lord.
+> And he came by the Spirit into the temple. And when his parents brought in the child Jesus, to do for him according to the custom of the law,
+> He also took him into his arms, and blessed God, and said:
+> Now thou dost dismiss thy servant, O Lord, according to thy word in peace;
+> Because my eyes have seen thy salvation,
+> Which thou hast prepared before the face of all peoples:
+> A light to the revelation of the Gentiles, and the glory of thy people Israel.
+> And his father and mother were wondering at those things which were spoken concerning him.
+> And Simeon blessed them, and said to Mary his mother: Behold this child is set for the fall, and for the resurrection of many in Israel, and for a sign which shall be contradicted;
+> And thy own soul a sword shall pierce, that, out of many hearts, thoughts may be revealed.
 
-### St Quodvultdeus | Sermon 2 on the Creed (adapted)
-A tiny child is born, and a great king trembles. Why should Herod be so afraid of an infant who lies in a manger? This King has not come to defeat earthly kings by the sword but to win them by his death, and to reign over hearts rather than thrones. Yet Herod, troubled by the news of the Magi, cannot rest, and in his fear he strikes at the little ones of Bethlehem.
+### St Ambrose | Exposition of the Gospel according to Luke, Book 2, 58-61 (adapted)
+The birth of the Lord receives witness not only from angels and shepherds but from the old and the just. Simeon, a righteous man, had been promised that he would not see death before he saw the Christ; and he came into the temple not by chance but led by the Spirit. Holy men long to be set free from the prison of the body, yet he wished to be released only when he had beheld the Lord.
 
-What harm had these children done? They die for Christ before they are able to confess him with their lips. They cannot yet speak, and still they bear witness to him; they cannot yet stand and fight, and still they carry off the victory and the palm. See how great is the gift of grace: it is not their own merit but the goodness of God that crowns them, and the cruelty meant to destroy them only makes them martyrs.
+He takes the Child into his arms and asks to be dismissed in peace. Let whoever wishes to be set free come into the temple, come to Jerusalem, and wait for the Anointed of the Lord; let him take the Word of God into his hands and embrace it with the arms of faith. Then he too may depart in peace, for he has seen the salvation that God prepared before all peoples.
 
 ## Matthew 2:1-12 | Coming Sunday, the Epiphany
 > When Jesus therefore was born in Bethlehem of Juda, in the days of king Herod, behold, there came wise men from the east to Jerusalem.
@@ -49,47 +57,54 @@ What harm had these children done? They die for Christ before they are able to c
 > And seeing the star they rejoiced with exceeding great joy.
 > And entering into the house, they found the child with Mary his mother, and falling down they adored him: and opening their treasures, they offered him gifts; gold, frankincense, and myrrh.
 > And having received an answer in sleep that they should not return to Herod, they went back another way into their country.
-### St Leo the Great | Sermon 33 (Third Sermon on the Epiphany), 2-3 (adapted)
-Leo sees in the three magi the first-fruits of the Gentiles. The promise made to Abraham, that his seed would be as the stars of heaven, begins to be fulfilled when wise men from the east are called by a star. Let the whole multitude of the nations, he says, come into the family of the patriarchs, and let the children of promise be counted not by the flesh but by faith. What was shown to the magi in a sign is given to all the peoples in reality.
 
-For this reason Leo urges us to keep the day with joy, recognising in the magi the beginning of our own calling. The star that led them still shines for us in the grace of God, drawing every soul that will follow to the Child. Let us be zealous, then, to walk by that light, and bring him the gifts of faith, of a pure heart and of good works, so that we too may shine as children of the light.
+### St Peter Chrysologus | Sermon 160 (adapted)
+In the mystery of the Lord's incarnation there were always clear signs of his eternal Godhead, yet this feast shows us in many ways that God came in a human body, lest our mortal minds, which grasp only what they see, should take what was hidden for something that was not there. Today the Magi find crying in a manger the one they had followed shining in the sky; they behold, in swaddling clothes, him whom they had long sought in the stars.
 
-## 1 John 1:5-2:2 | First reading: if we confess our sins
-> And this is the declaration which we have heard from him, and declare unto you: That God is light, and in him there is no darkness.
-> If we say that we have fellowship with him, and walk in darkness, we lie, and do not the truth.
-> But if we walk in the light, as he also is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin.
-> If we say that we have no sin, we deceive ourselves, and the truth is not in us.
-> If we confess our sins, he is faithful and just, to forgive us our sins, and to cleanse us from all iniquity.
-> If we say that we have not sinned, we make him a liar, and his word is not in us.
-> My little children, these things I write to you, that you may not sin. But if any man sin, we have an advocate with the Father, Jesus Christ the just:
-> And he is the propitiation for our sins: and not for ours only, but also for those of the whole world.
-### St Augustine | Homilies on the First Epistle of John, Homily 1 (adapted)
-Augustine asks what this light is that John declares to us. It is not the light that shines on our eyes, which we share with the beasts, but the light that only a clean heart can see: God himself, in whom there is no darkness at all. To have fellowship with him we must walk in that light, and the first step of that walk is not to pretend we are already bright, but to let the light show us what we are.
+They are filled with wonder at what they see: heaven on earth, earth in heaven, man in God and God in man, and the One whom the whole world cannot contain enclosed in a tiny body. At once they confess by their gifts what they believe: incense for God, gold for a king, myrrh for one who is to die. So the Gentiles, once last, become first, for the faith of the Magi is the first fruits of the believing nations.
 
-So he warns against the pride that says it has no sin. Such a man deceives himself, for no one in this life is without sin; the one who confesses his sins already agrees with God against himself, and God is faithful to forgive. And lest anyone despair, John sets before us an advocate, Christ the just, who pleads for us not as a stranger but as the propitiation for our sins, and not for ours alone, but for the whole world, wherever the Church is spread.
+## 1 John 2:3-11 | First reading: he that loveth his brother abideth in the light
+> And by this we know that we have known him, if we keep his commandments.
+> He who saith that he knoweth him, and keepeth not his commandments, is a liar, and the truth is not in him.
+> But he that keepeth his word, in him in very deed the charity of God is perfected; and by this we know that we are in him.
+> He that saith he abideth in him, ought himself also to walk, even as he walked.
+> Dearly beloved, I write not a new commandment to you, but an old commandment which you had from the beginning. The old commandment is the word which you have heard.
+> Again a new commandment I write unto you, which thing is true both in him and in you; because the darkness is passed, and the true light now shineth.
+> He that saith he is in the light, and hateth his brother, is in darkness even until now.
+> He that loveth his brother, abideth in the light, and there is no scandal in him.
+> But he that hateth his brother, is in darkness, and walketh in darkness, and knoweth not whither he goeth; because the darkness hath blinded his eyes.
 
-## Apocalypse 14:1-5 | The Innocents: firstfruits to God and to the Lamb
-> And I beheld, and lo a lamb stood upon mount Sion, and with him an hundred forty-four thousand, having his name, and the name of his Father, written on their foreheads.
-> And I heard a voice from heaven, as the noise of many waters, and as the voice of great thunder; and the voice which I heard, was as the voice of harpers, harping on their harps.
-> And they sung as it were a new canticle, before the throne, and before the four living creatures, and the ancients; and no man could say the canticle, but those hundred forty-four thousand, who were purchased from the earth.
-> These are they who were not defiled with women: for they are virgins. These follow the Lamb whithersoever he goeth. These were purchased from among men, the firstfruits to God and to the Lamb:
-> And in their mouth there was found no lie; for they are without spot before the throne of God.
-### St Bernard of Clairvaux | Sermon for the Feast of the Holy Innocents (adapted)
-Bernard sets the three feasts after Christmas side by side. In Stephen we see martyrdom both willed and suffered; in John, martyrdom willed though not suffered; in the Innocents, martyrdom suffered though not willed. Yet who would doubt that these children are crowned? They could not yet confess Christ with their lips, but they confessed him by dying for him.
+### St Augustine | Homilies on the First Epistle of John, Homily 1, 9-12 (adapted)
+Which commandments does John mean? The Lord said, A new commandment I give unto you, that you love one another. This is the commandment that charity gathers up, and in it the whole law is fulfilled. Whoever says he knows God and does not keep this commandment is a liar; but in him who keeps his word, the love of God is truly made perfect. To walk as Christ walked is to love even our enemies, as he prayed on the cross for those who crucified him.
 
-If you ask what merit they had, Bernard answers: look rather at the goodness of God. Where human will could not yet act, grace was not idle; the Lord who would not have these little ones lose their reward gave it to them freely. So the Child who was sought by Herod made them his first witnesses, and in them we learn that our crown is a gift before it is a wage.
+The commandment is old, for it was heard from the beginning, and it is new, because the darkness passes and the true light shines. He who hates his brother is still in darkness, however much he boasts of the light. Hatred blinds the eyes of the heart; love opens them. So whoever loves his brother bears every wrong patiently, gives no scandal, and abides in the light.
 
-## Jeremias 31:15-17 | Christmastide: Rachel weeping for her children
-> Thus saith the Lord: A voice was heard on high of lamentation, of mourning, and weeping, of Rachel weeping for her children, and refusing to be comforted for them, because they are not.
-> Thus saith the Lord: Let thy voice cease from weeping, and thy eyes from tears: for there is a reward for thy work, saith the Lord: and they shall return out of the land of the enemy.
-> And there is hope for thy last end, saith the Lord: and the children shall return to their own borders.
-### St Jerome | Commentary on Jeremias, Book 6 (on 31:15) (adapted)
-Jerome notes that the prophet first speaks of Rachel, mother of Benjamin and Joseph, mourning the tribes carried away into exile, and that the Lord promises her comfort: her weeping will cease, there is a reward for her labour, and her children will come back to their own land. The sorrow is real, but it is not the last word; there is hope for her end.
+## John 10:11-16 | St Thomas Becket: the good shepherd giveth his life
+> I am the good shepherd. The good shepherd giveth his life for his sheep.
+> But the hireling, and he that is not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and flieth: and the wolf catcheth, and scattereth the sheep:
+> And the hireling flieth, because he is a hireling: and he hath no care for the sheep.
+> I am the good shepherd; and I know mine, and mine know me.
+> As the Father knoweth me, and I know the Father: and I lay down my life for my sheep.
+> And other sheep I have, that are not of this fold: them also I must bring, and they shall hear my voice, and there shall be one fold and one shepherd.
 
-Matthew, he observes, takes this text and applies it to the slaughter at Bethlehem, near which Rachel lies buried. She weeps for the children of her land as for her own, and will not be comforted, because they are no more on earth. Yet the promise holds for them as well: they have not perished but gone before, and the children slain for Christ return, not to an earthly border, but to the kingdom of heaven.
+### St Gregory the Great | Homilies on the Gospels, Homily 14 (adapted)
+The Lord did what he taught and showed what he commanded: the good shepherd laid down his life for his sheep, and gives his body and blood to feed the flock he redeemed. Here is the pattern for every shepherd. We must first be ready to give our goods for the sheep, and at last, if need be, our very life. He who will not give his substance for the flock, how will he give his soul?
 
-# Litany | Litany of the Holy Ghost
-! Monday: the Litany of the Holy Ghost, in a plain traditional translation from the Latin. On the feast of the Holy Innocents we ask the Spirit, who made infants witnesses to Christ, to make us faithful witnesses too.
+The hireling is known in the hour of danger. When the wolf falls upon the sheep, when some unjust and powerful man oppresses the faithful, he who seemed a shepherd flees, not always by running away, but by keeping silence and hiding behind it. He flees because he seeks earthly gain and not the sheep. But the good shepherd knows his own, that is, he loves them, and they know him by following him in love.
+
+## Isaias 9:2, 6-7 | Christmastide: a child is born to us
+> The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen.
+> For a CHILD IS BORN to us, and a son is given to us, and the government is upon his shoulder: and his name shall be called, Wonderful, Counsellor, God the Mighty, the Father of the world to come, and the Prince of Peace.
+> His empire shall be multiplied, and there shall be no end of peace: he shall sit upon the throne of David, and upon his kingdom; to establish it and strengthen it with judgment and with justice, from henceforth and for ever: the zeal of the Lord of hosts will perform this.
+
+### St Leo the Great | Sermon 21 (First Sermon on the Nativity), 1-3 (adapted)
+Our Saviour, dearly beloved, is born today: let us rejoice. There is no room for sadness on the birthday of life, which takes away the fear of death and brings the joy of promised eternity. No one is shut out from this gladness: let the saint exult, for he draws near to his crown; let the sinner rejoice, for he is offered pardon; let the Gentile take heart, for he is called to life.
+
+Christian, acknowledge thy dignity. Made a partaker of the divine nature, do not return by unworthy conduct to your former baseness. Remember whose Head and whose Body you are a member of. Recall that you were rescued from the power of darkness and brought into the light and kingdom of God, and do not drive away so great a guest by sin.
+
+
+# Litany | Litany of the Most Precious Blood
+! Tuesday: the Litany of the Most Precious Blood, in a plain traditional translation from the Latin, chosen for the memorial of St Thomas Becket, who shed his blood for the liberty of the Church.
 - Lord, have mercy on us. | Christ, have mercy on us.
 - Lord, have mercy on us. | Christ, hear us.
 - Christ, graciously hear us.
@@ -97,38 +112,38 @@ Matthew, he observes, takes this text and applies it to the slaughter at Bethleh
 - God the Son, Redeemer of the world,
 - God the Holy Ghost,
 - Holy Trinity, one God,
-- Holy Ghost, who proceedest from the Father and the Son,
-- Holy Ghost, co-equal with the Father and the Son,
-- Promise of the Father,
-- Ray of heavenly light,
-- Author of all good,
-- Source of heavenly water,
-- Consuming fire,
-- Spiritual unction,
-- Spirit of love and truth,
-- Spirit of wisdom and understanding,
-- Spirit of counsel and fortitude,
-- Spirit of knowledge and piety,
-- Spirit of the fear of the Lord,
-- Spirit of grace and prayer,
-- Spirit of peace and meekness,
-- Spirit of modesty and innocence,
-- Holy Ghost, the Comforter,
-- Holy Ghost, the Sanctifier,
-- Holy Ghost, who governest the Church,
-- Holy Ghost, who fillest the whole world,
-- Holy Ghost, who dwellest in the hearts of the just,
-- That thou mayest renew the face of the earth, | we beseech thee, hear us.
-- That thou mayest shed thy light upon us,
-- That thou mayest pour thy love into our hearts,
-- That thou mayest teach us to pray, and pray thyself within us,
-- Lamb of God, who takest away the sins of the world, | send us the Holy Ghost.
-- Lamb of God, who takest away the sins of the world, | pour down into our souls the gifts of the Holy Ghost.
-- Lamb of God, who takest away the sins of the world, | grant us the Spirit of wisdom and piety.
-- Come, Holy Ghost, fill the hearts of thy faithful, | and kindle in them the fire of thy love.
-- Create a clean heart in us, O God. | And renew a right spirit within us.
+- Blood of Christ, only-begotten Son of the eternal Father, | save us.
+- Blood of Christ, Incarnate Word of God,
+- Blood of Christ, of the new and eternal Testament,
+- Blood of Christ, falling upon the earth in the Agony,
+- Blood of Christ, shed profusely in the Scourging,
+- Blood of Christ, flowing forth in the Crowning with Thorns,
+- Blood of Christ, poured out on the Cross,
+- Blood of Christ, price of our salvation,
+- Blood of Christ, without which there is no forgiveness,
+- Blood of Christ, Eucharistic drink and refreshment of souls,
+- Blood of Christ, stream of mercy,
+- Blood of Christ, victor over demons,
+- Blood of Christ, courage of Martyrs,
+- Blood of Christ, strength of Confessors,
+- Blood of Christ, bringing forth Virgins,
+- Blood of Christ, help of those in peril,
+- Blood of Christ, relief of the burdened,
+- Blood of Christ, solace in sorrow,
+- Blood of Christ, hope of the penitent,
+- Blood of Christ, consolation of the dying,
+- Blood of Christ, peace and tenderness of hearts,
+- Blood of Christ, pledge of eternal life,
+- Blood of Christ, freeing souls from purgatory,
+- Blood of Christ, most worthy of all glory and honour,
+- Lamb of God, who takest away the sins of the world, | spare us, O Lord.
+- Lamb of God, who takest away the sins of the world, | graciously hear us, O Lord.
+- Lamb of God, who takest away the sins of the world, | have mercy on us.
+- Thou hast redeemed us, O Lord, in thy Blood. | And made us, for our God, a kingdom.
 
-Let us pray. O God, who didst teach the hearts of thy faithful by the light of the Holy Ghost: grant us by the same Spirit to relish what is right, and evermore to rejoice in his consolation. Through Christ our Lord. Amen.
+Let us pray. Almighty and eternal God, who didst appoint thine only-begotten Son to be the Redeemer of the world, and didst will to be appeased by his Blood: grant, we beseech thee, that we may so venerate this price of our salvation, and by its power be so defended on earth from the evils of this present life, that we may rejoice in its everlasting fruit in heaven. Through the same Christ our Lord. Amen.
+
+
 
 
 # Hours
@@ -160,7 +175,7 @@ All glory, as is ever meet,
 To Father and to Paraclete. Amen.
 
 ### Psalm 62 (63) | vv. 2-9
-! Antiphon: These were purchased from among men, the firstfruits to God and to the Lamb: and in their mouth there was found no lie. (Apocalypse 14:4-5)
+! Antiphon: Because my eyes have seen thy salvation, which thou hast prepared before the face of all peoples. (Luke 2:30-31)
 O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted; for thee my flesh, O how many ways!
 In a desert land, and where there is no way, and no water: so in the sanctuary have I come before thee, to see thy power and thy glory.
 For thy mercy is better than lives: thee my lips shall praise.
@@ -172,7 +187,7 @@ My soul hath stuck close to thee: thy right hand hath received me.
 ! Glory be. Repeat the antiphon.
 
 ### Canticle | Daniel 3:57-74, 56
-! Antiphon: Out of the mouth of infants and of sucklings thou hast perfected praise, because of thy enemies. (Psalm 8:3)
+! Antiphon: Glory to God in the highest; and on earth peace to men of good will. (Luke 2:14)
 All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.
 O ye angels of the Lord, bless the Lord: praise and exalt him above all for ever.
 O ye heavens, bless the Lord: praise and exalt him above all for ever.
@@ -195,7 +210,7 @@ Blessed art thou in the firmament of heaven: and worthy of praise, and glorious 
 ! Glory be. Repeat the antiphon.
 
 ### Psalm 149
-! Antiphon: Praise the Lord, ye children: praise ye the name of the Lord. (Psalm 112:1)
+! Antiphon: The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen. (Isaias 9:2)
 Sing ye to the Lord a new canticle: let his praise be in the church of the saints.
 Let Israel rejoice in him that made him: and let the children of Sion be joyful in their king.
 Let them praise his name in choir: let them sing to him with the timbrel and the psaltery.
@@ -207,10 +222,10 @@ To bind their kings with fetters, and their nobles with manacles of iron.
 To execute upon them the judgment that is written: this glory is to all his saints. Alleluia.
 ! Glory be. Repeat the antiphon.
 
-### Reading | Wisdom 3:1-3
-But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die: and their departure was taken for misery: and their going away from us, for utter destruction: but they are in peace.
+### Reading | Hebrews 1:1-2
+God, who, at sundry times and in divers manners, spoke in times past to the fathers by the prophets, last of all, in these days hath spoken to us by his Son, whom he hath appointed heir of all things, by whom also he made the world.
 ### Benedictus | Luke 1:68-79
-! Antiphon: These follow the Lamb whithersoever he goeth. These were purchased from among men, the firstfruits to God and to the Lamb. (Apocalypse 14:4)
+! Antiphon: A light to the revelation of the Gentiles, and the glory of thy people Israel. (Luke 2:32)
 Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people:
 and hath raised up an horn of salvation to us, in the house of David his servant:
 as he spoke by the mouth of his holy prophets, who are from the beginning:
@@ -226,18 +241,19 @@ to enlighten them that sit in darkness, and in the shadow of death: to direct ou
 ! Glory be. Repeat the antiphon.
 
 ### Intercessions
-! Response: Lord, receive the praise of thy little ones.
-- Lord Jesus, who didst come among us as a little child; guard all children, born and unborn, and keep them in thy love.
-- Thou who didst hear the weeping of Rachel for her children; comfort all parents who grieve a child, and be their hope.
-- Thou who didst flee from the sword of Herod; defend all who suffer from the violence of the powerful, and break the pride of the cruel.
-- Thou who didst call the little children to thyself; make thy Church a home where the least are welcomed and cherished.
-- Thou who didst crown the Innocents with glory; receive into thy kingdom all the children whom thou hast called from this life.
+! Response: Lord, light of the nations, hear us.
+- Lord Jesus, born for us in Bethlehem; let the joy of thy coming fill every home this Christmastide.
+- Thou who didst fulfil the long waiting of holy Simeon; teach us to watch for thee with patience and hope.
+- Thou true light that now shineth, as Saint John saith; scatter our darkness and make us walk in the light of charity toward our brethren.
+- Thou who didst give Saint Thomas strength to lay down his life for thy Church; make her shepherds faithful and fearless in guarding thy flock.
+- Thou who art the salvation prepared before all peoples; grant to the dying that they may depart in peace and see thee face to face.
 ### Our Father
 Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.
-### Concluding prayer | Collect of the Holy Innocents (from the Latin)
-O God, whom on this day the holy Innocents, thy martyrs, confessed not by speaking but by dying: grant, we beseech thee, that the faith in thee which our tongues profess, our lives also may proclaim by our deeds; through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
+### Concluding prayer | Collect of the fifth day in the Octave (from the Latin)
+Almighty and invisible God, who by the coming of thy light hast scattered the darkness of the world: look upon us, we beseech thee, with a serene countenance, that we may worthily praise the glory of the birth of thine only-begotten Son; who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
 ### Dismissal
 - May the Lord bless us, keep us from all evil, and bring us to life everlasting. | Amen.
+
 
 ## Sext
 ### Opening
@@ -273,10 +289,10 @@ Then shall all the trees of the woods rejoice before the face of the Lord, becau
 He shall judge the world with justice, and the people with his truth.
 ! Glory be. Repeat the antiphon.
 
-### Reading | Isaias 49:15
-Can a woman forget her infant, so as not to have pity on the son of her womb? and if she should forget, yet will not I forget thee.
-### Prayer | Collect of the Holy Innocents (from the Latin)
-O God, whom on this day the holy Innocents, thy martyrs, confessed not by speaking but by dying: grant, we beseech thee, that the faith in thee which our tongues profess, our lives also may proclaim by our deeds; through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
+### Reading | Titus 2:11-13
+For the grace of God our Saviour hath appeared to all men; instructing us, that, denying ungodliness and worldly desires, we should live soberly, and justly, and godly in this world, looking for the blessed hope and coming of the glory of the great God and our Saviour Jesus Christ.
+### Prayer | Collect of the fifth day in the Octave (from the Latin)
+Almighty and invisible God, who by the coming of thy light hast scattered the darkness of the world: look upon us, we beseech thee, with a serene countenance, that we may worthily praise the glory of the birth of thine only-begotten Son; who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
 ### Conclusion
 - Let us bless the Lord. | Thanks be to God.
 
