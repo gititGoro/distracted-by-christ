@@ -5,7 +5,7 @@ memorial: Solemnity of Mary, the Holy Mother of God
 season: Christmas (Octave)
 colour: white
 psalter: Proper (Week I)
-updated: 2026-12-31T00:14Z
+updated: 2026-12-31T00:15Z
 ---
 ---
 <!--

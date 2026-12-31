@@ -575,3 +575,19 @@ The one limit of perfection is the fact that it has no limit.
 
 ## St John Damascene | An Exact Exposition of the Orthodox Faith, Book 4, chapter 13 (adapted)
 The bread and the wine are not merely figures of the body and blood of Christ, God forbid, but the deified body of the Lord itself: for the Lord has said, This is my body, not, This is a figure of my body.
+
+<!-- added 2026-12-31 -->
+## St Ignatius of Loyola | Spiritual Exercises, Annotation 2
+For it is not much knowledge that fills and satisfies the soul, but the feeling and tasting of things interiorly.
+
+## St Patrick | Confession, 2 (adapted)
+And there the Lord opened the sense of my unbelief, that I might at last remember my sins and turn with all my heart to the Lord my God, who had regard to my lowliness and had mercy on my youth and ignorance.
+
+## St Anthony the Great | Sayings of the Desert Fathers, Alphabetical Collection, Antony 9
+Our life and our death is with our neighbour. If we gain our brother, we have gained God; but if we scandalize our brother, we have sinned against Christ.
+
+## St Charles Borromeo | Sermon at his last synod, Acta Ecclesiae Mediolanensis, on preaching by one's life (adapted)
+Be sure that you first preach by the way you live. If you do not, people will notice that you say one thing but live otherwise, and your words will bring only cynical laughter and a derisive shake of the head.
+
+## St Anselm | Proslogion, chapter 1 (adapted)
+Come now, little man, flee for a while from your occupations, hide yourself for a little time from your turbulent thoughts. Enter into the chamber of your mind, shut out all things save God and whatever may aid you in seeking him, and having closed the door, seek him.

@@ -5,7 +5,7 @@ memorial: St Sylvester I, Pope (optional memorial)
 season: Christmas (Octave)
 colour: white
 psalter: Proper (Week I)
-updated: 2026-12-31T00:14Z
+updated: 2026-12-31T00:15Z
 ---
 <!--
 One of three day files (yesterday.md, today.md, tomorrow.md), each for one UTC date.
