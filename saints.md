@@ -591,3 +591,19 @@ Be sure that you first preach by the way you live. If you do not, people will no
 
 ## St Anselm | Proslogion, chapter 1 (adapted)
 Come now, little man, flee for a while from your occupations, hide yourself for a little time from your turbulent thoughts. Enter into the chamber of your mind, shut out all things save God and whatever may aid you in seeking him, and having closed the door, seek him.
+
+<!-- added 2027-01-01 -->
+## St Gregory VII | Last words at Salerno, 25 May 1085, in Paul of Bernried, Life of Gregory VII, 110 (adapted)
+I have loved justice and hated iniquity: therefore I die in exile.
+
+## St Jean de Brébeuf | Instructions for the Fathers who shall be sent to the Hurons, Jesuit Relations, 1637 (adapted)
+You must love these Hurons, ransomed by the blood of Jesus Christ, as brothers, with whom you are to spend the rest of your life.
+
+## St John Vianney | Act of Love (adapted)
+I love thee, O my God, and my only desire is to love thee until the last breath of my life. I would rather die loving thee than live one instant without loving thee.
+
+## St Thomas Aquinas | Summa Theologiae, II-II q.188 a.6
+Just as it is better to enlighten than merely to shine, so it is better to give to others what one has contemplated than merely to contemplate.
+
+## St Mariam Baouardy | Prayer to the Holy Spirit
+Holy Spirit, inspire me. Love of God, consume me. Along the true road, lead me. Mary, my good Mother, look upon me. With Jesus, bless me. From all evil, from all illusion, from all danger, preserve me.
