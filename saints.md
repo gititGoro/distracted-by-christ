@@ -607,3 +607,19 @@ Just as it is better to enlighten than merely to shine, so it is better to give 
 
 ## St Mariam Baouardy | Prayer to the Holy Spirit
 Holy Spirit, inspire me. Love of God, consume me. Along the true road, lead me. Mary, my good Mother, look upon me. With Jesus, bless me. From all evil, from all illusion, from all danger, preserve me.
+
+<!-- added 2027-01-02 -->
+## St Leo the Great | Sermon 33 (Third Sermon on the Epiphany), 2 (adapted)
+Let the full number of the nations now enter into the family of the patriarchs, and let the children of the promise receive the blessing in the seed of Abraham, which the children of the flesh renounce.
+
+## St Gregory the Great | Homilies on the Gospels, Homily 30, 2 (adapted)
+The proof of love is the showing of it in deeds. The love of God is never idle: where it is, it works great things; if it refuses to work, it is not love.
+
+## St Ignatius of Antioch | Letter to the Romans, 4
+I am the wheat of God, and am ground by the teeth of wild beasts, that I may be found the pure bread of Christ.
+
+## St Benedict of Nursia | Rule, chapter 53, 1
+Let all guests who come be received as Christ, for he himself will say: I was a stranger, and you took me in.
+
+## St Dominic Savio | St John Bosco, Life of Dominic Savio, chapter 3, resolutions at his First Communion (adapted)
+I will go often to confession, and to Holy Communion as often as my confessor allows. My friends shall be Jesus and Mary. Death, but not sin.
